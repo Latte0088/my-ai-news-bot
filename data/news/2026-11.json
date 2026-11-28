@@ -1942,6 +1942,180 @@
         }
       ],
       "interest": []
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "tech": [
+        {
+          "title": "【NTT・世界初の光通信技術】1,300kmの長距離通信で信号の乱れを約60％削減！受信側の計算負担を劇的に減らす新回路を開発",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RT1QtcFJmTkJBWkJ1SFBzR3ZJMk1KV0tDZG9ZMWhTZFZ0dmNaYUFOZ2FwV1VpZjZ3VlZZMzNaT096XzVKQS1hUy1qZ3hZbHNZ?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "1300kmの長距離光通信において波形歪みによる信号乱れを約60％削減する新回路をNTTが開発した\n光信号処理の段階で波形歪みを補正することにより受信端末側の計算負荷を大幅に削減する\n長距離大容量通信における通信品質の飛躍的向上と省電力を両立する技術的成果が得られた",
+          "importance": 5
+        },
+        {
+          "title": "AI駆動開発に向け、クラウドネイティブ技術支援サービス群「C-Native」を拡充（2026年11月25日） | CTC - CTC - 伊藤忠テクノソリューションズ",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RdlIwYzlvby0xVnRaUFlmaGxQMlV0ZWpqcEZBc1FpNl92VUJVeFVPM3lqMUdqMHNaS2tvMmhkc2ZXNnFuNXRjeFdYOWtlRWpiSmh3UkNUWG9SYWJYQWEtMmJJU0lQLUE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "CTCがAI駆動開発の普及に対応したクラウドネイティブ技術支援サービス群C-Nativeを拡充した\nシステム開発現場へのAI導入や自動化を支えるインフラ環境とエンジニア支援体制を総合的に提供する\n開発プロセスの近代化およびクラウドネイティブ化の推進をバックアップする",
+          "importance": 3
+        },
+        {
+          "title": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "NHK世論調査により生成AIが犯罪や不正に悪用される懸念を持つ回答が73%に達した\n急速な生成AI普及に伴い一般世論におけるセキュリティやモラル面への懸念が高まっている\n実用に向けた技術開発だけでなく利用者保護やガバナンス整備の重要性が浮き彫りとなった",
+          "importance": 3
+        },
+        {
+          "title": "AI時代の「仕事ができる人」「できない人」どこで差がつくのか？ 資格や語学よりも大切なこと（ITmedia ビジネスオンライン） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92Q0pyUGI2RXFxeVBlSGUwVjZ5UUI5M0ZDV2tkQnZDU1ZuX3FtTHlwZ0NKSi04dXBCeG1CdlFWVk50RElQT2V1YlFGc252N3dKLU9uNnAtTDhWblF2VE4weUFVWE96VTdfMnV6VFlRcnpnaEFnSDFYWHZWNmZQcG8?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "AI活用が進む市場では単なる知識系資格や語学力による差別化が難しくなっている\nAIツールを駆使して本質的課題を発見し解決まで導く思考力と実行力が人材評価を左右する\n作業の自動化に伴い人間側にはAIとの協働による付加価値創出がより求められる",
+          "importance": 3
+        },
+        {
+          "title": "パスキーは最強で美しいよ、正しく実装すればね",
+          "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "従来のパスワード認証やSMSによる2段階認証はリアルタイムフィッシング（AiTM攻撃）で突破される危険がある\nパスキーは高いフィッシング耐性を持つが正確な実装手順を踏まなければセキュリティ上の欠陥が生じる\n仕様に準拠した認証フロー設計とドメイン検証の徹底が安全なパスキー運用の鍵となる",
+          "importance": 4
+        },
+        {
+          "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+          "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "サポート切れの古いPHPやLaravelでは部分的なパッチではなく最新サポートバージョンへの更新が必須の脆弱性対策となる\nリファクタリング用ツールRectorを利用して言語やフレームワークの仕様変更を自動的に一括変換する\n機械変換で対応しきれない非互換コードやエラーの修正にAIを活用することで移行工数を劇的に削減する",
+          "importance": 4
+        },
+        {
+          "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+          "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "Microsoft Copilot Chatには共有リソースの過剰消費を防ぎ安定運用を維持するためのフェアユース制限が存在する\n業務での短時間での大量アクセスや連続リクエストによって上限到達の通知が出力され一時的な応答制限を受ける\n安定した運用のために制限発動の条件を把握し無駄な自動リクエストなどを避けるタスク設計を行う必要がある",
+          "importance": 3
+        },
+        {
+          "title": "Humanity's First Examとは？ 簡単な問題を毎回正しく解けるかを測る544問の新しい物差し",
+          "url": "https://note.com/kling_lab/n/nac7e65885ec5",
+          "source": "note(テクノロジー)",
+          "category": "検証・研究",
+          "summary": "高難度タスクの解法能力ではなく容易な設問をミスなく正確に解き続けられるかを試す544問のテストセットである\nAIモデルが単純作業においてイージーミスを起こさず出力の安定性を維持できるかを定量評価する\n難問解決力とは異なる業務における出力の正確性と信頼性を客観測定する指標として機能する",
+          "importance": 4
+        },
+        {
+          "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+          "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+          "source": "Zenn",
+          "category": "個人開発・作ってみた",
+          "summary": "軽量な組み込みPerl処理系microperlをベアメタルなC言語プログラムに組み込み自作OSとして構築する\n数十行の最小限のCプログラムを作成し仮想環境QEMU上のシリアルコンソール経由でシェル入出力を実現する\nブート処理や標準ライブラリ非依存環境下での文字出力および言語インタープリタの動作メカニズムを検証する",
+          "importance": 3
+        },
+        {
+          "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+          "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた",
+          "summary": "体重増加時の心理的ストレスによるアプリ利用停止を防ぐため数値記録機能をあえて排除した個人開発プロダクトを制作した\n数値測定ではなく日々の継続行動や健康習慣の記録に特化させるアプローチを採用した\n制作者自身の継続失敗体験をもとにユーザー心理に寄り添った代替的UX設計を提示している",
+          "importance": 2
+        }
+      ],
+      "interest": [
+        {
+          "title": "野菜の千切りがスイスイ進む！貝印の「極刃」は収納までよくできていた",
+          "url": "https://www.lifehacker.jp/article/2611-amazon-kai-allstainlesssteelslicer/",
+          "source": "Lifehacker",
+          "category": "キッチン用品",
+          "summary": "オールステンレス製で手入れがしやすく衛生的である\nきゅうりや大根などの野菜を鋭い切れ味で滑らかにスライスできる\n千切り作業も途中で引っかかることなく効率よく進められる\n安全ガードや収納時の刃のカバー構造まで考慮されている",
+          "importance": 3,
+          "tip": "硬い野菜の千切りをする際は、切れ味の良いステンレス製スライサーを活用して調理時間を短縮してみましょう。"
+        },
+        {
+          "title": "長時間の座り仕事に。腰を支えながら、お腹まわりの窮屈さを抑えるベルト",
+          "url": "https://www.lifehacker.jp/article/machi-ya-slim-start-996925/",
+          "source": "Lifehacker",
+          "category": "ヘルスケア",
+          "summary": "左右合計10個の滑車を内蔵しており軽い力で強固に腰を固定できる\n幅を抑えた狭幅設計のため座る・ひねる・前かがみの動作を邪魔しない\nメッシュ素材を採用し長時間の装着でも蒸れにくい通気性を確保している\nデスクワークからスポーツまで衣服の下で目立たずに着用できる",
+          "importance": 3,
+          "tip": "長時間のデスクワーク中は狭幅タイプの骨盤ベルトを活用し、腰の負担を減らしつつ快適に過ごしてみましょう。"
+        },
+        {
+          "title": "頭に乗せるの、もう卒業。磁力でどこでも“メガネ置き場”が作れる999円グッズ",
+          "url": "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
+          "source": "Gizmodo",
+          "category": "生活雑貨",
+          "summary": "服の好きな位置にホルダーを磁石で挟んで固定できる\n強力なネオジム磁石を採用し前かがみになってもメガネが落下しにくい\n服に穴をあけずにメガネの定位置を胸元などに手軽に作れる\n手頃な価格で購入でき日常の着脱ストレスを大幅に軽減する",
+          "importance": 3,
+          "tip": "胸元に磁石式のホルダーを取り付けて、おじぎをしても落ちないメガネの置き場所を作ってみましょう。"
+        },
+        {
+          "title": "ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです",
+          "url": "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "チタニウム素材によりSサイズで重さ30gという驚異的な軽さを実現している\n金属製でありながら布地のような滑らかな肌触りで装着感に優れる\nメッシュ構造によって高い通気性を保ち汗をかいても快適に使用できる\n細かな微調整が可能な構造で手首に最適なフィット感を得られる",
+          "importance": 3
+        },
+        {
+          "title": "充電ストレスを軽減。ケーブルを「マグネット化」する手があった",
+          "url": "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "既存のUSB-Cケーブルの端子部分に取り付けて磁石着脱式へ変換できる\nL字型デザインを採用しているため配線が邪魔にならず省スペース化できる\nワンタッチで着脱できるためケーブルの引っかかりによる機器の落下を防ぐ\nスマホやPCの充電ポートへの抜き差し回数を減らして端子の痛みを抑える",
+          "importance": 3,
+          "tip": "普段使っているUSB-Cケーブルにマグネット変換アダプタを装着してデスク周りの充電配線をすっきり整理してみましょう。"
+        },
+        {
+          "title": "『GTA6』は、バードウォッチャーにとっての楽園だった",
+          "url": "https://wired.jp/article/gta-vi-birders-paradise/",
+          "source": "WIRED",
+          "category": "ゲーム・趣味",
+          "summary": "作中に多様な生態系が構築されており62種類もの野鳥が生息している\n双眼鏡を活用して鳥の種類を特定する本格的な野鳥観察が楽しめる\n従来の犯罪行為やアクションだけでなく自然観察という新しい遊び方が成立する\nバーチャル空間における細やかなグラフィックと生態描写の高さを示している",
+          "importance": 2
+        },
+        {
+          "title": "衣は、身体にいちばん近い文明システムである｜30年後のファッションを考える",
+          "url": "https://wired.jp/article/future-of-fashion-kazuto-ataka/",
+          "source": "WIRED",
+          "category": "テクノロジー・カルチャー",
+          "summary": "服は単なる装飾ではなく気候変化や過酷な環境から身体を守る最も基礎的なシステムである\n気候変動や人口動態の変化、AIの普及といった未来の社会的要因が衣類に大きな変化を迫る\nテクノロジーと融合した新しい服飾のあり方が今後の持続可能な社会作りの鍵となる\n変化する環境下で人間が快適に生き抜くための新しいファッションの概念が提示されている",
+          "importance": 3
+        },
+        {
+          "title": "自炊が続かないのは「圧倒的な成功体験」をしていないから｜akiko_saito",
+          "url": "https://note.com/akiko_saito/n/n73d3b110538d",
+          "source": "はてなブックマーク",
+          "category": "ライフハック",
+          "summary": "自炊の手間やコストに対する心理的ハードルが継続を阻む大きな要因になっている\n美味しさや達成感を強く実感する圧倒的な成功体験がないと面倒さが勝ってしまう\n最初に自分にとって満足度の高い料理を成功させることが習慣化のきっかけになる\n単なる作業としての料理から楽しさを感じられる体験への意識改革が必要である",
+          "importance": 3,
+          "tip": "まずは一番食べたい大好物の料理を丁寧に作り、自炊で最高の美味しさを実感する体験を作ってみましょう。"
+        },
+        {
+          "title": "【レシピ】生米を炒めて作る本格派中華粥【お粥研究家の粥日記2022/11/20】",
+          "url": "https://okayuworld.com/diary/2022-11-20/",
+          "source": "はてなブックマーク",
+          "category": "料理・レシピ",
+          "summary": "生米をあらかじめ炒めてから煮込むことで香ばしさと本格的な風味を引き出せる\n時間をかけてじっくり鍋を見守りながら煮込むプロセス自体にリラックス効果がある\n完成した大量の中華粥を小分けにして冷凍保存しておくと日々の食生活が豊かになる\n寒い季節や休日に自宅でじっくり取り組む料理として優れている",
+          "importance": 3,
+          "tip": "生米を香ばしく炒めてからじっくり煮込み、小分け冷凍できる本格中華粥を作ってみましょう。"
+        },
+        {
+          "title": "基本のお風呂掃除。",
+          "url": "https://note.com/keen_gnu564/n/nef44f845257c",
+          "source": "note(ライフハック)",
+          "category": "家事・暮らし",
+          "summary": "泡や洗剤が下へ垂れるため天井や壁などの高い場所から順番に洗うのが基本である\n手順を間違えたとしても自分を責めず少しでも作業できたら自分を肯定することが大切である\n完璧を目指さず無理のない範囲で掃除を続けることが持続可能な習慣になる\n疲労時や考えがまとまらない時はAIを活用して作業手順を整理するのも有効である",
+          "importance": 3,
+          "tip": "お風呂掃除をするときは洗剤の垂れ落ちを防ぐために「高い場所から低い場所へ」の順番だけ意識して洗ってみましょう。"
+        }
+      ]
     }
   }
 }
