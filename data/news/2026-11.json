@@ -2116,6 +2116,181 @@
           "tip": "お風呂掃除をするときは洗剤の垂れ落ちを防ぐために「高い場所から低い場所へ」の順番だけ意識して洗ってみましょう。"
         }
       ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "tech": [
+        {
+          "title": "ゼロデイ攻撃 AI悪用で拡大恐れ - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhWXNwVW1PSmg1bUViYmdIcG1NUTYxNnVVOXd2UHpGbVFMMkVTTzZSRHhZa0NyUGFGVVhTbnMyWlN1YUk4alpYOTN4alJPLTdN?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "AI技術の急速な悪用に伴い未修正の脆弱性を突くゼロデイ攻撃の被害規模拡大が強く懸念されている\n攻撃側がAIを用いて脆弱性の自動探索や攻撃コード生成の高速化を進めている\n従来の防御システムのみでは検知と対処が追いつかずセキュリティ体制の見直しが急務となっている",
+          "importance": 5
+        },
+        {
+          "title": "AIで増えた誤り報告、クヌース氏が新着の確認を一時停止｜きょうのAI 11月30日",
+          "url": "https://note.com/kyounoai/n/n0d02ea73ded6",
+          "source": "note(AI)",
+          "category": "ニュース・動向",
+          "summary": "計算機科学者ドナルド・クヌース氏が50年以上継続してきた著書の誤り報告受付と確認を一時停止した\n大規模言語モデルの普及により読者から届く不正確または過剰なAI生成報告が激増した\n個人での処理限界を超える量の報告が殺到したことで従来の確認プロセスが運用不能となった",
+          "importance": 4
+        },
+        {
+          "title": "2026年11月29日のAI発表まとめ｜Geminiが70年の予想を解き、Claude妨害疑惑にAnthropicが反論した日",
+          "url": "https://note.com/kling_lab/n/n5daa6386c8be",
+          "source": "note(テクノロジー)",
+          "category": "ニュース・動向",
+          "summary": "Geminiが70年間未解決だった科学上の予想・課題の解決に貢献した成果が公表された\nClaudeに対する操作妨害疑惑に対し開発元のAnthropicが正式に否定・反論を実施した\nAIエージェントの信頼性と安全性をめぐる議論が科学研究および産業利用の双方で再浮上している",
+          "importance": 4
+        },
+        {
+          "title": "国交省、土木で自律AI推進 産学官で連携組織 - 日刊工業新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jOHl2aXVSWDJUby1aaUhGV0lWdXpJeEtFS0NyMkZJQkU1RUc2RnFNMVdVc2R6bnRrUnNLMXN3UVhKZnpGLXlEckNkWUpocmUzaDk5UzJFckg?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "国土交通省が土木建築分野における自律型AIの導入推進に向け本格的な取り組みを開始した\n産学官が連携する専用組織を新設し建設現場の自動化・効率化のための共通基盤整備を進める\n人手不足への対応とインフラ維持管理高度化に向け自律AIの現場実装を加速させる",
+          "importance": 3
+        },
+        {
+          "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
+          "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "オンプレミスのApache＋Tomcat構成アプリをECS on Fargateへ移行する中で制約上の問題が発生した\nネットワーク構成やリソース制限によりFargate単体では旧環境の要件を満たせない課題が判明した\nECS on EC2のbridgeモードへ変更することで既存構成を維持したスムーズなコンテナ移行を達成した",
+          "importance": 4
+        },
+        {
+          "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
+          "url": "https://zenn.dev/5x4x7/articles/d02753e9a6974d",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Proxmox VEに対応したCML 2.11を利用し同一仮想基盤上でネットワーク検証環境を構築する\nProxmox上のCMLノードとWindows VMおよびFreeRADIUSを連携させ802.1X認証を検証する\n実機の物理機器を用意することなく仮想環境内のみで実践的な802.1Xネットワーク構築検証を可能にした",
+          "importance": 3
+        },
+        {
+          "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
+          "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Kiro CLIとAWS Lambda MicroVMsを組み合わせてタスク自動処理基盤Software Factoryをデプロイした\nタスクボード上のアイテムに対して手動指示なしでプルリクエスト作成まで全自動で進める環境を構築した\nGitHub Appの設定やリポジトリごとのルール組み込みによる自動開発パイプラインの実践手順を整理した",
+          "importance": 4
+        },
+        {
+          "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+          "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "組織ポリシーや環境制限によりMicrosoft 365 Copilot上で通常のSkill機能が使えない問題に対処した\nOneDrive上に配置したカスタムSkillファイルを直接参照・読み込ませる代替手法を確立した\n機能制限がある企業環境下でもAIによる定型処理や業務自動化を継続利用可能にするノウハウを導き出した",
+          "importance": 3
+        },
+        {
+          "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
+          "url": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "ドラマの誤送金トラブルを題材にAWSクラウド上に送金処理システムをパロディ再現・検証構築した\n各種AWSサービスを組み合わせデータ誤処理や桁数誤入力が発生する仕組みを再現実装した\n安全な検証環境での再現実験を通じて送金システムの設計上の穴や障害防止策を実証した",
+          "importance": 3
+        },
+        {
+          "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
+          "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "フロントエンドフレームワーク偏重の開発事例が増加している現状に対してバックエンド理解の重要性を検証した\nポートフォリオやハッカソン作品に見られるバックエンド設計軽視の典型例とその課題を分析した\nSpring Boot等の本格的バックエンド技術を取り入れることでWebアプリケーション全体の品質を高める着眼点を提示した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "【朗報】iPhone 17 Pro Max、ほぼ4万円OFFは太っ腹すぎませんか？",
+          "url": "https://www.gizmodo.jp/article/2611-iphone-17-pro-max-amazon-black-friday/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "AmazonブラックフライデーにおいてiPhone 17 Pro Maxの2TBモデルがセール対象となっている\n通常価格354,800円のところ8％OFFの314,900円まで引き下げられている\n最大39時間のビデオ再生ができるバッテリー性能と8倍光学品質ズームが備わっている\n販売価格が下がったことで最高峰のProモデルを購入するハードルが下がっている",
+          "importance": 4,
+          "tip": "Amazonブラックフライデーを活用して値下がりしたiPhone Proモデルの購入を検討してみる"
+        },
+        {
+          "title": "蚊を放ってデング熱を防ぐ逆転発想。4年がかりの実験で感染が約7割減",
+          "url": "https://www.gizmodo.jp/article/2611-wolbachia-mosquitoes-dengue-prevention/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "ブラジルのベロオリゾンテで4年間にわたりデング熱対策の実験が行われた\nボルバキア細菌を保有させた蚊を野外に放出する手法が用いられた\n実験対象地区では6歳から11歳の子どもにおけるデングウイルスなどの感染数が約7割減少した\n感染症媒介蚊の繁殖を逆利用した手法がウイルス感染予防に効果的であることが示された",
+          "importance": 4
+        },
+        {
+          "title": "月の水氷や土壌を資源に。中国の研究チームが開発ロードマップを提案",
+          "url": "https://wired.jp/article/china-lunar-resource-development-roadmap-2050/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "中国の研究チームが地球外資源の開発に向けた3段階のロードマップを提示した\n月を拠点とした資源開発および利活用を目指す構想となっている\n月の極域に存在する水氷の活用が最優先の取り組みとして設定されている\n月の土壌からの酸素生成や現地資材を用いた製造技術の実証を進めていく",
+          "importance": 3
+        },
+        {
+          "title": "タイパ重視な人必見。スキンケアしながら髪が乾く山崎実業の隠れ名品",
+          "url": "https://www.lifehacker.jp/article/2611-amazon-yamazaki-dryerholder-dpt/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "山崎実業towerシリーズのウォール角度調節ドライヤーホルダーを設置するとハンズフリーで髪が乾かせる\n設置作業は10分強で完了し簡単に壁に取り付けることができる\nドライヤーを手で持つ必要がなくなるためブロー中に両手が自由になる\n髪を乾かしながら歯磨きやスキンケアなどの別作業を同時にこなせて時間の節約につながる",
+          "importance": 3,
+          "tip": "壁掛けドライヤーホルダーを導入して髪を乾かす時間を歯磨きやスキンケアと並行して行う"
+        },
+        {
+          "title": "あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11選｜おぼゆ｜移動は徒歩",
+          "url": "https://note.com/oboyu/n/n544826c60a0e",
+          "source": "はてなブックマーク",
+          "category": "健康",
+          "summary": "食事管理アプリあすけんで高得点を維持するためには脂質を抑えつつ十分なタンパク質を確保することが鍵となる\nあすけんを3年間使い続ける中で野菜不足の解消や栄養バランスの細かな調整を行った\nアプリが提示する基準値を参考に毎日の食事内容をチューニングして100点を獲得している\n日々の食材選びを工夫することで脂質過多にならずに必要な栄養素を満たせる",
+          "importance": 3,
+          "tip": "食事管理アプリを活用し夕食前に不足しているタンパク質や野菜の量を調整する習慣をつける"
+        },
+        {
+          "title": "【シニア生活】「バラードを作って」と頼むだけ ─ MuseとSunoをつなぐとあっという間に曲作り",
+          "url": "https://note.com/boscht/n/n955941f27ba4",
+          "source": "note(ライフハック)",
+          "category": "趣味・IT",
+          "summary": "生成AIツールのMuseとSunoを組み合わせることで専門知識がなくても曲作りができる\nバラードなどの作ってほしい曲のイメージを指示するだけで自動的に楽曲が制作される\n従来必要だった複雑な設定や面倒な操作を行わずに短時間で楽曲を完成させられる\nシニア層の趣味としても手軽にDTMや音楽制作を楽しめる環境が整っている",
+          "importance": 2,
+          "tip": "生成AIツールを使って「バラードを作って」などの簡単な指示を入力しオリジナル曲を自動生成してみる"
+        },
+        {
+          "title": "年末年始の買い物リスト整理チェックリスト｜おせち・日用品・セールの買い忘れを防ぐ手順",
+          "url": "https://note.com/lifehack_japan1/n/n30b0f58e0e13",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "12月は買物の量が急増するためその場の判断で買うと買い忘れと重複購入が同時に発生する\nおせちの予約や日用品のまとめ買いやセール品購入はリストと購入時期を決めて管理する\n買い物リストを作る前の第一歩としてまず現在の家の中の在庫状況を確認する\n在庫確認とタイミング管理のチェックリストを導入することで無理のない買い物が可能になる",
+          "importance": 3,
+          "tip": "年末年始の買い出しを始める前にまず家の中の日用品や食材の在庫をすべて点検する"
+        },
+        {
+          "title": "コーヒーを辞めて肩こり、背中のバキバキが無くなった話",
+          "url": "https://note.com/mikocoro/n/ncef17f69eaef",
+          "source": "note(ライフハック)",
+          "category": "健康",
+          "summary": "日常的に飲んでいたコーヒーを断つことで身体の不調や慢性的な疲労が解消された\n長年悩まされていた頑固な肩こりや背中の強烈なバキバキ感がなくなった\n高校時代からブラックコーヒーを愛飲していたがカフェイン断ちが身体の緊張緩和につながった\n日常的なカフェイン摂取を見直すことが体の疲労回復に直結する",
+          "importance": 3,
+          "tip": "長引く肩こりや背中の張りに悩んでいる場合は毎日のコーヒー摂取を一時的にやめてみる"
+        },
+        {
+          "title": "「デスクにMuse、あなたもいかがですか？｜ESP32-S3音声端末を実際に動かしてみた話」",
+          "url": "https://note.com/deskmawari_lab/n/n265bae95aebe",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "ESP32-S3を搭載した小型液晶端末にMuse Gadgets SDK対応ファームウェアを書き込んで自作端末を作成した\nUSB-C直挿しのスマホスタンドを台座にしてデスク上に常設している\n思いついたアイデアを端末に話しかけるだけで文字データに変換されてMuseへ自動送信される\nキーボード入力の手間を省き声だけでデスクから即座にメモを残せる環境が実現する",
+          "importance": 2,
+          "tip": "デスク上に音声認識端末やメモアプリを常備し思いついた瞬間に声でメモを残す仕組みを作る"
+        },
+        {
+          "title": "SwitchBot AIアートキャンバス2 レビュー｜13.3インチを卓上で使ってわかった、写真より「絵」が似合う額縁",
+          "url": "https://note.com/jaga_farm/n/n7e298513d804",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "13.3インチのSwitchBot AIアートキャンバス2は写真を鮮明に見せるよりも絵画を飾る用途に適している\nスマホから希望する景色の特徴を入力すると約1分でAIが画像を生成してキャンバスに表示する\n落ち着いた街並みや風景画などを部屋の雰囲気に合わせて手軽に切り替えて飾ることができる\n卓上や部屋の壁に本物の額縁に入った絵画のように自然な質感でデジタルアートを表示できる",
+          "importance": 3,
+          "tip": "スマートフォンで生成したAI画像をデジタル額縁に送って部屋のインテリアとして飾る"
+        }
+      ]
     }
   }
 }
