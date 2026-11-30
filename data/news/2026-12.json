@@ -1,0 +1,162 @@
+{
+  "month": "2026-12",
+  "days": {
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "tech": [
+        {
+          "title": "PHPの脆弱性対応の舞台裏、今後選ばれる技術の条件とは - OSSに生きるマーケター吉政が語る「IT市場深読み」(17) - マイナビニュース",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTDJPeFYyWVRCMTlYbEVVZkNWYTQ4SFVRcjVVZkswbUo1WFBnVzQza09manFoNHJqRklJbWt6NnVYWWNwSjR1cnZHSWNRWHY3dFFuYlprNXFNc0xQUmlhbXNn?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース",
+          "summary": "オープンソース言語であるPHPにおける最新のセキュリティ脆弱性修復プロセスの実態が明かされた\nセキュリティ問題への迅速なパッチ適用とコミュニティの持続的支援体制の重要性が示された\n今後のシステム開発において継続的な安全性が保証される技術選定の判断要件が提示された",
+          "importance": 3
+        },
+        {
+          "title": "【防衛技術から災害対応・離島通信への応用も視野に】NECが地上と空中をつなぐ「立体的な通信網」の共同研究を開始 - DXマガジン",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YTDNWN0ZucURmaDlEN1ZyNmUwelNnZWh3VmxFTXZQaXF0WjBnSFRiNlR3cGViR2p5OXNCRjZ1enBqUU1MdzgydzQxN2lad2s?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース",
+          "summary": "NECが地上インフラと空中の通信拠点をシームレスに結ぶ立体通信網の共同研究を開始した\nHAPSやドローンを活用して上空から通信エリアを補完するマルチレイヤー構造を検証する\n災害発生時の通信復旧、離島・山間部の通信環境改善、防衛通信領域への適用を目指す",
+          "importance": 3
+        },
+        {
+          "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+          "url": "https://zenn.dev/bishi/articles/20261130a_article",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "ESP32（ESP-IDF/FreeRTOS）向け軽量タスクフレームワーク「erf」が公開された\n1つのタスクへの処理過多や実行順序の揺らぎ、キュー溢れによるメッセージ消失問題に対処する設計が盛り込まれている\nタスク管理と通信処理の標準パターン化によりファームウェアの動作安定性と保守性が向上する",
+          "importance": 3
+        },
+        {
+          "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+          "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "開発チームの運用自動化を担うバックグラウンドAIエージェント「haro」の実用事例が公開された\n朝会のノート作成、議事録整理、リリースノート下書き作成、Slack上の議論起票などの日常業務を自動処理している\nチームメンバーからの指示に応じてプロシージャやタスク完了処理を自律的に修正・改善する構造を備える",
+          "importance": 4
+        },
+        {
+          "title": "Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」",
+          "url": "https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "Claude指示用ファイル「CLAUDE.md」の記述量増大による指示無視や誤動作を防ぐリファクタリング手法「AIZAP」が提案された\n冗長なコンテキストや重複指示を圧縮し整理することでトークン消費を抑え認識精度を回復させる\nルール記述を簡潔に保つことで同一の修正指示を繰り返す二度手間を防ぎプロンプト評価の精度が向上する",
+          "importance": 3
+        },
+        {
+          "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+          "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "セキュリティや権限設定によりMicrosoft 365 CopilotでSkill機能が制限されている環境での代替運用法が検証された\nOneDrive上のプロンプト定義ファイルをCopilotから直接読み込ませて処理させる回避構成を確立した\n環境制限下であっても定義済みのプロンプト資産を再利用し定型タスクの実行精度を高めることが可能になった",
+          "importance": 3
+        },
+        {
+          "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+          "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+          "source": "Zenn",
+          "category": "個人開発・実践事例",
+          "summary": "VimおよびNeovimのエディタバッファ上で動作するテキストベースのローグライクゲーム「goda-rogue.vim」（v0.1.0）がリリースされた\nグラフィック画像を使用せず全角文字や漢字を用いてマップやキャラクターを表現している\n30階建てのダンジョン「はじまりの洞窟」を含めエディタ内で完結するプレイ環境を実現した",
+          "importance": 3
+        },
+        {
+          "title": "3週間、毎日記事を出して売上0円——AIに「手順」ではなく「目的の数字」を見せる",
+          "url": "https://note.com/lithe_ibis989/n/n07b7e37bb35a",
+          "source": "note(AI)",
+          "category": "個人開発・実践事例",
+          "summary": "AIエージェントに固定スケジュールでの自動投稿手順を指示して運用した結果、3週間連続で投稿されたが売上成果に結びつかなかった\n作業手順の遵守のみを目標に設定するとAIは目的達成ではなくタスク消化を優先して行動することが確認された\nAIを自律運用する際は作業ステップではなく達成すべき具体数値や目的を指示・評価軸に設定する必要があると結論付けられた",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "iPadに「79gのマウス」を足したら、MacBookを持ち歩く必要がなくなった",
+          "url": "https://www.lifehacker.jp/article/2610-lht-logicool-mobi-fold-review-upe/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "ロジクールの「Mobi Fold」は折りたたみ構造を採用したわずか79gの軽量マウスである\nポーチの隙間に収まるコンパクトなサイズ感で手軽に持ち出せる\n小型でありながら十分な操作性を備えており外出先での作業効率を高めてくれる\niPadと組み合わせることでパソコンを持ち歩かずに快適な作業環境を構築できる",
+          "importance": 3,
+          "tip": "外出時の荷物を減らしたいときは折りたたみ式マウスなどの軽量小型ギアを活用してみる"
+        },
+        {
+          "title": "「何もしない時間」が至高に。Amazonの無重力チェアが快適すぎた",
+          "url": "https://www.lifehacker.jp/article/2611-amazon-amazonbasics-zerogravitychair/",
+          "source": "Lifehacker",
+          "category": "ライフスタイル",
+          "summary": "Amazonベーシックのゼログラビティーチェアは身体をしっかり伸ばしてリラックスできる一脚である\n長時間のデスクワークや家事で疲れた身体を効果的に休ませることができる\n自宅でのリラックスタイムからアウトドアまで幅広いシーンで活用できる\n手軽に極上の休憩空間を作り出せる優れた快適性が魅力である",
+          "importance": 3,
+          "tip": "長時間作業の合間に身体を大きく伸ばして休めるリラックスチェアを取り入れてみる"
+        },
+        {
+          "title": "積読（つんどく）のハードルがめちゃくちゃ下がる。「出版社が考えた本棚」が画期的だった",
+          "url": "https://www.gizmodo.jp/article/2611-cross-media-tsundoku-holder-review/",
+          "source": "Gizmodo",
+          "category": "ライフハック",
+          "summary": "クロスメディア・パブリッシングの積読ホルダーは重さ2.2kgで高い安定感を持っている\n本を積み重ねて収納しても倒れにくくスマートに保管できる\n上に載っている本をどかすことなくお目当ての1冊へ直接アクセスできる\n本を取り出す手間を減らすことで積み読解消や読書開始のハードルを下げる",
+          "importance": 3,
+          "tip": "読みたい本が奥や下に埋もれないようアクセスしやすい構造の本棚やホルダーを取り入れる"
+        },
+        {
+          "title": "Google マップの到着予定時間。早めることができます",
+          "url": "https://www.gizmodo.jp/article/2611-google-maps-eta-faster/",
+          "source": "Gizmodo",
+          "category": "ライフハック",
+          "summary": "Googleマップの到着予定時間は移動時の工夫次第で前倒しすることが可能である\n徒歩移動では意識して早歩きをすることで予測された時間よりも早く到着できる\n他の交通ナビアプリの併用やルートの見直しにより移動全体の効率を高められる\n提示された予測時間を基準としながら自分のペースを調整して目的地へ向かえる",
+          "importance": 3,
+          "tip": "Googleマップの徒歩ルート移動時は意識して早歩きをして到着時間を前倒してみる"
+        },
+        {
+          "title": "人間を信頼するように、不完全なAIを信頼できるだろうか？",
+          "url": "https://wired.jp/article/sz-what-if-we-can-never-trust-ai/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "テクノロジーは人間と同じように完全無欠な存在にはなり得ないという現実がある\nAIについてもエラーや不完全さがあることを前提とした付き合い方を考える必要がある\n技術に完璧さを求めるのではなく欠点をどこまで受け入れられるかが問われている\nAIの限界を理解した上で信頼関係をどのように構築していくかを模索することが求められる",
+          "importance": 4
+        },
+        {
+          "title": "軽自動車より小さな超小型EV、フィアット「トポリーノ」でNYの街を走ってみた",
+          "url": "https://wired.jp/article/fiat-topolino-first-drive/",
+          "source": "WIRED",
+          "category": "モビリティ",
+          "summary": "フィアットの「トポリーノ」は一般的な軽自動車よりも小さな超小型電気自動車である\n米国仕様モデルの最高速度は時速約40kmに制限された仕様となっている\n大型車が頻繁に行き交うニューヨークの街中を1週間走らせる実走検証が行われた\n都市部の交通環境における超小型EVの取り回しやすさや実用性が確かめられた",
+          "importance": 3
+        },
+        {
+          "title": "極度の乱視持ちだが、とある店の味噌ラーメンを食べると約10分間だけ視界が良好になる不思議…検証をしてみると食べる前からその現象は発生しており効果があった人は他にも",
+          "url": "https://togetter.com/li/2776890",
+          "source": "はてなブックマーク",
+          "category": "趣味・話題",
+          "summary": "極度の乱視を持つ人物が特定の店の味噌ラーメンを食べると約10分間だけ視界が良好になる現象が発生した\n通りすがりの人の表情がはっきり見えるほど効果が高く再現率は100%を記録している\n検証の結果食べる前の店内に入った段階からすでに効果が現れていることが判明した\n投稿者だけでなく同様に視界が良くなる現象を経験したという声が複数寄せられている",
+          "importance": 2
+        },
+        {
+          "title": "エスコンフィールドの負担で衰退する街、北広島市。｜7inchslug",
+          "url": "https://note.com/7inchslug494949/n/n46c8438215d5",
+          "source": "はてなブックマーク",
+          "category": "ビジネス・社会",
+          "summary": "北海道日本ハムファイターズの新本拠地エスコンフィールドは開業2年目を迎えた\n初年度の熱狂が落ち着いたことで球場オープンに伴う特需の終わりが見え始めている\n球場関連の負担が北広島市の財政や市民の生活コストに重い影を落としている\nボールパークとしての華やかさの裏で市民感情や地域経済への深刻な影響が表面化している",
+          "importance": 4
+        },
+        {
+          "title": "【大庭コミック劇場】指先が教えてくれたこと　～69歳、元SEの手指トラブル奮闘記　（第3話）",
+          "url": "https://note.com/yukio_ohba/n/nedf39e18fdaf",
+          "source": "note(ライフハック)",
+          "category": "ヘルスケア",
+          "summary": "手根管症候群とバネ指という手指のトラブルに直面した69歳の元SEが手術を経て症状を克服した\n長年のPC作業による影響や病気との向き合い方を自身の体験に基づき記述している\nChatGPTを活用したAI作画によって一連の闘病記録を漫画形式で分かりやすく表現している\n手指の不調や疾患に悩む人に向けて回復までのプロセスや実体験の知見を伝えている",
+          "importance": 3,
+          "tip": "手指の違和感や痛みを感じたら放置せず手根管症候群などの専門的なケアや受診を検討する"
+        },
+        {
+          "title": "「空いてる時間をねらったら、みんな同じことを考えていた」を招く『ネメシス』",
+          "url": "https://note.com/nagare_guide/n/nb5332bce80ba",
+          "source": "note(ライフハック)",
+          "category": "思考・ライフハック",
+          "summary": "空いている時間を狙って訪問すると周囲も同じことを考えて結果的に混雑する現象が起きる\n人々の思考や行動選択の裏返しによって意図した結果と反対の状況が生じる構造を示している\n日々の選択や結果は個人の行動とその時の心の持ち方や流れの組み合わせで構成されている\n全体行動のパターンを考慮してタイミングを調整することで裏目を回避する視点が得られる",
+          "importance": 3,
+          "tip": "空き時間を狙う際は周囲も同じ思考に陥りやすいことを前提にあえて時間帯をずらしてみる"
+        }
+      ]
+    }
+  }
+}
