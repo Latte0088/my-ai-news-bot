@@ -157,6 +157,179 @@
           "tip": "空き時間を狙う際は周囲も同じ思考に陥りやすいことを前提にあえて時間帯をずらしてみる"
         }
       ]
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "tech": [
+        {
+          "title": "ゼロデイ攻撃 AI悪用で拡大恐れ - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhWXNwVW1PSmg1bUViYmdIcG1NUTYxNnVVOXd2UHpGbVFMMkVTTzZSRHhZa0NyUGFGVVhTbnMyWlN1YUk4alpYOTN4alJPLTdN?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AIニュース",
+          "summary": "AIの悪用により未知の脆弱性を狙うゼロデイ攻撃が大幅に拡大する懸念が高まっている\nサイバー攻撃の自動化や高度化が進行し防衛側の迅速な対応が急務となる\nセキュリティ対策においてAIを活用した事前検知と防御体制の強化が必要視されている",
+          "importance": 4
+        },
+        {
+          "title": "米国株式市場＝続伸、ＡＩ関連株の持ち直し続く 半導体が高い(ロイター) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm1QOVBNWlNHMHhpN28xNTVIREJvV1piMXFDa1VvZ0ZsVU5ZZzhfNFZyb016Ml9BRDdYYUpUOEVFaEVuNG5ncF9TZldDSUJ2ZU5mVlNMeGxSQVZWb1kwdXpLMTlRVUpRSldPM2dRS0k3YXJ3YW5qU1RfZ05pVUVvajI5STYxWFk?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AIニュース",
+          "summary": "米国株式市場でAI関連銘柄や半導体株の買い戻しが続き相場を牽引している\nハイテク銘柄を中心に投資家心理が改善し市場全体で続伸傾向となっている\nAI関連技術への持続的な需要期待が半導体メーカーの株価上昇を支えている",
+          "importance": 3
+        },
+        {
+          "title": "Linux技術者認定「LinuC」レベル1・2を6年ぶりに改定、AIが提示した設定・手順の妥当性を問う出題を拡充 - IT Leaders",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdVZUdXh0N0VySmk5OEc5UW83a01YdEI0RkVZSlFTb2JRcjlzT0FGVDBKeFJaY2diMWlVMW1LSlN2WTA4Mi1hUHpnWVllMjlzc2hn?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AIニュース",
+          "summary": "Linux技術者認定試験LinuCのレベル1およびレベル2が6年ぶりに改定される\nAIが出力した設定ファイルや運用手順の妥当性を人間が評価・判断できるかを問う問題が拡充される\n単なるコマンド記憶だけでなく生成AI時代の実務に適応した検証・評価能力が求められる内容となる",
+          "importance": 4
+        },
+        {
+          "title": "PHPの脆弱性対応の舞台裏、今後選ばれる技術の条件とは - OSSに生きるマーケター吉政が語る「IT市場深読み」(17) - マイナビニュース",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTDJPeFYyWVRCMTlYbEVVZkNWYTQ4SFVRcjVVZkswbUo1WFBnVzQza09manFoNHJqRklJbWt6NnVYWWNwSjR1cnZHSWNRWHY3dFFuYlprNXFNc0xQUmlhbXNn?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AIニュース",
+          "summary": "オープンソース言語であるPHPにおける最新の脆弱性対応プロセスの背景が整理されている\n今後のIT市場において長期的に選ばれ続ける技術には迅速なセキュリティ修復体制が不可欠である\nエコシステムの持続可能性と安全性を担保する運用設計の重要性が高まっている",
+          "importance": 3
+        },
+        {
+          "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+          "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": ".claude/rules/配下に機能名とファイルパスをマッピングしたMarkdown表を配置する構成を実施した\n仕様書上の日本語名からファイルが特定しづらい機能においてツール呼び出し回数が7回から2回へ減少した\n目的のファイルを特定する所要時間が約25秒から約8秒へと大幅に短縮される結果を得た",
+          "importance": 4
+        },
+        {
+          "title": "エージェントサンドボックスに弾力性を与える2026",
+          "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Docker SandboxesのmicroVM分離やGoogle CloudのAgent Substrateなどサンドボックス環境のエコシステムが大きく変化している\nkagentのAgent Substrateへの移行やModalの動向を踏まえたエージェント実行環境の弾力性向上が進む\nAIエージェントの安全な実行とスケーラビリティを両立するためのインフラ設計プラットフォームが高度化している",
+          "importance": 4
+        },
+        {
+          "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
+          "url": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "フロントエンドを中心にした成果物作成においてバックエンド技術への理解不足が課題となる\nSpring Bootなどのエンタープライズバックエンドフレームワークの役割や概念を把握することがエンジニアの基盤として重要である\nWeb開発におけるフルスタックな視点とシステム全体のデータフローを理解する必要がある",
+          "importance": 3
+        },
+        {
+          "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
+          "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "RAG不要論が定期的に話題に上るものの実際には新たな手法や構造化RAGが増加している\n新しい手法が登場する際に定型句として用いられる背景があり要素技術の進化が継続している\n最新の高度化されたRAGアーキテクチャとその実用性が整理されている",
+          "importance": 4
+        },
+        {
+          "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+          "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+          "source": "Zenn",
+          "category": "実践事例",
+          "summary": "Rustおよびwgpuを用いて複数の撮影画像から3D Gaussian Splattingデータを生成するアプリを開発した\nCOLMAPデータと撮影画像を入力としGaussianの学習処理からPLYファイルの出力までを実行する仕組みを構築した\n描画処理だけでなく学習アルゴリズムの内部構造を自作実装を通じて分析・検証している",
+          "importance": 4
+        },
+        {
+          "title": "AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編",
+          "url": "https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "コーヒー焙煎の実務現場においてAIでは把握困難な感覚的・物理的な文脈やデータの伝え方を検証した\n店舗未経験から焙煎機を購入し実際に豆を焼き続けるプロセスを通じて実世界のドメイン知識を整理した\nテキストデータ化しにくい人間の身体的経験や非言語情報をAIに理解させるプロンプト設計や伝達アプローチを実践した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "サングラスとしても使える。音もこだわったXiaomi「スマートグラス」",
+          "url": "https://www.lifehacker.jp/article/amazon-short-xiaomi-smartglass-2611-bbg/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "Xiaomiから「普通のメガネ」に極限まで近づけたデザインのスマートグラスが登場\nガジェット特有の主張を排し日常生活に違和感なく溶け込む見た目を実現\nサングラス機能に加え優れた音質と快適な装着感で音声コンテンツを楽しめる",
+          "importance": 3,
+          "tip": "メガネ型のオーディオデバイスを活用して移動中の音声リスニングを快適にしてみる"
+        },
+        {
+          "title": "フォームローラーを1ヵ月毎日継続したら、こんなに変化があった！",
+          "url": "https://www.lifehacker.jp/article/amazon-sale-form-review-lla/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "フォームローラーを1ヶ月間毎日使い続けたリアルな身体の変化を記録\nデスクワークによる背中の強いコリや脚のむくみが明確に軽減\n不調の解消により仕事中の集中力やパフォーマンス向上にも効果を発揮",
+          "importance": 3,
+          "tip": "仕事の休憩時間や終業後にフォームローラーで背中と脚をほぐしてみる"
+        },
+        {
+          "title": "洗面所のEchoを浮かせたい。山崎実業の「ルーターラック」がちょうどよかった",
+          "url": "https://www.lifehacker.jp/article/2611-yamazaki-router-rack-echo-spot/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "山崎実業のルーターラックを流用してAmazon Echo Spotを洗面所の壁に固定\n水回りのデッドスペースを有効活用し整頓された空間を実現\n端末とコード類が浮くことで台座周りの拭き掃除が圧倒的にスムーズ化",
+          "importance": 3,
+          "tip": "洗面所やデスクの小物を壁面ラックで浮かせて直置きを減らしてみる"
+        },
+        {
+          "title": "Samsungも二足歩行ロボ開発中らしい。折りたたみスマホの技術を採用、来年のCESでお披露目か？",
+          "url": "https://www.gizmodo.jp/article/samsung-humanoid-robot-hr-ces-2027/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "Samsungが初となる二足歩行人型ロボット「Human Reference」を開発中\n身長約175cm・体重75kgの体格でCES 2027での公開が期待されている\n繊細な指の駆動部分には折りたたみスマホで培ったヒンジ構造の技術を応用",
+          "importance": 4
+        },
+        {
+          "title": "かつて世界最大だった南極最古の氷山が崩壊寸前",
+          "url": "https://www.gizmodo.jp/article/antarcticas-oldest-largest-iceberg-is-turning-an-ominous-blue-color-emy/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "1986年に南極から分離した世界最古かつ最大級の氷山「A-23A」が消失寸前\n南大西洋の暖かめな海域へ流されたことで溶出と崩壊が急速に進行\nNASAの衛星画像によって氷山全体の構造崩壊が最終段階にあることが確認された",
+          "importance": 4
+        },
+        {
+          "title": "ケアする人のケアを日常に組み込むということ｜Social Innovation",
+          "url": "https://wired.jp/article/sz-social-innovation-care-for-the-carers/",
+          "source": "WIRED",
+          "category": "社会",
+          "summary": "医療や福祉現場などで他人を支える支援者自身をケアする重要性を提起\n世田谷記念病院の「2Co HOUSE」にて先進的なサポートの試みを実践\n一時的な施策ではなく日常の業務や生活空間の営みに支援体制を自然に組み込む",
+          "importance": 3,
+          "tip": "身近で誰かをサポートしている家族や同僚に一言ねぎらいの声をかけてみる"
+        },
+        {
+          "title": "祈りもスマートリングで。キリスト教徒向けウェアラブルが登場",
+          "url": "https://wired.jp/article/smart-ring-goes-to-church/",
+          "source": "WIRED",
+          "category": "カルチャー",
+          "summary": "キリスト教徒の信仰生活をサポートする専用スマートリングが登場\n十字架が発光するデザインや日々の祈りを音声で記録する機能を搭載\nヘルスケア用途が中心だったウェアラブル端末の新しい活用可能性を示している",
+          "importance": 3
+        },
+        {
+          "title": "アニメの中の宇宙人：第2回_ 1965年の宇宙少年──宇宙人が「世界観」に変わるとき",
+          "url": "https://wired.jp/article/ryota-fujitsu-aliens-in-anime-2/",
+          "source": "WIRED",
+          "category": "趣味・カルチャー",
+          "summary": "1965年の作品を出発点として日本アニメにおける宇宙人描写の変遷を考察\n宇宙人が単なる敵や珍しい存在から作品の「世界観」そのものを構築する要素へ変化\n作品の系譜を読み解くことで時代ごとの社会意識や表現技術の進化が判明",
+          "importance": 2
+        },
+        {
+          "title": "ベトナム料理人の1人家鍋「フォー・ガー風 スパイス鶏鍋」。フォーのスープで鍋を作ったらシメまで最高だった - メシ通 | ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/mesitsu/entry/kiyamamoto/2026-01370",
+          "source": "はてなブックマーク",
+          "category": "グルメ",
+          "summary": "ベトナムの定番麺料理フォーのスープをベースにした1人用スパイス鶏鍋のレシピ\n肌寒い季節に身体をしっかり温めるスパイシーな味わいが特徴\n具材の旨味が溶け出したスープを活かして最後のシメまで存分に楽しめる",
+          "importance": 3,
+          "tip": "市販の鍋スープの代わりにフォーのスープを使ってアジアン鍋を作ってみる"
+        },
+        {
+          "title": "【自分の状況を、AIにどう伝えればいいか分からない】『前提メモ』でAIに事情を正しく渡す技術",
+          "url": "https://note.com/k_lifehack/n/n54afefaf98a7",
+          "source": "note(ライフハック)",
+          "category": "ビジネス・AI",
+          "summary": "AIに自分の状況に合った正確な回答を出させるための「前提メモ」活用テクニック\n背景情報がない質問では一般的すぎる回答や見当違いな手順が返ってきがち\n人数や制約条件などの前提をあらかじめ書き出して一緒に渡すことで出力精度が劇的に向上",
+          "importance": 3,
+          "tip": "AIに質問する前に自分の現在の状況や制約条件をメモに書き出して一緒に提示してみる"
+        }
+      ]
     }
   }
 }
