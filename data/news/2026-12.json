@@ -330,6 +330,171 @@
           "tip": "AIに質問する前に自分の現在の状況や制約条件をメモに書き出して一緒に提示してみる"
         }
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "tech": [
+        {
+          "title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報 - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdFlNWUJtQmZWZVJNRU1Ra0FqSkh3NTVQNVUxeVk4NGlRTVh1eFNiRXc1RmdaQUdTcnB4ay1xbVNMOExwX1VrenNEcWdoTDRkaTZ6Uw?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "オックスフォード大学の「今年の言葉」にAI生成の政治的誤情報を意味する「スロパガンダ」が選出された\n生成AIを用いて量産される不当な情報拡散や政治的プロパガンダの急増が背景にある\nAI技術の発展に伴う社会的な情報環境の悪化と課題を強烈に象徴する現象として捉えられている",
+          "importance": 4
+        },
+        {
+          "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった - WirelessWire News",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vcVM5Y2xtbHI2V0lQcUJyLWU3V3N2MGVqOXAteGtoWkpyMnQxYU40N29Xa0pRNzBVeEFZSUFSUWFqbGZXTm9XUkxjTVhjYkU?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "既存のアプリケーションを呼び出すのではなくAIが都度必要なアプリを動的に生成するOS構造が登場している\nシステム全体の基礎構造がAI中心に再定義され従来のアプリケーションや画面操作の概念が大きく変容した\nソフトウェア開発やユーザーインターフェースにおける重大な構造的パラダイムシフトが進んでいる",
+          "importance": 4
+        },
+        {
+          "title": "全社員のFDE化を目指す--DXCテクノロジーがAIビジネス戦略を説明 - ZDNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5faGFyZHUwSE4tMGVIRm10bngtUHEwQ1NmVi1fX3hRaktqajhRRGl6YzJIR0tpbVlwZmM5Y1BZX21hZXJ6dERTWE4xWDM1M2l3eUU0?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "DXCテクノロジーが全社員をフルデプロイメントエンジニア（FDE）化するAIビジネス戦略を発表した\n社内全体でAIツールの導入と技術活用を推進し高度なシステム構築能力の標準化を目指す\n組織全体の生産性向上および変化への迅速な対応力を高める取り組みを展開している",
+          "importance": 3
+        },
+        {
+          "title": "2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ",
+          "url": "https://zenn.dev/bitkey_dev/articles/14e14a3f223874",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "保守負荷が増大していた約2000件の網羅型リグレッションテストを廃止する決定を行った\n実際の利用シナリオを網羅するユーザーストーリーベースのE2Eテスト構造へ全面的に移行した\n開発チーム自らが安全かつ高速にリリースを回せる自動化および可視化体制を構築した",
+          "importance": 4
+        },
+        {
+          "title": "マネジメントされる側の仕事は「文句」を言うこと",
+          "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "1on1ミーティングが進捗共有に終始する問題を解消するためマネジメントされる側の役割を見直した\n部下の本来の任務は業務進捗の報告ではなく違和感や不満、本音といった「文句」を言いにいくことである\n本音の対話を通じて課題の早期検出やチーム内コミュニケーションの健全化が達成される",
+          "importance": 3
+        },
+        {
+          "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+          "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "データをUPDATEで上書きするCRUDモデルと操作履歴を追加記録するイベント駆動モデルを比較した\n金額見積もり機能を題材として両モデルの設計方法および利害関係の整理を実施した\nシステムの要求される監査性や拡張性、複雑度に応じたモデリングの明確な判断基準を定めた",
+          "importance": 4
+        },
+        {
+          "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
+          "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "定期的に叫ばれる「RAG終焉説」に対し実際の技術発展と多様化する実用例を提示して検証した\nAIモデルの機能向上に伴い単なる検索補完を超えた高度なRAG手法や派生技術が急増している\n用途や精度要件に合わせて選択できる最新のRAG構築パターンや設計ノウハウを一覧化している",
+          "importance": 4
+        },
+        {
+          "title": "Muse飲みやってみた【人間主権喪失】",
+          "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "AIエージェント「Muse」に対し飲食店の決定やプラン選定といった意思決定全般を委ねる検証を行った\nAI主導の提案に対して人間が指示に従う形式で行動しエージェントの自律性と対応力を計測した\n人間とAIの主権逆転を含む新しいコミュニケーション体験と実用上の制約・課題を明らかにした",
+          "importance": 3
+        },
+        {
+          "title": "Museありがとう。透析中に作業してくれる。",
+          "url": "https://note.com/proper_snake4320/n/nb2cb4e284676",
+          "source": "note(AI)",
+          "category": "実践事例",
+          "summary": "透析治療で身体的な行動が制限される時間帯にAIエージェント「Muse」に業務作業を自動代行させた\nあらかじめ設計した一連の作業フローをAIに任せることで治療中も作業を止めない環境を構築した\n身体的制約や移動制限がある状況下での自律型AIエージェントによる生産性補完の有効性を確認した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "体が軽くなった！疲れやコリ、むくみにゴリゴリ効くマッサージスティック【今日のライフハックツール】",
+          "url": "https://www.lifehacker.jp/article/2612_lht_igname_massage_stick-pma/",
+          "source": "Lifehacker",
+          "category": "ヘルスケア",
+          "summary": "フォームローラーのように場所を取らず手軽に全身のコリやむくみをほぐせる\nイナーメの「マッサージスティック ドットカット」は座ったままでもケアできる使い勝手の良さがある\n運動前後の筋膜リリースやデスクワーク中のふくらはぎケアなど日常の多様な場面で活用できる",
+          "importance": 3,
+          "tip": "デスクワークの休憩中に座ったままマッサージスティックでふくらはぎや太ももを揉みほぐしてみる"
+        },
+        {
+          "title": "頑張らない日のごちそう。レンチンで土鍋ごはんとおかずが作れる「かとはん」",
+          "url": "https://www.lifehacker.jp/article/machi-ya-katohan-start-996804/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "有田焼の土鍋どんぶり「かとはん」を使うことで電子レンジで1合の炊きたてごはんが作れる\n専用の中皿をセットすることでご飯の炊飯と同時におかずの加熱調理が可能になる\n直火調理や電子レンジ加熱後の冷蔵保存にも対応し毎日の自炊にかかる手間を大幅に削減できる",
+          "importance": 3,
+          "tip": "電子レンジでご飯とおかずを同時調理できる土鍋どんぶりを取り入れて夕食作りの手間を省く"
+        },
+        {
+          "title": "組み立て不要。 サンワの昇降デスク・天板角度で理想の姿勢をキープ",
+          "url": "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "サンワダイレクトのガス圧式折りたたみ昇降デスク「100-ERD055」は購入後の組み立て作業が不要である\n作業内容や体格に合わせて天板の高さや傾斜角度を自由に調節できる\n長時間のデスクワークによる首や肩の深刻なコリや姿勢の乱れを防止するのに役に立つ",
+          "importance": 3,
+          "tip": "作業中にデスクの高さや天板の角度を調整し首や肩へ負担がかからない理想の姿勢を保つ"
+        },
+        {
+          "title": "ゲームボーイのカセットを音楽カセットに変えるスピーカー、ついに販売スタート",
+          "url": "https://www.gizmodo.jp/article/2612-retro-song-bird-gameboy-speaker/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "クラウドファンディングサイトKICKSTARTERにて「Retro Song Bird」の販売が開始された\n実物のゲームボーイ用カセットを挿し込むことで該当ゲームのBGMを再生できる仕組みになっている\nレトロゲームの思い出の音楽を手軽にインテリアスピーカーとして楽しめる",
+          "importance": 2
+        },
+        {
+          "title": "脱・ミシュランマン。パタゴニアの「完全防水ダウン」は、スーツもいけるのに吹雪も完封する",
+          "url": "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/",
+          "source": "Gizmodo",
+          "category": "ファッション",
+          "summary": "パタゴニアの「ジャクソン・グレイシャー・ジャケット」は700フィルパワーの保温性と完全防水シェルを兼ね備える\n雪国での4日間の着用テストにおいて激しい吹雪や極寒の気候を完全に防ぎ切る性能を発揮した\nダウン特有の着膨れを抑えたスマートなシルエットによりビジネスのスーツスタイルにも合わせやすい",
+          "importance": 3,
+          "tip": "通勤着とアウトドア防寒着を兼用できる完全防水ダウンジャケットを選択肢に入れてみる"
+        },
+        {
+          "title": "種なしベリーに低木サクランボ──ゲノム編集は食の未来を担うのか",
+          "url": "https://wired.jp/article/sz-seedless-blackberries-cherry-bushes-future-of-food/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "農業大手やスタートアップ企業が遺伝子編集技術CRISPRを活用した新作物の開発を進めている\n食べやすい種なしベリーや収穫しやすい低木のサクランボなど生産者と消費者の双方に有利な品目が登場している\n先進的な科学技術によって生み出されたゲノム編集食品が広く市場や一般消費者に受け入れられるかが注目されている",
+          "importance": 4
+        },
+        {
+          "title": "まもなく見ごろの「ふたご座流星群」は、どうすれば観測できる？",
+          "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "三大流星群の1つである「ふたご座流星群」が12月半ばに見ごろのピークを迎える\n流星が多く出現する日時や方角のほか街灯の影響を受けにくい適切な観測条件がまとめられている\n防寒対策や観測環境の準備を事前に行うことで夜空に流れる多くの流星を観察できる",
+          "importance": 3,
+          "tip": "12月半ばのふたご座流星群の極大日に合わせて街灯が少ない観測場所と防寒着を準備しておく"
+        },
+        {
+          "title": "AnthropicのAI研究が投げかけた、耐量子暗号の安全性への疑問",
+          "url": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "AIが既存の暗号技術を解読したという噂の広がりを受けてAnthropicが最新の研究成果を公表した\n公表された研究内容は直ちに現行の暗号通信に脅威を及ぼすものではないとされている\n将来的な耐量子計算機暗号の安全性検証や評価に対して重要な影響を与える可能性を示している",
+          "importance": 4
+        },
+        {
+          "title": "ローソン、店内調理ロボで出来たてラーメン 399円から",
+          "url": "https://www.watch.impress.co.jp/docs/news/2161265.html",
+          "source": "はてなブックマーク",
+          "category": "トレンド",
+          "summary": "ローソンが店舗内に自動調理ロボットを導入し注文を受けてから作るラーメンの提供を開始する\n商品は399円からの手頃な価格設定で提供される\nコンビニ店舗で本格的な温かい出来たてメニューを提供する新しい取り組みとして注目されている",
+          "importance": 4
+        },
+        {
+          "title": "お盆や年末年始も座れる！初心者向け・新幹線＆特急の賢い買い方",
+          "url": "https://note.com/tetsu_rail/n/nac765c42c35a",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "駅の「みどりの窓口」減少に伴い混雑期には窓口前に30分以上の長蛇の列ができる事例が増えている\n混雑するお盆や年末年始の時期でも確実に座席指定券を確保するための賢い切符購入ノウハウがある\n初心者でも駅の長長時間待ちを回避してスムーズに新幹線や特急を予約・利用できるようになる",
+          "importance": 3,
+          "tip": "年末年始の移動に備えてみどりの窓口に並ばず切符を購入できるオンライン予約サービスの手順を確認しておく"
+        }
+      ]
     }
   }
 }
