@@ -142,6 +142,56 @@ def test_render_index_weekly_nav():
     assert "週まとめ" in html
 
 
+def test_past_archive_grouped_by_year_and_month():
+    # 年をまたぐデータ: 年見出し→月セクションの階層になり、年・月とも新しい順
+    day = dict(_day(), date="2026-01-05")
+    dates = ["2026-01-05", "2026-01-03", "2025-12-20", "2025-12-01", "2025-11-15"]
+    html = render_index(day, dates)
+    assert '<section id="archive">' in html
+    assert "<h2>🗂 過去のニュース</h2>" in html
+    # 年見出しは新しい順
+    assert html.index("<h3>2026年</h3>") < html.index("<h3>2025年</h3>")
+    # 月セクションのラベル（件数つき）。2025年内では12月→11月の順
+    assert "1月（1日分）" in html
+    assert "12月（2日分）" in html
+    assert "11月（1日分）" in html
+    assert html.index("12月（2日分）") < html.index("11月（1日分）")
+    # 2026年セクションが2025年セクションより前にある
+    assert html.index("1月（1日分）") < html.index("12月（2日分）")
+    # 全ての過去日のリンクがあり、最新日は含まれない
+    for d in ("2026-01-03", "2025-12-20", "2025-12-01", "2025-11-15"):
+        assert f'href="archive/{d}.html"' in html
+    assert 'href="archive/2026-01-05.html"' not in html
+
+
+def test_past_archive_month_days_descending():
+    # 同じ月の中では日付が新しい順に並ぶ
+    day = dict(_day(), date="2026-12-04")
+    html = render_index(day, ["2026-12-04", "2026-12-01", "2026-12-03", "2026-12-02"])
+    positions = [html.index(f'href="archive/2026-12-0{d}.html"') for d in (3, 2, 1)]
+    assert positions == sorted(positions)
+
+
+def test_past_archive_only_latest_month_open():
+    # detailsは直近の月だけ open で、それ以外は畳まれている
+    day = dict(_day(), date="2026-01-05")
+    html = render_index(day, ["2026-01-05", "2026-01-03", "2025-12-20"])
+    start = html.index('<section id="archive">')
+    end = html.index("</section>", start)
+    archive = html[start:end]
+    assert archive.count("<details open>") == 1
+    assert archive.count("<details>") == 1
+    # 開いているのは直近（2026年1月）のセクション
+    assert archive.index("<details open>") < archive.index("1月（1日分）")
+    assert archive.index("1月（1日分）") < archive.index("12月（1日分）")
+
+
+def test_past_archive_absent_when_no_past_dates():
+    html = render_index(_day(), ["2026-11-15"])
+    assert '<section id="archive">' not in html
+    assert "過去のニュース" not in html
+
+
 def test_render_day_page():
     html = render_day("2026-11-15", _day(), "2026-11-14", None)
     assert "2026-11-15" in html
