@@ -52,14 +52,24 @@ def _call_gemini(prompt: str) -> str:
     """Gemini APIを呼び出して応答テキストを返す。
 
     gemini-2.5-flashは新規ユーザー向けに提供終了（404 NOT_FOUND）しているため、
-    gemini-3.6-flash を優先し、失敗した場合は gemini-3.8-flash にフォールバックする。
+    Gemini 3系のFlashを優先する。需要過多（503 UNAVAILABLE）でFlash系が
+    全滅する場合に備え、別系統のFlash-Lite（gemini-3.5-flash-lite /
+    gemini-3.1-flash-lite）と現行世代の gemini-4-hydrogen も候補に入れている
+    （いずれも安定版で構造化出力に対応。gemini-2.5系は提供終了または
+    過去の利用者限定のため候補にしない）。
     各モデルへのAPI呼び出しは最大3回まで再試行する。
     """
     if not GEMINI_API_KEY:
         raise ValueError("GEMINI_API_KEY が環境変数に設定されていません。")
 
     client = genai.Client(api_key=GEMINI_API_KEY)
-    candidate_models = ['gemini-3.6-flash', 'gemini-3.8-flash']
+    candidate_models = [
+        'gemini-3.6-flash',
+        'gemini-3.8-flash',
+        'gemini-3.5-flash-lite',
+        'gemini-3.1-flash-lite',
+        'gemini-4-hydrogen',
+    ]
 
     for model_name in candidate_models:
         for attempt in range(1, 4):
