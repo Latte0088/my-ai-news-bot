@@ -495,6 +495,171 @@
           "tip": "年末年始の移動に備えてみどりの窓口に並ばず切符を購入できるオンライン予約サービスの手順を確認しておく"
         }
       ]
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "tech": [
+        {
+          "title": "米IT大手8社が異例の共同声明「新たな暗号技術」へ早急な移行呼びかけ - テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kdHZTWkUyY0VRbWpEc2lrTjVTa2t3SjdCNWpEbk45QXFNaXRvZjVuY0gwSUFYQ3N6c1JrUExDUUIwS0ZxV0pzRUE2Y2JNbE54NWc2VWFtS0lja1UyT2ZxVmdWNzlDQ3lZNk9mSloyTnZsQXUzTm1JT1Rn?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界動向",
+          "summary": "米IT大手8社が共同で声明を発表し、AIの進歩が既存の暗号技術の安全性に影響を及ぼし始めていることを受けて、より安全性の高い新たな暗号技術への早急な移行を強く呼びかけた。\nこの動きは耐量子暗号などへの移行を急ぐ米政府の指針を支持するものであり、セキュリティのパラダイムシフトが求められる契機となっている。",
+          "importance": 5
+        },
+        {
+          "title": "「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】 - 窓の杜",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ZUFSR1RTbUplRGhQVlE2ZTRNNzVOUmZDYk9VUlh0NmRWV3lkRjBEaDBxeTBJc3NtYmFjcmhuUUVabUIxNEFGMUhHVkR6SkYyd1RhWjJfQTU4MF9rMEZFUng5cTJ2NUVsZjBJcUZPNHQtVXhLNTVmQzFwLVE?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界動向",
+          "summary": "高精度な汎用ゲームエージェント「Lumine 2」が登場し、ローカル環境で動作するAI PC上で「サイバーパンク2077」をクリアできる性能を示した。\nAIがテキストや画像認識にとどまらず、複雑なインタラクティブ環境やリアルタイムの意思決定を伴うタスクをローカルで自律実行できるレベルに到達していることを示している。",
+          "importance": 4
+        },
+        {
+          "title": "暗号資産の時価総額2兆ドル割れ、米IT大手の暗号技術巡る警告受け（ロイター） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82VWozRGNlWE1qNktYcEQ0UVhXX0cxYWJTSUhjOGh4RkxjZDVZdFI1VGt3Q21KNjVnT0ZubkZyd29JM1otQmgwZFpPMlJnUEJDd1VhWnI5clVSNFh4dE80c2hXMWtGYTZvZnlpSVhQNUJucUxUaEFpMmpaSWc3MHM?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界動向",
+          "summary": "米IT大手がAIの進化に伴う暗号技術の脆弱性に警告を発した共同声明を受け、暗号資産市場に動揺が走り、時価総額が2兆ドルを割り込む急落を記録した。\nAIの能力向上とセキュリティリスクの顕在化が、金融市場や暗号技術の根幹に直結する大きなインパクトを与えている。",
+          "importance": 4
+        },
+        {
+          "title": "AI売上221％増、167億ドル――世界はなぜ『カスタムチップ』に注目するのか",
+          "url": "https://note.com/legit_jaguar4251/n/ncdbe80e0f252",
+          "source": "note(AI)",
+          "category": "IT・AI業界動向",
+          "summary": "ブロードコムがOpenAI向けに開発したカスタムAIチップ「Jalapeño」の出荷を進めており、推論処理においてNVIDIA製品を上回る性能を約半分のコストで実現していることが報じられた。\n同社のAI半導体売上高は前年同期比221%増の167億ドルに達しており、AIインフラにおけるNVIDIA以外のカスタムチップ（XPU）への移行と需要の拡大が加速している。",
+          "importance": 4
+        },
+        {
+          "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+          "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Antigravityの/swarm機能を用いて92件のバックログを12時間走らせた実検証の結果、素のままではワーカーの自律性が十分に発揮されず、平均6.4体のうち実際に稼働したのは2.8体にとどまった。\n84回の並列マージのうち47回でコンフリクトが発生し合計405行のコードが失われるなどの課題が明らかになり、エージェントスウォーム開発の実運用におけるボトルネックと対策の重要性が示された。",
+          "importance": 4
+        },
+        {
+          "title": "LLM RL 学習が崩壊する場合にまず調査すべきこと",
+          "url": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "LLMの強化学習（RL）において学習が途中で崩壊する原因の中でも、比較的発生しやすく調査もしやすい「Training/Inference Mismatch」を最初に確認すべきであると解説している。\n大規模計算の効率化のために学習と生成を独立した別エンジン（例：Megatron-LMと生成エンジン）で処理する構成をとるシステムにおいて、両者の不整合が学習の安定性に大きな影響を与える。",
+          "importance": 4
+        },
+        {
+          "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+          "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "AIコーディングエージェントの利用手法として、1問1答のチャット形式や1つのゴールを与えて自律ループを回す手法に加え、複数のワーカーを連携させるスウォーム開発の仕組みと利点を解説している。\nAntigravityの/swarm機能を活用したテスト用アプリでの実行実例をもとに、マルチエージェント環境構築の基礎とアプローチを示している。",
+          "importance": 3
+        },
+        {
+          "title": "お前らが AI と書いた記事がクソつまらん理由。",
+          "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "AIとの安易な「壁打ち」を繰り返すことで、個人の偏った意見や認識のズレ、本当に書きたかった本質的な主張が削ぎ落とされ、ありふれた一般化した内容を生み出す最悪のプロセスになってしまうことを指摘している。\n合理性を追求するあまり人間の独自な意見やクリエイティビティが失われる危険性について言及している。",
+          "importance": 3
+        },
+        {
+          "title": "dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~",
+          "url": "https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "ChatGPT dotsを活用し、音声で口頭の指示を出すことで裏でClaude CodeやCodexなどの開発ツールが連動して動作する、音声駆動型の開発環境を構築した実践事例。\nAIと対話しながらハンズフリーでコーディングを進めるユニークなワークフローを実現している。",
+          "importance": 3
+        },
+        {
+          "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
+          "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "開発現場でAIを過度に使用し続けた結果として自身の思考力やスキルに影響が出ていないかを振り返り、AI依存に対する懸念と適切な付き合い方を考察している。\nAIツールを効率的に活用しつつも、エンジニアとしての基礎的な思考力を維持するための実践的な見解を共有している。",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "やる気なんて、最初からなくてもよかった。心理学者が教える3つの習慣",
+          "url": "https://www.lifehacker.jp/article/2612-book_to_read-2086/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "習慣形成には精神力よりも環境構築やルールの単純化が決定的な役割を犯す\nやる気が湧くのを待つのではなく最初に超小型の行動を開始することで後から感情が追いついてくる\n行動の心理的ハードルを極限まで下げることで無意識に行動を継続できるようになる",
+          "importance": 3,
+          "tip": "何か始めたい作業があるときは、やる気を待たずに最初の1分でできる超小規模な行動だけを今すぐ実行してみる"
+        },
+        {
+          "title": "ロボットが「ちらっ」と横目で見る。人工筋肉がここまで進化していた",
+          "url": "https://www.gizmodo.jp/article/2612-artificial-muscle-robot-movement/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "ペンシルベニア大学が液晶エラストマーとグラフェンを用いた新しい人工筋肉を開発した\nロボットの眼球を横に向ける繊細な視線移動や指の微細な動きを精密に制御することに成功した\n従来の重厚なモーターを使わず柔らかく人間的な動きを再現できる技術として注目される",
+          "importance": 3
+        },
+        {
+          "title": "鶏唐揚げ4個とごはんで300kcal。脂質4g未満のプロテイン唐揚げ、もはやフードテック",
+          "url": "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
+          "source": "Gizmodo",
+          "category": "フード",
+          "summary": "味の素とAmazonが共同開発したプロテイン唐揚げは4個とご飯を合わせて約300kcalに抑えられている\n唐揚げ単体の脂質が4g未満と非常に低くダイエット中や筋トレ中でも手軽に食べられる\nエアフライヤー調理により油を使わずにサクサクした食感と高タンパク補給を同時に実現する",
+          "importance": 3,
+          "tip": "高タンパク・低脂質な冷凍プロテイン食品を常備し、忙しい日の手軽なヘルシーランチとして取り入れてみる"
+        },
+        {
+          "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
+          "url": "https://wired.jp/article/sz-future-of-work-pay-transparency/",
+          "source": "WIRED",
+          "category": "ビジネス",
+          "summary": "欧米を中心に職場の給与額をオープンにする給与透明化の仕組みが導入され始めている\nオープン化により社内の不合理な賃金格差やジェンダーギャップの是正が加速する\n個人の評価基準や会社が何を重要視しているかという組織の価値観が明確に示される",
+          "importance": 4
+        },
+        {
+          "title": "要介護認定を受けたら知っておきたい！自宅の手すり設置や段差解消にかかる費用を1割負担にする方法",
+          "url": "https://note.com/ramune_lilipat/n/n3ddae49799ea",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "要介護認定を受けた場合の手すり設置や段差解消工事は介護保険の適用で1割負担に抑えられる\n事前の申請手続きが必須であり工事着工前にケアマネジャーへの相談と自治体への書類提出が必要となる\n制度を知らずに自費で改修すると高額になるため申請手順を把握しておくことで大きな節約になる",
+          "importance": 4,
+          "tip": "家族に介護認定を受けた人がいる場合は住宅改修を行う前に必ずケアマネジャーへ介護保険の住宅改修申請について相談する"
+        },
+        {
+          "title": "人生の授業料。世間知らずは、それだけで金がかかる",
+          "url": "https://note.com/investnursek/n/nca30944261e2",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "車や住宅などは購入費だけでなく将来発生する維持費や利息を考慮しないと生活を圧迫する\n実務ができることと人を動かすマネジメント能力は異なるため管理職への昇進時にギャップが生じる\n失敗から学べる授業料を最小限にするには経験する前に仕組みや潜在リスクを調べる姿勢が欠かせない",
+          "importance": 3,
+          "tip": "大きな契約や高額な買い物をする前に購入本体価格だけでなく維持費用や解約条件まで事前にリストアップして調べてみる"
+        },
+        {
+          "title": "帰る前にAIに3つ聞かせたら、翌朝の10分が戻ってきた",
+          "url": "https://note.com/ao_ai_lab/n/nd2d1edbabdfb",
+          "source": "note(ライフハック)",
+          "category": "仕事術",
+          "summary": "退勤前に振り返りを怠ると翌朝に前日の状況を思い出す無駄な時間が生まれてしまう\n仕事の終わりにAIから3つの質問を受けて回答することで一日の成果と翌朝の着手事項が整理される\n前日の作業文脈がクリアになるため翌朝出社後すぐに集中して仕事を開始できる",
+          "importance": 3,
+          "tip": "今日の退勤時にAIツールへ今日やったことと明日最初にやるべきことを整理させてメモに残す"
+        },
+        {
+          "title": "Amazon eero 7 実機レビュー｜Wi-Fi 7メッシュの入口、1台で190㎡をカバーする土台",
+          "url": "https://note.com/sekalab/n/n7310ea95c73e",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "Amazon eero 7は1台で最大190㎡の範囲をカバーするWi-Fi 7対応のメッシュルーターである\n複数台設置することで障害物や壁のある部屋でも電波が弱まらず家全体で安定した通信環境を作れる\n最大120台の機器の同時接続に耐えられるため家電やスマートデバイスが多い家庭の基盤として適している",
+          "importance": 3,
+          "tip": "家の中でWi-Fiが届きにくい部屋がある場合はルーターの買い替えだけでなくメッシュWi-Fiの導入を検討してみる"
+        },
+        {
+          "title": "AIは「使うもの」から、手のひらで「ふれあう相棒」になるの？",
+          "url": "https://note.com/phiroq3v3/n/nab6ceb3f1325",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "HTC NIPPONが発売したVIVEEは114gと軽量で手のひらサイズの持ち歩けるAIパートナーである\nカメラをあえて搭載せずマイクやスピーカーに物理ミュートスイッチを設けてプライバシーを保護している\n個人データを学習に使用しない安全設計であり視覚に頼らず声で人と寄り添う新たなデバイスの形を示している",
+          "importance": 3
+        }
+      ]
     }
   }
 }
