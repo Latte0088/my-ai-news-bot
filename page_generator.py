@@ -27,6 +27,8 @@ _PAGE_STYLE = """
 body { font-family: sans-serif; max-width: 860px; margin: 0 auto; padding: 16px; line-height: 1.6; color: #222; }
 h1 { font-size: 1.5em; }
 h2 { font-size: 1.2em; border-bottom: 2px solid #ddd; padding-bottom: 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 4px; }
+.archive-days a { margin-right: 10px; }
 .item { border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
 .item h3 { margin: 4px 0; font-size: 1.05em; }
 .meta { font-size: 0.85em; color: #666; }
@@ -151,18 +153,49 @@ def _page_head(title: str) -> list[str]:
     ]
 
 
+def _render_past_archive(dates: list[str], latest_date: str) -> list[str]:
+    """過去ニュースの日別リンクを「年」見出し→「月」セクションの階層でまとめたHTML部品を返す。
+
+    datesは日付文字列（YYYY-MM-DD）の一覧（順不同可）。最新日はトップ自体なので除く。
+    月セクションは details で畳み、直近の月だけ開いた状態にする。
+    """
+    past = sorted((d for d in dates if d != latest_date), reverse=True)
+    if not past:
+        return []
+
+    # 年 -> 月 -> 日付リスト（いずれも新しい順）
+    years: dict[str, dict[str, list[str]]] = {}
+    for d in past:
+        years.setdefault(d[:4], {}).setdefault(d[:7], []).append(d)
+
+    parts = ['<section id="archive">', "<h2>🗂 過去のニュース</h2>"]
+    first_month = True
+    for year in sorted(years, reverse=True):
+        parts.append(f"<h3>{_esc(year)}年</h3>")
+        for month_key in sorted(years[year], reverse=True):
+            month_days = years[year][month_key]
+            month_num = month_key[5:7].lstrip("0")
+            open_attr = " open" if first_month else ""
+            first_month = False
+            links = " ".join(
+                f'<a href="archive/{_esc(d)}.html">{_esc(d)}</a>' for d in month_days
+            )
+            parts.append(
+                f"<details{open_attr}><summary>{_esc(month_num)}月（{len(month_days)}日分）</summary>"
+            )
+            parts.append(f'<p class="archive-days">{links}</p>')
+            parts.append("</details>")
+    parts.append("</section>")
+    return parts
+
+
 def render_index(latest_day: dict | None, dates: list[str], weeks: list | None = None) -> str:
     """トップページ（最新日のニュース）のHTMLを生成する。datesは新しい順の日付一覧、weeksは (週キー, 短い期間ラベル) の新しい順リスト"""
     parts = _page_head("AIニュース")
     parts.append("<h1>📰 AIニュース</h1>")
 
     latest_date = latest_day.get("date", "") if latest_day else ""
-    past_dates = [d for d in dates if d != latest_date][:30]
-    if past_dates:
-        links = " ".join(
-            f'<a href="archive/{_esc(d)}.html">{_esc(d)}</a>' for d in past_dates
-        )
-        parts.append(f"<nav>過去のニュース: {links}</nav>")
+    parts.extend(_render_past_archive(dates, latest_date))
 
     if weeks:
         links = " ".join(
