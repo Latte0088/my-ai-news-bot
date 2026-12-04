@@ -660,6 +660,179 @@
           "importance": 3
         }
       ]
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "tech": [
+        {
+          "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能 - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BaFpxcVI4WTYtN1Z5bFFvRWFsSUVmRm9HWmlsLWVIQW1qQ2dsbWlpZVVsZl93eE5WQ3k0SVFOTmtkdkRoQ3lYZ2dtSzFOcU9heE1OUENrMFY4c1RzVk00?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "画像生成AI分野において新モデル FLUX 3.1 Image が発表された\n低コストかつ高速なレスポンス性能を備えている\nGoogleの画像生成モデル Nano Banana 2.1 を上回る生成パフォーマンスを達成した",
+          "importance": 4
+        },
+        {
+          "title": "「無視してはいけない」 AI進化で現代の暗号に迫る脅威、最先端技術へ移行加速を IT大手が異例の声明 - CNN.co.jp",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13UDVMYUdUQ3ZvclBxMFRxR3FiTDJUSk9yM0ROQXE5cHFNQzBnMEgtQV9IZmpyeTVWbWZWRm1FX0FMV0xUMVROd09xb0NULVQySkE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "AI技術の急速な進化が既存の現代暗号解読の脅威となっている\n主要IT大手が共同で最先端の耐量子暗号等の次世代技術への迅速な移行を求める緊急声明を出した\n従来のセキュリティ前提を見直し移行計画を加速させる必要性が提示された",
+          "importance": 4
+        },
+        {
+          "title": "日立、工場や重要インフラが受けたサイバー攻撃の流れを監視記録から再構成する技術を開発 - IT Leaders",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdkMwRG5FYmtWazh5NXhhWURERGlpOUtTQVFVTmxDVUFWZmRTYTgtdjdLc1l4WDNNTHhqTnlsQzc3VHpLWXlVT2w0SlJKSk0tMXZF?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "重要インフラや工場向けの新たなサイバー攻撃解析技術が日立により開発された\n収集されたシステム監視記録から攻撃者の振る舞いや侵入ルートの全容を自動的に再構成する\nインシデント発覚時の状況把握と防御対策の策定にかかる時間を短縮する",
+          "importance": 3
+        },
+        {
+          "title": "Google、Pillowfortを日本でも公開／Gemini API、会話中の指示変更に対応／Alibaba Cloud、Qwen4-35B-A3Bを公開【Creative AI Digest No.263 2026.12.05】",
+          "url": "https://note.com/chihirodesign/n/nf4d2579cf902",
+          "source": "note(テクノロジー)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "Googleが提供するサービス Pillowfort の日本国内向け公開が行われた\nGemini APIにおいて会話の継続中にリアルタイムで指示内容を変更できる機能が更新された\nAlibaba CloudがオープンソースのAIモデル Qwen4-35B-A3B を新しく一般公開した",
+          "importance": 4
+        },
+        {
+          "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+          "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "AIコーディングエージェントの出力精度や動作を制御・評価するためには独自ハーネスの構築が有効である\n生成AIの均一な文章生成とは異なり開発者自身の意思決定や技術的思想を明確にした設計が必要となる\n開発環境におけるエージェント活用と検証機構の組み込みに関する実装アプローチが提示されている",
+          "importance": 4
+        },
+        {
+          "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
+          "url": "https://zenn.dev/fusic/articles/36d293c5202806",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "GitHub Actionsの仕様上の制限によりcron実行に大幅な遅延が発生する事象を確認した\n定時処理の確実性を担保するためCloudflare WorkersのタイマーからAPI経由でGitHub Actionsをトリガーする構成を構築した\nPlaywrightを用いたブラウザ操作の自動化とSlackを通じた人間による事前の投稿承認フローを組み合わせたシステム運用を実現した",
+          "importance": 3
+        },
+        {
+          "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+          "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Vue.jsからReactへの長期にわたるフロントエンドリプレイスプロジェクトを実施した\n開発加速と品質担保のためにテスト設計プロセスへAIを導入した\n実際の導入過程で生じた運用の課題や反省点を分析しAIを活用した効果的な自動テスト設計指針を導き出した",
+          "importance": 4
+        },
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "セキュリティ学習と検証を目的として意図的にセキュリティホールを残したテスト用Webアプリを構築した\nAIを活用した自動化攻撃やLLM組み込みアプリ特有の新種脆弱性を含む合計35種類の攻撃パターンを検証した\n実際の攻撃挙動とそれに対する防御策を体系的に取りまとめた",
+          "importance": 3
+        },
+        {
+          "title": "行番号で持った根拠20件は、出典を少し直しただけで全部ズレた　引用の照合を機械にやらせる",
+          "url": "https://note.com/aiagent_log/n/n885b3a9b5b9b",
+          "source": "note(AI)",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "AIエージェントが生成する文章中の引用について行番号での根拠保持や目視確認ではズレを防げない課題を特定した\n出典側のわずかな修正により参照位置が破綻するため人間の注意力に頼る運用限界を検証した\n文章作成パイプライン内に自動で原文と引用の完全一致を検査・検証する機械的チェック機構を実装した",
+          "importance": 3
+        },
+        {
+          "title": "技術書典21初出展レポート：コミケ勢が感じた違い、準備のコツ、受け取った熱量",
+          "url": "https://qiita.com/kitagawa_sapeet/items/3207d41202fabbd6e8e5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "コミックマーケット参加経験を持つエンジニアが技術書典21に個人サークルとして初出展した\nコミケと技術書典における参加層の属性や求めているコンテンツの違い、準備プロセスのノウハウを比較整理した\n自作の技術同人誌の執筆から当日の頒布までの実体験と得られた反響を取りまとめた",
+          "importance": 2
+        }
+      ],
+      "interest": [
+        {
+          "title": "ケーブルは巻取り式。Ankerのこれで7台充電可能でデスクまわりスッキリ",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-anker-nanochargingstation7-in-1-rrk/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "Anker Nano Charging Station（7-in-1, 100W）はコンセントの少ない場所でもスマホやPCなど最大7台の機器を同時に充電できる電源タップである\nケーブル巻取り式機構を採用しているため使わない時はケーブルをすっきりと収納できデスクまわりをスマートに保てる\n最大100Wの高出力に対応しており急速充電が必要なノートPCから小型ガジェットまで幅広くカバーできる",
+          "importance": 3,
+          "tip": "デスク周りの乱雑な充電ケーブルを巻取り式電源タップにまとめて作業スペースを整理してみる"
+        },
+        {
+          "title": "乾電池の買い置き、もう卒業。USB Type-Cで充電できるエネループセットが便利すぎた",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-bqcce5/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "リモコンなどの家電で頻繁に使う単4乾電池をくり返し使える充電池に置き換える急速充電器セットが注目されている\n充電器本体の入力端子にUSB Type-Cを採用しているため壁のコンセントを占有せずPCやモバイルバッテリーから手軽に給電できる\n電池2本であれば約1.5時間で急速充電が完了し本体の3色LEDインジケーターによって充電状況を一目で把握できる",
+          "importance": 3,
+          "tip": "家の給電用・リモコン用乾電池をUSB Type-C充電対応の充電池に切り替えて使い捨てを減らしてみる"
+        },
+        {
+          "title": "「健康データを眺めるだけ」の次へ。充電を忘れるほど長く使えるスマートリングで日常が変わった",
+          "url": "https://www.lifehacker.jp/article/2612-ultrahuman-ring-pro-review-uws/",
+          "source": "Lifehacker",
+          "category": "ヘルスケア",
+          "summary": "スマートリング「Ultrahuman Ring Pro」は頻繁な充電を必要としない優れたバッテリー持続時間を実現したヘルスケアデバイスである\nライバルであるOura Ringと比較して耐傷性に優れる頑丈な筐体構造を持ち日々の装着でのダメージを軽減している\nアプリ機能が大幅に進化しておりヘルスケアデータの閲覧にとどまらず有料アドオンを含む実践的な健康改善の分析機能を提供している",
+          "importance": 3,
+          "tip": "スマートリングなどのウェアラブル端末を活用して日々の睡眠や体調の変化を定期的にチェックする習慣をつける"
+        },
+        {
+          "title": "カラビナの弱点を220円で解決。ダイソーならどこにでも吊るせます",
+          "url": "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner/",
+          "source": "Gizmodo",
+          "category": "生活・便利グッズ",
+          "summary": "ダイソー（Standard Products）の「フックベルトカラビナ」は220円で購入できる便利な収納用フックベルトである\n従来の金属カラビナでは通らなかった太い持ち手や変形した場所でも面ファスナー式のベルトで自在に取り付けられる\n吊り下げ場所を選ばないためバッグやアウトドアギアの整理整頓、荷物のスマートな持ち運びに役立つ",
+          "importance": 2,
+          "tip": "ダイソーのフックベルトカラビナを使ってバッグの太い持ち手やポールに荷物を吊るしてみる"
+        },
+        {
+          "title": "スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先",
+          "url": "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "スーパーエルニーニョ現象が引き起こした「大気の川」の影響によりアメリカ西海岸のカリフォルニア州が大規模な豪雨に見舞われた\nサンフランシスコでは1918年の記録を108年ぶりに更新する日降水量67mmを観測し歴史的な大雨となった\n今回の豪雨は一連の異常気象の序章に過ぎず今後さらに本格的な影響が懸念されている",
+          "importance": 4
+        },
+        {
+          "title": "“世界”を動かした「GTA6」、初日売上37.9億ドルを生んだ熱狂の実像",
+          "url": "https://wired.jp/article/gta6-day-one-sales-economic-impact/",
+          "source": "WIRED",
+          "category": "トレンド・経済",
+          "summary": "人気ゲームシリーズ13年ぶりの新作「GTA6」の初日小売売上が推計37.9億ドルに達し記録的なヒットとなった\n発売に伴いゲーム機本体の販売数が急増しインターネット通信量が記録を更新するなど社会インフラに大きな影響を与えた\n発売日に合わせて社員のために特別休暇を設ける企業が登場するなど単なるエンタメの枠を超えた巨大な経済効果をもたらした",
+          "importance": 4
+        },
+        {
+          "title": "小型スマートフォンは復活する？ 「Enough Phone」の挑戦",
+          "url": "https://wired.jp/article/big-tech-abandoned-the-small-phone-the-enough-phone-wants-to-save-it/",
+          "source": "WIRED",
+          "category": "ガジェット",
+          "summary": "大手スマホメーカーが大型化を推進し小型端末から撤退する中、5.3インチ画面の小型スマートフォン「Enough Phone」が新たに登場した\n標準のAndroid 17を搭載できるほかスマートフォンの過度な利用や依存を防ぐ独自OSを選択可能な設計になっている\n片手で扱いやすいサイズ感を求めるユーザーやデジタルデトックスを意識する層に向けた新しい選択肢として提示されている",
+          "importance": 3
+        },
+        {
+          "title": "アマゾンの新AIモデル「Ergo」、オープンウェイトで中国勢に挑む",
+          "url": "https://wired.jp/article/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "source": "WIRED",
+          "category": "テクノロジー・AI",
+          "summary": "アマゾンが最新のオープンウェイトAIモデル「Ergo」を一般に公開した\n高度なプログラミング・コーディング支援能力を持ちながら極めて低い利用コストを実現しているのが最大の特徴である\nOpenAIやAnthropicが展開する商用クローズドモデルや急速に台頭する中国系AIモデルに対抗するオープンな選択肢として期待される",
+          "importance": 4
+        },
+        {
+          "title": "写真は「犬」「花」で探せる。何百枚もさかのぼる前に。/おじいさんの知恵袋・デジタル版⑯",
+          "url": "https://note.com/gnotawagoto/n/n4bfd1469b5a0",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "スマートフォンの写真アプリには撮影画像内の被写体を自動解析して検索できる機能が備わっている\n過去の写真を探す際に画面を何百枚も遡って手動でスクロールする必要はない\n検索窓に「犬」「花」などの具体的な物の名前を入力するだけで該当する写真が一瞬で抽出される",
+          "importance": 3,
+          "tip": "スマホの写真アプリの検索窓に「犬」や「花」などのキーワードを入力して目的の写真を検索してみる"
+        },
+        {
+          "title": "なぜマイクロソフトはパスワードではなく「PIN」を推奨するのか？その仕組みと真の安全性を徹底解説",
+          "url": "https://note.com/calm_crane5301/n/naebf0b3f7cf6",
+          "source": "note(ガジェット)",
+          "category": "セキュリティ",
+          "summary": "マイクロソフトはWindowsなどの認証において従来のパスワードよりも数字等の「PIN」利用を推奨している\nPINは設定した端末本体（ローカルデバイス）に紐付いて保管されるため万一ネットワーク経由で漏洩しても他端末で悪用される心配がない\n複雑なパスワードを使い回すリスクを避け端末固有のセキュリティチップと連携させることで利便性と安全性を両立させている",
+          "importance": 3,
+          "tip": "Windows端末のログイン認証を複雑なパスワードからデバイス固有のPIN設定に見直してみる"
+        }
+      ]
     }
   }
 }
