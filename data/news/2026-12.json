@@ -833,6 +833,178 @@
           "tip": "Windows端末のログイン認証を複雑なパスワードからデバイス固有のPIN設定に見直してみる"
         }
       ]
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "tech": [
+        {
+          "title": "ユーチューブ、AI生成楽曲を収益対象外に",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52YXFLYWZBeTd2aFdhOTFaWkJXc0pjYTBmMjh3MV8wSnhGVDBXdHVCY1VYbmk0MmdZQzhINUh2MXBZR29UbVpMSlgwZw?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "YouTubeがAIによって生成された楽曲をパートナープログラムなどの収益化対象から外す方針を固めた\nAI技術を用いた音源の大量生成や権利関係の混乱を抑止するための対策である\n人間によるクリエイティブな制作活動の保護とプラットフォーム内のコンテンツ品質向上を目指す",
+          "importance": 4
+        },
+        {
+          "title": "「無視してはいけない」 AI進化で現代の暗号に迫る脅威、最先端技術へ移行加速を IT大手が異例の声明",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13UDVMYUdUQ3ZvclBxMFRxR3FiTDJUSk9yM0ROQXE5cHFNQzBnMEgtQV9IZmpyeTVWbWZWRm1FX0FMV0xUMVROd09xb0NULVQySkE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "AIの急速な発展に伴い現行の主要な暗号解読のリスクが高まっているとして米IT大手各社が共同声明を発表した\n現代のデジタルインフラを支える暗号化通信に対する脅威が差し迫っていると警告している\n耐量子暗号などさらに安全性の高い次世代暗号技術への早期移行を業界全体に強く求めている",
+          "importance": 5
+        },
+        {
+          "title": "日立、工場や重要インフラが受けたサイバー攻撃の流れを監視記録から再構成する技術を開発",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdkMwRG5FYmtWazh5NXhhWURERGlpOUtTQVFVTmxDVUFWZmRTYTgtdjdLc1l4WDNNTHhqTnlsQzc3VHpLWXlVT2w0SlJKSk0tMXZF?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "日立が工場やインフラ施設におけるサイバー攻撃のプロセスを監視記録から時系列で再構成する技術を開発した\nシステム内に残る膨大なログデータを自動解析し攻撃者の侵入経路や操作手順の全容を可視化する\n被害範囲の迅速な把握と復旧作業の効率化により重要インフラのセキュリティ対応力を向上させる",
+          "importance": 4
+        },
+        {
+          "title": "【最新AI】フィジカルAIが前年比21倍に急増！2034年には271億ドル市場へ、ロボットが「体」を持つ時代とは",
+          "url": "https://note.com/chiidu1023/n/ne60be7736f37",
+          "source": "note(テクノロジー)",
+          "category": "ニュース・動向",
+          "summary": "ロボットや車両など実体を持つ機械を制御するフィジカルAIへの関心度が2026年に前年比21.33倍に跳ね上がった\n世界のフィジカルAI市場規模は2026年の13億米ドルから2034年には271億5000万米ドルに達すると予測されている\n年平均成長率は46.2%と見込まれ画面上の処理を超えた実世界でのAI活用が急速に加速している",
+          "importance": 3
+        },
+        {
+          "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+          "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Webフロントエンド開発における機能変更の影響範囲拡大や依存関係の複雑化を解決するアーキテクチャを提唱している\n機能単位で縦割りにコードを配置するVertical Sliceの考え方に関数型プログラミングの原則を統合している\n副作用の分離と純粋なビジネスロジックの構築によりコードの予測可能性とテスト容易性を大幅に高める",
+          "importance": 3
+        },
+        {
+          "title": "Skill / MCP と計測でたわむれる",
+          "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "google-adk v2.15.1やmcp v2.3.0の環境下でGemini Enterprise Agent Platform上のgemini-3.8-flashによる実測検証を実施した\nAgent SkillsとModel Context Protocol (MCP)を組み合わせた際の挙動とパフォーマンスの特性を評価している\nLLMエージェント構築におけるツール呼び出しやコンテキスト拡張の定量的な計測データを提供している",
+          "importance": 4
+        },
+        {
+          "title": "そろそろ Active Directory は終わりにしようか",
+          "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "オンプレミス環境のActive Directoryにおける各種概念や内部動作の仕組みを包括的に解説するドキュメントを作成した\n単なるクラウド移行の推奨ではなくADの基本概念から詳細な実機での挙動までを紐解いている\n認証基盤の技術的な構造を根本から正しく理解し運用に活かすための知見を整理している",
+          "importance": 3
+        },
+        {
+          "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
+          "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "情報漏洩リスクが高まるなかで標準化が進むパスキー認証の仕組みと安全性について解説している\n公開鍵暗号方式を利用してサーバー上にパスワードや秘密鍵を保持しないアーキテクチャ構造を説明している\nフィッシング攻撃や認証情報の漏洩に対して耐性を持つ理由と大手プラットフォームでの普及背景を紐解いている",
+          "importance": 3
+        },
+        {
+          "title": "自分で作ったものをやめた話",
+          "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+          "source": "Zenn",
+          "category": "実践事例",
+          "summary": "検証目的で自前構築・運用していたDifyセルフホスト版などの自作システムを運用停止した事例を紹介している\nセルフホストでのインフラ維持費が当初の想定を超過しクラウド版の料金モデルの方が合理的であると判明した\nシステムの構築だけでなく運用コストや実際の運用負荷に照らし合わせた適切な撤退・乗り換えの判断基準を示している",
+          "importance": 3
+        },
+        {
+          "title": "「成功」と記録された予約が、記事を1本も作っていなかった　実行の記録は成果物を見ていない",
+          "url": "https://note.com/aiagent_log/n/ncf31488cb40c",
+          "source": "note(AI)",
+          "category": "実践事例",
+          "summary": "AIエージェントによる記事生成の自動定期タスクで実行ログが成功と記録されながら成果物が作られていない事象が発生した\n自動化システムがプロセスの正常終了ステータスのみを確認し実際のファイルや予約データの生成有無を検証していなかったことが原因である\nバッチ処理やAIエージェントの運用ではステータス判定だけでなく成果物の実在チェックを組み込む必要性を指摘している",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "iPhone・Androidで使える薄型スマートタグで、財布どこストレスなくなった",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-anker-smarttrackcarde40-pgm/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "Ankerのカード型スマートタグ「Eufy SmartTrack Card E40」は厚さ約1.7mmの超薄型設計で財布のカードポケットに収まる\niPhoneの「探す」ネットワークとAndroid端末の両方の環境に対応している\nバッテリーは使い捨てではなくワイヤレス充電式を採用しており繰り返し長く使用できる",
+          "importance": 3,
+          "tip": "財布やカードケースに薄型スマートタグを入れて日常の失くし物ストレスを減らしましょう。"
+        },
+        {
+          "title": "後回しにしていたお風呂掃除が、毎日の楽しみになった。約4000円の高水圧ガン",
+          "url": "https://www.lifehacker.jp/article/aimedia-bathroom-high-pressure-gun/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "アイメディアの「高水圧ガン」は約4000円で購入でき面倒なお風呂掃除の負担を劇的に減らす\n自宅のシャワーヘッドを取り替えて装着するだけで水圧を強力に高めることができる\n手の届きにくい排水溝や細かい隙間の汚れも強力な水圧で直接吹き飛ばして洗浄できる",
+          "importance": 3,
+          "tip": "お風呂のシャワーヘッドを高水圧ガンに付け替えて、隙間や排水溝の汚れを水圧で手軽に吹き飛ばしてみましょう。"
+        },
+        {
+          "title": "ウェッブ宇宙望遠鏡がまた記録更新。史上最も遠い銀河（しかも超宇宙初期）の画像が公開",
+          "url": "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "ジェームズ・ウェッブ宇宙望遠鏡が赤方偏移z=14.4を示す銀河「MoM-z14」の観測に成功した\nこの銀河はビッグバン発生からわずか2億8000万年後という超初期の宇宙に位置している\n観測史上において最も遠くにある銀河の姿を捉えた画像の公開となり従来の記録を更新した",
+          "importance": 4
+        },
+        {
+          "title": "鳥の卵だけを食べる新種のヘビを発見。食べ方が独特です",
+          "url": "https://www.gizmodo.jp/article/new_egg-eating-snake_species/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "エチオピア南部のハレナの森にて鳥の卵のみを主食とするタマゴヘビ属の新種「ダシペルティス・アルビグラリス」が発見された\n成体でも体重が約1.5gという極めて小さく繊細な体躯構造をしている\n丸呑みした卵の殻は口内ではなくのどにある特殊な背骨の突起を押し当てて割る独自の習性を持つ",
+          "importance": 2
+        },
+        {
+          "title": "地球温暖化でネット回線に影響？ 海底ケーブルに潜む断線リスクとは",
+          "url": "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "地球温暖化に伴う海水温の上昇によって魚類の生息域が変化し底引き網漁の対象エリアが変わる\n2100年までに世界で約3万4600kmの海底通信ケーブルが新たに底引き網漁による物理的損傷リスクに晒される\n気候変動は気象災害だけでなくインターネットの物理インフラの安全性にも深刻な影響を及ぼす",
+          "importance": 4
+        },
+        {
+          "title": "閉園した水族館に取り残された2頭のシャチは、いまも救出を待っている",
+          "url": "https://wired.jp/article/frances-last-orcas-are-still-waiting-to-be-rescued/",
+          "source": "WIRED",
+          "category": "社会",
+          "summary": "フランスの閉園した水族館に2頭のシャチの親子が取り残されたまま放置されている\n移送計画の難航や受け入れ先の調整不足に伴い老朽化が進む施設での待機が長期化している\n有志のドローン操縦者たちが上空から定期的に撮影を行い親子の現状と課題を外部へ記録・発信し続けている",
+          "importance": 3
+        },
+        {
+          "title": "『ブレードランナー 2099』の未来世界は人間の手でつくられた",
+          "url": "https://wired.jp/article/blade-runner-2099-behind-the-scenes/",
+          "source": "WIRED",
+          "category": "エンタメ",
+          "summary": "新作ドラマ『ブレードランナー 2099』では安易な生成AI技術に依存しない映像制作が行われた\n熱気や色彩にあふれる独特の未来都市空間を人間の手作業や伝統的な美術制作によって構築した\n前作・過去作が持つ視覚的美学を受け継ぎつつ手作業ならではのリアルで緻密な世界観を表現している",
+          "importance": 3
+        },
+        {
+          "title": "1月16日開幕！冬の札幌が「雪の惑星」になる、札幌国際芸術祭2027",
+          "url": "https://wired.jp/article/siaf2027-planetsnow-opening/",
+          "source": "WIRED",
+          "category": "アート",
+          "summary": "札幌国際芸術祭2027（SIAF2027）が1月16日より「雪の惑星（PLANET SNOW）」をテーマに開幕する\n巨大な顔型ロボットによる展示やアンドロイドの登場、積雪した広場での演出など市内の多様な場所が舞台となる\n厳しい冬の環境や地域独自の暮らしをアートの視点を通して新しい角度から捉え直す試みである",
+          "importance": 3,
+          "tip": "冬の旅行計画として札幌国際芸術祭の展示スポットやイベントスケジュールを調べてみましょう。"
+        },
+        {
+          "title": "イギリスの定番おやつ「レモンカード」をつくろう！【国産レモンの旬は冬！】 | dancyu (ダンチュウ) | 食こそエンターテインメント！",
+          "url": "https://dancyu.jp/recipe/2026_00011137.html",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "国産レモンが収穫の旬を迎える冬の季節はイギリスの伝統的なスプレッド「レモンカード」作りに適している\nレモンの刺激的な酸味としっかりとした甘みが調和した濃厚な味わいが特徴である\n鮮やかなビビッドイエローの色合いがティータイムや朝食のテーブルを華やかに彩る",
+          "importance": 2,
+          "tip": "旬の国産レモンを手に入れて、トーストやスナックに塗る自家製レモンカードを作ってみましょう。"
+        },
+        {
+          "title": "SwitchBot サーキュレーター 実機レビュー｜コードレスで置き場所が変わる、冬の空気循環",
+          "url": "https://note.com/sekalab/n/n16126eee0b5d",
+          "source": "note(ガジェット)",
+          "category": "家電",
+          "summary": "SwitchBotのサーキュレーターがセールで過去価格11,919円から6,980円に値下げされた\nバッテリーを内蔵したコードレス仕様のためコンセントの場所に関わらず自由に配置できる\n冬場の暖房使用時に天井付近へ留まりがちな温かい空気を部屋全体の適切な位置から効率よく循環させられる",
+          "importance": 3,
+          "tip": "暖房使用時にサーキュレーターを足元や部屋の中央に置き、天井に溜まった暖気を巡らせて暖房効率を高めましょう。"
+        }
+      ]
     }
   }
 }
