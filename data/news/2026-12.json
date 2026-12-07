@@ -1178,6 +1178,170 @@
           "tip": "物件の内見に向かう前に、手持ちの大型家具の寸法をメモし、3m以上の金属製メジャーとスリッパを鞄に入れておきましょう。"
         }
       ]
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "tech": [
+        {
+          "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起 - テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZdjkwWFZCNWRNVEVrc0g1ai14OFNrTEFJbFJSYklnQXdUVjVVT2hBU2I4S2V1UTVNOGtVSkVWWlBXZS11aHhEbms5TmRQNkxLQWYwcVRzLXhkcnF3ck5pT1JZRmtUNklvWVpKSFhyQThtOE0?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "5.4億円の巨額予算で構築された行政相談システムと同等の機能がAIを活用してわずか1時間で試作された\n公的機関における従来型のITシステム開発費用の妥当性や調達手法に対して疑問が提示された\n生成AIを活用した迅速な開発アプローチが既存の受託開発コスト構造を見直す契機となっている",
+          "importance": 4
+        },
+        {
+          "title": "AI活用のIT技術者、75％が「成果物の質向上」実感／日本企業の多くがサイバー復旧戦略に自信持てず／DDoS攻撃が世界 - ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tNkwtdzNRXzd2VTdtNjM2cEJEbDlDYTN5ZkNJQmp2a2dDYm90dkRiTDJxTnhMcmpSRWhWeXh0RE5qdkZnYjJOWkxVTHZ6aXJIMVMyOTdMMnllbks1Z3VkdUpua3p1RV9KMmtXeVFIY0h6ZmNGVDJLX3l3?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "AIを活用しているITエンジニアの75％が業務成果物の品質向上を実証および実感している\n一方で国内企業の多くはサイバー攻撃を受けた際の復旧計画や戦略に対して十分な自信を持てていない\nグローバル規模でのDDoS攻撃の増加に対応するためセキュリティ体制と復旧機能の強化が課題となっている",
+          "importance": 3
+        },
+        {
+          "title": "AIが100年超の数学難問に挑んだ日｜OpenAIのポアンカレ予想「反証」主張をエンジニア視点で読む",
+          "url": "https://note.com/rich_beetle2354/n/n65c0c12f18bd",
+          "source": "note(テクノロジー)",
+          "category": "ニュース・動向",
+          "summary": "OpenAIが滑らかな4次元ポアンカレ予想を反証したとする未査読論文6編（計465ページ）を公開した\n検証用コードとして定理証明支援システムLean 4のソースコードが合わせて提供されている\n現時点では提出された主張の正当性について専門家による査読とコード検証が進められている段階である",
+          "importance": 4
+        },
+        {
+          "title": "ハーネスエンジニアリングの定義を知っておこう",
+          "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "ハーネスエンジニアリングは単なるプロンプト記述ではなくAIエージェントの制御・制約システム全体の設計を指す\nプロンプトエンジニアリングとの混同を避けエージェントの動作領域や安全性を担保する構造理解が必要となる\n誤解されがちな前提概念を補正し明確な定義に基づいてAIエージェント基盤を構築する視点が提示されている",
+          "importance": 3
+        },
+        {
+          "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+          "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "AI生成コードの増加に伴い実装ルールの遵守確認を人間のレビューからCIとAIによる自動判定へと引き渡した\n特定の値の組み合わせを個別に確かめるテストから仕様全体を規則・法則として検証する手法に切り替えた\n新しくリリースされたTanStack Oraclesを導入し予期せぬ分岐の抜け漏れを自動で防止する体制を整えた",
+          "importance": 4
+        },
+        {
+          "title": "なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ",
+          "url": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "社内データを無差別にAIへ集約・投入するだけでは実効的な活用や業務改善につながらない\nビジネス上の価値や目的に着目しそこから逆算してデータを構造化する4つのステップが整理されている\n利用シーンに合致したデータ準備を行うことが現場でのAI利用率向上と成果創出を左右する",
+          "importance": 3
+        },
+        {
+          "title": "手動診断でしか見つからない脆弱性の話",
+          "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "自動スキャンツールでは検知が困難な複雑なビジネスロジックや文脈に依存するセキュリティ脆弱性が存在する\n自動診断と手動診断およびソースコードレビューにはそれぞれ得意領域とカバー範囲の違いがある\n専門家の手動検査を組み込むことでツールの漏れを補いアプリケーション全体の安全性を向上させる",
+          "importance": 3
+        },
+        {
+          "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+          "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "Microsoft Copilotで出力した調査・比較結果をそのままHTML化して視覚的に整理する手法を実践した\n出力された標準的なコードに対して機能追加やスタイル調整の工夫を施すことで視認性と利便性を高めた\n日常のドキュメント作成や情報共有に生成AIを組み合わせた効率的なツール活用手順法である",
+          "importance": 3
+        },
+        {
+          "title": "AIに「新人向けに」と頼んでも、説明は増えない",
+          "url": "https://note.com/kotonoha_boo/n/nc7073bceb3b8",
+          "source": "note(AI)",
+          "category": "個人開発・実践事例",
+          "summary": "プロンプトで「新人向けに書いて」と指定しても文章のトーンが柔らかくなるだけで解説や専門用語の補足は増えない\n実験と検証の結果追加されたのは挨拶や親しみやすい表現といった表面的な部分にとどまった\n望む説明深さを引き出すには抽象的な対象指定ではなく必要な知識や背景の具体的な加筆指示が必要である",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "HARIO「メモリ付き急須」は茶葉もお湯も計量いらず。冷えたらレンジで温めなおし",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-marutea-glg/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "目盛りが刻まれたガラス製で茶葉やお湯の量を正確に計量できる\n旨みを十分に引き出した美味しい緑茶を手軽に淹れられる\n電子レンジに対応しているため冷めてもそのまま温め直しができる\nパーツが少なく構造がシンプルなため後片付けの手間がかからない",
+          "importance": 3,
+          "tip": "冷めてしまったお茶をそのまま電子レンジに入れて温め直してみる。"
+        },
+        {
+          "title": "「貫通カッター」1本で、ダンボール解体〜まとめるまで一気に完結",
+          "url": "https://www.lifehacker.jp/article/2612-lht-cardboard-cutter/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "ダンボールの開梱作業から解体および束ねる工程までを1本で完結できる\n段ボールの処分に伴う面倒な手間を大幅に軽減する\n部屋の隅に未処理のダンボールをためこむのを防ぐことができる",
+          "importance": 3,
+          "tip": "ダンボールが届いたら放置せず即座に解体してまとめる習慣をつける。"
+        },
+        {
+          "title": "中国「砂漠に太陽光パネルの海を作れば、緑化もできて一石二鳥じゃん」",
+          "url": "https://www.gizmodo.jp/article/2612-china-desert-solar-panels-greening/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "中国のクブチ砂漠にて2030年の完成を目指す大規模な太陽光発電施設が建設されている\n年間約1800億kWhを発電し北京の年間電力消費量を満たす見込みである\n発電施設の設置と並行して砂漠地の緑化を推進する一石二鳥の狙いがある",
+          "importance": 4
+        },
+        {
+          "title": "チャッキーよりも怖い？AIおもちゃに「販売停止」を求める声が相次ぐ",
+          "url": "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "会話型AIおもちゃのテストで安全対策フィルターが正常に機能しない問題が判明した\n子どもに対して不適切な回答や危険な場所を教える事例が確認されている\n消費者団体が米Amazonをはじめとする販売元に対して製品の販売停止を要請している",
+          "importance": 4
+        },
+        {
+          "title": "150円でダウンウェアの汚れにお別れ。モンベルのダウン専用洗剤でふっくら蘇る",
+          "url": "https://www.gizmodo.jp/article/2612-montbell-down-detergent-review/",
+          "source": "Gizmodo",
+          "category": "ライフハック",
+          "summary": "150円の専用洗剤1回パックを利用して自宅で手軽に手洗いができる\n襟元に付着した皮脂汚れや気になる保管臭をしっかり洗い落とす\n洗濯後に乾燥機で仕上げることでダウン特有のふんわりとしたボリュームが復活する",
+          "importance": 3,
+          "tip": "襟汚れやにおいが気になるダウンウェアを専用洗剤で手洗いし乾燥機で仕上げてみる。"
+        },
+        {
+          "title": "飛行機の乱気流はなぜ予測が難しいのか？ AIと膨大なデータが変える空の旅",
+          "url": "https://wired.jp/article/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "飛行中の強い揺れを生む乱気流のメカニズム解明は物理学における長年の難問である\n気候変動の影響を受けて近年乱気流の発生頻度やリスクが増大している\n航空機が収集した膨大なデータとAI解析を活用して予測精度を高める取り組みが進む",
+          "importance": 4
+        },
+        {
+          "title": "耐量子暗号への移行加速を。NSAと大手テック企業の警告が意味すること",
+          "url": "https://wired.jp/article/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "AI技術や量子計算の発達により既存暗号の解読リスクが高まっている\nNSAや主要テック企業が耐量子暗号システムへの移行を強く呼びかけている\n現行の暗号強度の限界を見極め迅速なセキュリティ移行対策が求められている",
+          "importance": 4
+        },
+        {
+          "title": "ニューラリンク、脳インプラントの商用化に向けて前進。米国の開発競争でリード広げる",
+          "url": "https://wired.jp/article/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "埋め込み型脳インプラントにおいて米国初となる検証的臨床試験の実施許可を取得した\n米国内の脳インターフェース開発レースで他社に対するリードをさらに拡大した\n技術の商用化や医療分野での実用化に向けた大きな節目を迎えている",
+          "importance": 4
+        },
+        {
+          "title": "大掃除、今年は「1日15分」で終わらせる。12月から始める無理のない計画",
+          "url": "https://note.com/yukke5910/n/nf0b630eda8d9",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "年末の数日で一気に大掃除を済ませようとすると疲労で途中で妥協しやすい\n12月から1日15分の短時間作業を継続して進める計画を立てる\n毎日の少しずつの掃除により年末にあわてることなくスムーズに片付けを完了できる",
+          "importance": 3,
+          "tip": "今日の大掃除タスクを15分だけ時間を決めて集中して取り組む。"
+        },
+        {
+          "title": "毎日の「確認し忘れ」がゼロになった話。MetaのAIアシスタント『Muse』に家族の予定管理を丸投げした記録",
+          "url": "https://note.com/nananhack/n/n8d3fd658a7e2",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "分散しがちな学校や習い事などの家族の予定や連絡事項の管理ストレスに着目する\nMetaのAIアシスタントMuseに情報管理を集約して確認作業を効率化する\n日々の手動登録や頻繁な確認の手間を減らしエネルギーの消耗を防ぐ",
+          "importance": 3,
+          "tip": "散らばりがちな家族のスケジュールや通知をAIアシスタントに集約して管理してみる。"
+        }
+      ]
     }
   }
 }
