@@ -1512,6 +1512,170 @@
           "importance": 3
         }
       ]
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "tech": [
+        {
+          "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "Googleが画像生成AIの最新モデルを新たに発表した\n画像生成における表現力や処理性能の向上が期待されている\nAI画像生成分野における主要プラットフォーマー間の開発競争がさらに加速している",
+          "importance": 4
+        },
+        {
+          "title": "AIの安全性めぐり世界には「時間が残されていない」……米MSトップが警告 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ya1pUNG5nOTYwa0tJTEhoVDByUF9FY3pqVUdmLU5ncDFSN21uRVhMT19jUHl5Sk1CUHBTQTQ1Y0Y4RlByTnB6UnhoNzBWaXdDTk96cHlISWw3S2VVQWJydtIBZkFVX3lxTFBPV0I2Z0FGaW1WNk5JZWhybkdiUjJ3MDExajFpWEdCS040dW9sTWtnMGNoazdNd3o3RHVIOG1oWFFHWWt1UDZ2V0s5bjY1d0JfRmRJbUxIcHpkWXVJaHFsM0g1dGJjZw?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "米マイクロソフトのトップがAIの安全性確保に向けた規制やガバナンス構築に猶予がないと警鐘を鳴らした\n高度なAIの急速な普及に伴うリスク対処へ向け世界的な安全枠組み作りが急務となっている\n開発企業と国際社会が連携して具体的なリスク抑止策を講じる必要性を強調している",
+          "importance": 4
+        },
+        {
+          "title": "AIの同僚に、メールアドレスがついた",
+          "url": "https://note.com/lucky_roses458/n/ne1e2108ae1d6",
+          "source": "note(テクノロジー)",
+          "category": "ニュース・動向",
+          "summary": "GoogleがGemini agentの展開範囲を広げ一般の仕事現場へ順次導入することを発表した\nGmailでの返信下書き作成やドキュメント連携などAIが能動的に実業務を代行する\nAIの役割が知識検索ツールから自律的にアクションを実行するエージェントへと移行している",
+          "importance": 4
+        },
+        {
+          "title": "Terraform で URL Map から外したバックエンドサービスを削除出来ない理由",
+          "url": "https://zenn.dev/mochilike/articles/be1e28b553c22f",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "GCPのCloud Load Balancingにおいて参照外しの変更とバックエンドサービスの削除を1つのapplyで実行するとエラーになる\nTerraformのリソース評価順序によりURL Mapからの参照解除前にバックエンドサービスを削除しようとすることが原因である\n参照外しの更新を先に反映させてからリソース削除を実行するかcreate_before_destroy設定等の依存制御を行う必要がある",
+          "importance": 3
+        },
+        {
+          "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
+          "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Progateの学習演習環境がブラウザー内部で動作する自作OSを基盤とする構成に刷新された\nターミナルやエディターおよびプレビューウィンドウがすべてブラウザーOS上のプロセスとして独立して動く\nローカル環境依存を排除しブラウザー上で完成度の高い開発デスクトップ体験を提供する技術構成を実現した",
+          "importance": 4
+        },
+        {
+          "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+          "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "SREをAIで自律化するARE概念に基づきローカル環境のオープンウェイトモデルによる障害一次対応力を検証した\n外部通信を行わないオンプレミス環境想定のモデル配置でシステム障害時の診断・判断の制度を確認した\nセキュリティ制約が厳しくクラウドAIを利用できない環境下でもAIエージェントによる運用自動化の可能性がある",
+          "importance": 3
+        },
+        {
+          "title": "徳丸本第3版発刊のお知らせ",
+          "url": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "Webセキュリティの標準的技術書である徳丸本（体系的に学ぶ 安全なWebアプリケーションの作り方）の第3版が刊行された\n現代のWeb開発環境や新たに登場した脆弱性・攻撃手法に対応した解説へのアップデートが行われた\n安全なWebサイト設計・開発に必要なセキュリティ原則と具体的な対策コードを包括的に網羅している",
+          "importance": 4
+        },
+        {
+          "title": "開発環境から実行したバッチで本番DBを全消しした話",
+          "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "予約サイトの移行検証中に開発環境から実行したデータ削除バッチが本番データベースに接続しデータが全消去された\nWebサーバーやDBの環境分離の不備および接続設定の確認不足が重大障害を引き起こした原因である\n本番DBへのアクセス権限管理の徹底や接続先環境の二重チェック機構など運用設計の重要性が再確認された",
+          "importance": 3
+        },
+        {
+          "title": "AI時代2030、AI前提組織の新しい働き方とは",
+          "url": "https://qiita.com/go_tatsuno/items/8afadf85770c046d4e79?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "2030年を見据えたAI前提の組織構造とエンジニアの新しいワークスタイルに関する実践的考察が提示された\n開発や業務運用にAIをネイティブに組み込むことで組織全体のプロセスと生産性が抜本的に変化する\n単なる個人の作業効率化にとどまらず組織設計や意思決定の仕組み自体をAI前提に再構築するアプローチが重要となる",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "パンパンの冷蔵庫にスペースが。「調味料整理グッズ」を仕込んだら、おうちごはんの味まで変わった",
+          "url": "https://www.lifehacker.jp/article/2612-yamazakijitsugyou-fridge-storage-organizer-review/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "山崎実業の「冷蔵庫中スリム調味料収納ラック タワー」と「冷凍庫中仕切り調節収納スタンド タワー W27」を活用した収納術\n詰め込みすぎて溢れていた冷蔵庫内に十分なスペースと余裕が生まれる\n奥に隠れた調味料を探し回る手間が減り、賞味期限切れによる廃棄を予防できる",
+          "importance": 3,
+          "tip": "冷蔵庫や冷凍庫に専用の仕切りラックを導入して、調味料や保存食の見通しを良くしてみる"
+        },
+        {
+          "title": "まずは週末の45分から。話題の「マネーマキシング」で家計を軌道に乗せる方法",
+          "url": "https://www.lifehacker.jp/article/2612-moneymaxxing-finances-social-media-trend/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "「マネーマキシング」は手元にあるお金を最大限に活用することを目指すSNSで話題の家計管理トレンド\n副業の開始や固定費の削減、高金利借金の優先返済などポジティブな資金改善を行う\n週末わずか45分間で現在の収支を正確に把握することからスタートする\n楽しみを完全に削るのではなく、無理のない節約と運用で効果を高める",
+          "importance": 4,
+          "tip": "今週末に45分間の時間を確保し、現在の月々の収支と固定費の内訳を書き出してみる"
+        },
+        {
+          "title": "タイル代わりに骨が張られた床、オランダで発見される",
+          "url": "https://www.gizmodo.jp/article/2612-netherlands-bone-floor-discovery/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "オランダのアルクマールにおいて、タイルの代わりに骨が敷き詰められた珍しい床が発見された\n建材として動物等の骨を床一面に利用した珍しい構造が確認されている\n当時の建築技法や生活様式を示す考古学的な発見となっている",
+          "importance": 2
+        },
+        {
+          "title": "ガレージに置ける射出成形機。小さいものを小さくつくるマシン、3Dプリンターの次はこれだ",
+          "url": "https://www.gizmodo.jp/article/2612-epson-tcform-small-injection-molding/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "エプソンテックフォルムが展示会で発表した射出成形機「AEシリーズ」は小型化に成功\n厚み約2センチのフラットスクリュ技術を採用することで本体の超小型化を実現\n個人のガレージや小規模工房での省スペースなプラスチック成形加工を可能にする",
+          "importance": 3
+        },
+        {
+          "title": "MSI Stealth 16 AI+のトラックパッド、何があった？ これ1つが全体の足を引っ張っている…",
+          "url": "https://www.gizmodo.jp/article/msi-stealth-16-ai-plus-2026-review/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "ハイスペックノートPC「MSI Stealth 16 AI+」の性能と課題の評価\n最新のCore Ultra 9やRTX 5070 Tiを搭載し、処理性能やOLEDディスプレイの発色は非常に優秀\nトラックパッドが巨大かつ過度に押しやすいため誤作動が多発し、作業やゲームの障害となっている",
+          "importance": 3
+        },
+        {
+          "title": "ナンシー・グレース・ローマン宇宙望遠鏡の画像が初公開、広大な宇宙を鮮明かつ高速で捉える実力が見えた",
+          "url": "https://wired.jp/article/nasa-roman-space-telescope-first-images/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "米航空宇宙局（NASA）がナンシー・グレース・ローマン宇宙望遠鏡によって撮影された初の画像7点を公開\n広い視野と極めて高い解像度を兼ね備えた撮影能力を持つ\n広大な宇宙の多様な天体を従来よりも鮮明かつ高速に捉えられることが確認された",
+          "importance": 3
+        },
+        {
+          "title": "曲がって、光って、音を奏でる、イケアの新型スピーカー",
+          "url": "https://wired.jp/article/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+          "source": "WIRED",
+          "category": "ガジェット",
+          "summary": "イケアの新型Bluetoothスピーカー「KULTURELL」の機能とデザイン\n実用的な20Wの音声出力を備え、縦置きと横置きのどちらにも対応する曲げデザインを採用\n調光可能な小型ライトを内蔵し、音響とインテリア照明を同時に楽しめる",
+          "importance": 3
+        },
+        {
+          "title": "「干し柿をアールグレイに漬けて、ギリシャヨーグルトと塩1つまみで食べる」という禁断の扉を開けてしまって以来、もう普通の食べ方に戻れません→お洒落なスイーツに反響",
+          "url": "https://togetter.com/li/2780652",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "干し柿を紅茶のアールグレイに漬け込み、ギリシャヨーグルトとひとつまみの塩を合わせて食べるレシピが話題\n和風の干し柿が上品でおしゃれな西洋風スイーツへ変化する\n塩気とヨーグルトの酸味が干し柿の甘みを引き立て、病みつきになる味わいを生み出す",
+          "importance": 2,
+          "tip": "干し柿をアールグレイの紅茶に浸し、ギリシャヨーグルトと塩を添えて上品なデザートとして味わってみる"
+        },
+        {
+          "title": "恋人同士で健診、「妊娠3か月」と告げた途端に彼氏がブチ切れて「誰の子だ！3か月前は付き合ってないぞ！」と暴言→まさか性行為よりも前に妊娠1週目が始まっているとは…",
+          "url": "https://togetter.com/li/2780634",
+          "source": "はてなブックマーク",
+          "category": "ライフハック",
+          "summary": "医療機関で「妊娠3ヶ月」と診断された際に交際期間とのズレから浮気を疑うトラブルが発生している\n医学上の妊娠週数は性行為の日ではなく「最終月経の初日」を妊娠0週0日として数え始める仕組みになっている\n交際開始から2ヶ月であっても計算上「妊娠3ヶ月（8〜11週）」と判定される知識の不足が原因である",
+          "importance": 4,
+          "tip": "妊娠週数は受精日ではなく最後の生理が始まった日から数え始めるという医学的ルールを覚えておく"
+        },
+        {
+          "title": "【2026年最新】VPNのおすすめ7社を用途別に比較！選び方の決定チャート付き",
+          "url": "https://note.com/vpn_university/n/n3ac6291f224f",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "フリーWi-Fi利用時のセキュリティ確保や海外からのアクセス制限回避に活用されるVPNの比較\n通信の暗号化や接続元の切り替えといった用途に応じた主要7社サービスの選び方を整理\n単一の優良サービスを探すのではなく、個人の利用目的に合わせた選択が重要となる",
+          "importance": 3,
+          "tip": "カフェなどのフリーWi-Fiを使う際は、通信暗号化のためにVPNサービスの利用を検討してみる"
+        }
+      ]
     }
   }
 }
