@@ -1676,6 +1676,162 @@
           "tip": "カフェなどのフリーWi-Fiを使う際は、通信暗号化のためにVPNサービスの利用を検討してみる"
         }
       ]
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "tech": [
+        {
+          "title": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら | NHKニュース | ＡＩ・ネット・ＩＴ - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01R0VqWnkxT3hGMnotQkxMNXA4RDNIcmVVMkdqV3UyekIzTXQ0NzROVXZuc2M5bEpzU2NOQUtaNXJXX2lzQnRtd0RMY19rQTVBakx2cjMtUVVXeF9tYklR?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース",
+          "summary": "AI企業の研究者らが数学の歴史的超難問である「ABC予想」をAIを用いて証明したと主張した\n最先端の人工知能技術が高度な数学理論の検証や自動証明に有効であることを示す事例となった\n複雑な数学的推論におけるAIの活用可能性と学術研究への大きな影響が注目されている",
+          "importance": 5
+        },
+        {
+          "title": "AI活用のIT技術者、75％が「成果物の質向上」実感／日本企業の多くがサイバー復旧戦略に自信持てず／DDoS攻撃が世界 - ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tNkwtdzNRXzd2VTdtNjM2cEJEbDlDYTN5ZkNJQmp2a2dDYm90dkRiTDJxTnhMcmpSRWhWeXh0RE5qdkZnYjJOWkxVTHZ6aXJIMVMyOTdMMnllbks1Z3VkdUpua3p1RV9KMmtXeVFIY0h6ZmNGVDJLX3l3?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース",
+          "summary": "AIを活用しているIT技術者の75%が業務における成果物の品質向上を実感している\n一方で多くの日本企業がサイバー攻撃からの復旧戦略や体制に対して自信を持てていない現状が判明した\n世界的にDDoS攻撃などの脅威が増加する中開発効率化と同時にセキュリティ復元力の強化が課題となっている",
+          "importance": 3
+        },
+        {
+          "title": "アプリのリリースフローを改善した話",
+          "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+          "source": "Zenn",
+          "category": "ノウハウ",
+          "summary": "2週間周期の定常リリース運用ではAI導入による機能開発の高速化に追いつかずユーザーへの価値提供の遅延が問題化した\nリリース間隔を単に短縮するだけでは作業担当者の運用負荷が増大する懸念が存在した\n開発速度の向上に対応するためリリース作業の負荷を抑えつつデプロイ頻度を最適化するフロー改善を実施した",
+          "importance": 3
+        },
+        {
+          "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
+          "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+          "source": "Zenn",
+          "category": "ノウハウ",
+          "summary": "2台のNVIDIA DGX Spark環境上でDeepSeek-V4.1-Flashモデルの推論サーバーを9世代にわたり高速化改善した\n単体および複数人利用時のテキスト生成速度を従来比で約2倍に引き上げた\n長文読み込み速度を約1.8倍にしGPU上のKVキャッシュ容量を294,655から1,506,188トークンへ約5.1倍拡大させた",
+          "importance": 4
+        },
+        {
+          "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+          "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+          "source": "Zenn",
+          "category": "ノウハウ",
+          "summary": "ReactのuseEffectは意図通りの制御が難しく人間だけでなくAIエージェントにとっても実装ミスの原因になりやすい\nレビューやガイドラインによる注意喚起に頼らずLintツールを用いて機械的にuseEffectの使用を全自動で禁止した\nAIエージェント時代におけるコード品質維持のため扱いづらいAPIを静的解析で制限する運用アプローチを構築した",
+          "importance": 4
+        },
+        {
+          "title": "徳丸本第3版発刊のお知らせ",
+          "url": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "ノウハウ",
+          "summary": "Webアプリケーションセキュリティの標準的解説書である「徳丸本」の第3版の出版が決定した\n最新のWeb技術動向や新種の脆弱性対策を取り入れ安全な開発手法の体系的な解説が刷新された\n開発者が押さえるべきセキュリティ知識の標準バイブルとして改訂版の全体概要が明かされた",
+          "importance": 4
+        },
+        {
+          "title": "開発環境から実行したバッチで本番DBを全消しした話",
+          "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "開発環境からバッチ処理を実行した際に接続先設定のミスにより本番データベースのデータを全削除する事故が発生した\nシステム移行の検証作業中に環境分離と接続文字列の管理が不十分だったことが主な要因となった\n本番環境と開発環境のアクセス権限分離や破壊的操作のガード策の重要性を示す実事例である",
+          "importance": 3
+        },
+        {
+          "title": "同じツールを二度作らない Claude Explore 3つの要点【無料】 #181",
+          "url": "https://note.com/right_crane6288/n/n03eab046de52",
+          "source": "note(テクノロジー)",
+          "category": "実践事例",
+          "summary": "AnthropicがClaudeに新機能「Explore」をベータ公開しチーム内で共有された成果物の検索と利用が可能になった\n同僚が作成した既存のツールやダッシュボードの成果物を探して自業務用に修正・複製できる仕組みを提供している\n社内での重複開発を防ぎプランごとの初期設定や運用上の注意点を理解してツール資産を効率的に再利用できる",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "寝る前の「スマホを暗くする」操作をやめたら、1日の終わりが心地よくなった",
+          "url": "https://www.lifehacker.jp/article/2611-smartphone-automation-guide-wcs/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "就寝時や運転中などの手動で行いがちなスマホ操作を自動化することで1日の終わりに生じるわずらわしさを解消できる\nGalaxyのモードとルーチンやiPhoneのショートカット機能、Taskerを活用して環境に応じた自動切り替えを設定する\n毎日の手動操作を減らすことで設定にかかる無駄な時間を削減し生活全体の快適性を向上させる",
+          "importance": 3,
+          "tip": "スマホの自動化機能を使い、就寝時刻に合わせて画面の明るさや通知設定が自動で変わるルーチンを設定してみる"
+        },
+        {
+          "title": "目分量派の私が、わざわざ買った計量カップ。量る以外にも出番が多いんです",
+          "url": "https://www.lifehacker.jp/article/2612-cb-japan-measuring-cup/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "シービージャパンのatomico耐熱ガラス蓋付き計量カップは持ち手がない250mLのコンパクトなSサイズ容器である\n調味料の計量だけでなくドレッシング作りや電子レンジでの加熱処理、そのまま冷蔵庫での保存までひとつでこなせる\n持ち手のないシンプルな形状により冷蔵庫のちょっとした隙間にも省スペースで収納できる",
+          "importance": 3,
+          "tip": "耐熱性の小さなガラス計量カップを導入し、計量からレンジ加熱、保存までひとつの容器で済ませて洗物を減らす"
+        },
+        {
+          "title": "資料とメモがひとつになる。次にやるべきことまで見えてくる、情報整理のヒント",
+          "url": "https://www.lifehacker.jp/article/2612-lht-fuuno/",
+          "source": "Lifehacker",
+          "category": "仕事術・文具",
+          "summary": "若草印刷の文具Fuunoは一見すると一般的なリングノートの見た目をしている\n独自の特殊なページリフィル構造によってノートとファイルとバインダーの機能を1冊に集約している\n仕事の参考資料と自身のメモを同一文具内でまとめられるため次に取るべき行動が整理しやすくなる",
+          "importance": 3,
+          "tip": "プロジェクトの資料と自分のメモを同じノート内で見開き整理し、次にとるべきタスクを可視化してみる"
+        },
+        {
+          "title": "「Geminiが使えるAIグラス」が米国で発売。日本にもたぶん来るはず",
+          "url": "https://www.gizmodo.jp/article/2612-gemini-ai-glasses-released/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "アイウェアブランドのジェントルモンスターとワービー・パーカーがGoogleのAI「Gemini」を搭載したスマートグラスIntelligent Eyewearを12月10日に米国で発売した\nすでに日本語の公式製品ページが開設されており日本国内への導入が予想されている\nハンズフリーで高度なAIアシスタント機能と対話や連携ができる環境を日常のメガネ感覚で身につけられる",
+          "importance": 4
+        },
+        {
+          "title": "ビーチの貝殻、持って帰らないで",
+          "url": "https://www.gizmodo.jp/article/2612-dont-take-seashells-from-beach/",
+          "source": "Gizmodo",
+          "category": "趣味・生活",
+          "summary": "ビーチから貝殻を回収して持ち帰る行為は現地に棲む海洋生物の貴重な生息地を奪う要因となる\n国や地域ごとに自然資源の保護に関する法律や独自の持ち出し禁止ルールが規定されている\nアメリカのフロリダ州では過去にビーチから貝殻を無断で持ち帰った人物が逮捕される事態も起きている",
+          "importance": 3,
+          "tip": "海岸で拾ったきれいな貝殻や自然物は持ち帰らず、写真撮影にとどめてその場の生態系を守る"
+        },
+        {
+          "title": "マーベル映画にAIが使われる日は近い？社長がインタビューで語ったこと",
+          "url": "https://www.gizmodo.jp/article/2612-marvel-ai-future-kevin-feige/",
+          "source": "Gizmodo",
+          "category": "エンタメ",
+          "summary": "マーベル・スタジオ社長のケヴィン・ファイギが韓国メディアの取材で映画制作におけるAI導入の考えを述べた\n現時点のマーベル映画の現場では人工知能を用いた映像制作や脚本作成は実施されていない\n制作陣の創造性をサポートし表現の幅を広げるツールとして将来的にAI技術を取り入れる可能性は否定していない",
+          "importance": 3
+        },
+        {
+          "title": "宇宙ニュートリノはどこから来るのか。アイスキューブの研究者に訊く天文学の未来",
+          "url": "https://wired.jp/article/nobel-prize-was-just-the-beginning-origin-of-99-percent-of-cosmic-neutrinos-remains-unknown/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "地球に到来する宇宙ニュートリノの大半はその発生源や発生メカニズムが未解明のままである\n南極の巨大氷床を利用した観測装置から太平洋の海底観測へと新たな取り組みが拡大している\n物理学者イグナシオ・タボアダ氏が未知の素粒子を捉える観測天文学の未来像と直面する課題を示している",
+          "importance": 3
+        },
+        {
+          "title": "OpenAIの温室効果ガス排出を巡り、2つの団体が国連に人権侵害を申し立て",
+          "url": "https://wired.jp/article/new-human-rights-complaint-targets-openais-emissions/",
+          "source": "WIRED",
+          "category": "テック・社会",
+          "summary": "英国とオランダの環境人権団体がOpenAIの事業活動に伴う急激な環境負荷を問題視し国連へ人権侵害の申し立てを行った\nOpenAIの事業による2030年までの累積温室効果ガス排出量はノルウェーとアイルランドの年間排出合計量を上回ると計算されている\nAIデータセンターの急速な増設に伴う二酸化炭素排出量は従来予測よりも深刻な環境リスクを与える懸念がある",
+          "importance": 4
+        },
+        {
+          "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」",
+          "url": "https://togetter.com/li/2781084",
+          "source": "はてなブックマーク",
+          "category": "ビジネス・社会",
+          "summary": "酒類業界は「ワイン対日本酒」のようなジャンル間の生き残り争いではなく若者の酒離れという業界全体の課題に直面している\n次の世代に酒類全般に親しんでもらうためのきっかけ作りが業界共通の最優先事項となっている\nアサヒビールなどの大手は酒の無理強いをやめ飲む飲まないの選択を尊重する柔軟なマーケティングを展開している",
+          "importance": 3
+        },
+        {
+          "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピースルーFがおすすめだが業務用なので使い方に注意が必要",
+          "url": "https://togetter.com/li/2781066",
+          "source": "はてなブックマーク",
+          "category": "ライフハック",
+          "summary": "近年の住宅配管は構造上油分や汚れが溜まりやすく放置すると深刻な排水管詰まりを引き起こしやすい\n定期的な水回りの洗浄メンテナンスを行うことで配管内の油脂の固着やトラブルを未然に防止できる\n強力な配管洗浄剤ピーピースルーFが有効とされるが医薬用外劇物に近い扱いが必要なため規定の手順を守り使用する",
+          "importance": 3,
+          "tip": "自宅の水回り排水口の汚れ具合を確認し、適切なパイプ洗浄剤を使って定期的な配管お手入れを始める"
+        }
+      ]
     }
   }
 }
