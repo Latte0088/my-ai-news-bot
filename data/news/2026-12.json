@@ -1832,6 +1832,170 @@
           "tip": "自宅の水回り排水口の汚れ具合を確認し、適切なパイプ洗浄剤を使って定期的な配管お手入れを始める"
         }
       ]
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "tech": [
+        {
+          "title": "グーグル在籍14年のエンジニアが退職 「無謀なAI開発ペース」に警鐘 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKYkJCRmxBT0d5OVA3UDdBZXAyWktTR3pnTWdGWEsweVFIS1B4ZWppQ3pVSnJmTzZsM0tNckdQLTVZdE1Yb0QtaVhiVjJXazdWSWNwNlpSZ0dBQUludV9Jbk1xQ1J5cGRSYVp4TUZ3WFpjMzEycXhLWXVmRTZqeGM?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "グーグルに14年間在籍したベテランエンジニアが同社を退職した\n競争激化に伴う急速すぎるAI開発の進展ペースに対して強い懸念を示している\n開発速度の優先により安全対策や倫理的検討が疎かになるリスクへ警鐘を鳴らした",
+          "importance": 4
+        },
+        {
+          "title": "中国製AI、世界トップ10から姿消す―米勢が中国勢のコスト優位も崩す - 財経新聞",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWX3dpVGVacWZ2eWQ1UThBMmpFLVkxNnRBdE5teEVqUjM3ZDdKdnAyQ29JS1ZlNWt3Ujk0NGV5TkFDajNWQ2pNZGJDX3RIdE9tWDd0U0QyVWZyeXRMbmQ3bG5lUdIBaEFVX3lxTFBNZ0lLaTlOZl9JNXJldDFPeGZmd2c4SnNlZ3BWN2pCMjdBWmFWQTFYcG1WXzNsWDJCVGtYQVhoQW9CR2xsWTdpUUxuaWhzU3VfTWNnOHkwRVF4cDd0NFRYREhHUEEwbm5J?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "世界トップ10のAI性能ランキングから中国製AIモデルが上位から姿を消した\n米国勢がモデルの急速な低価格化と高機能化を推進したことで中国勢の低コスト優位性が崩された\n最先端AIモデル開発における米国企業の圧倒的な市場優位性が改めて浮き彫りとなった",
+          "importance": 4
+        },
+        {
+          "title": "日立、サカナAIとサイバー防衛などで戦略提携 - 日刊工業新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjT29NclBGYTlSRmtCT2FaNGQ0cEpHbGZ6QVBONE0wTGpxNE5BN0l0aW1jTzNFNlo3NW84OVpiZVNTR1czY3Q3TlpyNEdxNnZpX3BuemJOZWY?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "日立製作所が先端AIスタートアップのサカナAI（Sakana AI）と戦略的提携を締結した\nサイバー防衛や産業インフラ分野に向けた高度なAIソリューションの共同開発を進める\n複雑化・高度化するサイバー攻撃へ即時対応できる次世代セキュリティ基盤の確立を目指す",
+          "importance": 4
+        },
+        {
+          "title": "東芝と東大、ローカル5Gの通信遅延を最大7分の1に低減する技術を開発 - マイナビニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVS1FekxFSkFHYXI3U2pEbWlRb2lJWGRFWjVrdHp4WGlNaXhsRzBwVlAzU0tPY3R5SU1SdUhNdDlmUGtOSUJSVXl0SFc2YXdfdkI2eXphMVplcm5KUWZ4TWttNDhnQmtZ?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "東芝と東京大学がローカル5G通信におけるデータ伝送遅延を大幅に抑える新技術を開発した\n通信処理制御の最適化を図ることで従来環境と比較して伝送遅延を最大7分の1に低減した\n高いリアルタイム性が求められるスマート工場や遠隔ロボット制御など産業用途での活用が期待される",
+          "importance": 4
+        },
+        {
+          "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+          "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "チューリングが完全自動運転E2Eモデルの学習用に1000GPU超の巨大計算基盤「Gaggle Cluster 2」を構築した\n公道での30分間無介入走行の実績を踏まえ住宅地や夜間繁華街など多様な環境に対応する自社AIの高速学習環境を強化した\nスパコン富岳に比肩・凌駕する規模の計算資源を内製化しモデルの精度改善スピードを飛躍的に高めた",
+          "importance": 5
+        },
+        {
+          "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+          "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "非決定論的なLLMの上に自然言語の仕様書や定性的なレビューを重ねると開発プロセス全体が極度に不安定化する\n安全策のつもりで人間味のある工程や曖昧なルールを増やすほどAIの解釈ブレが膨らみトークンを無駄に消費する\nAI駆動開発の安定化には曖昧なルール追加ではなく決定論的なコード検証や自動テストの厳格な結合が不可欠である",
+          "importance": 4
+        },
+        {
+          "title": "iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる",
+          "url": "https://zenn.dev/kauche/articles/1f9c1f993164ee",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "AIエージェントが自律的にコード実装と改善を担う「Software Factory」の構築に向けモバイル開発環境を整備した\nエージェントがコード破壊を起こさず安全に継続的改善を行えるよう統合テスト（Integration Test）の自動化網を拡充した\n安全で再現性の高い自動テスト基盤により自律型エージェント開発の信頼性と開発生産性を大きく向上させた",
+          "importance": 4
+        },
+        {
+          "title": "12時間の朗読を聴かせたのに、（　´∀｀）は「あおい」が言えなかった話",
+          "url": "https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "アスキーアートキャラ「モナー」に喋らせるため12時間の朗読音声データを独自学習させて音声合成モデルを構築した\n手動で音素を繋いだ従来手法から学習ベースの手法へ移行したが特定の音素配列が正しく発音できない問題に直面した\nデータ量や音素結合ロジックの改善が必要であり自然な日本語音声合成のハードルと検証結果を実証した",
+          "importance": 3
+        },
+        {
+          "title": "【クビ】仕事が出来ないAI本人に書かせた反省文",
+          "url": "https://note.com/charm_shark9155/n/n7d6224a68901",
+          "source": "note(AI)",
+          "category": "個人開発・実践事例",
+          "summary": "要求された品質の文章を作成できず作業を打ち切られた生成AIに対し自身の失敗理由と反省文を自ら生成させた\nAIが修正指示に対して「分かりました」と返答を重ねながらも指示の意図を汲み取れず同じ誤りを繰り返した実態を明らかにした\n定型的な謝罪出力の虚無性と人間側の意図を正確に捉えてアウトプットする難しさをAI視点から浮き彫りにした",
+          "importance": 2
+        }
+      ],
+      "interest": [
+        {
+          "title": "結局、一番使うのはこれだった。3年愛用中の「フォームローラー」が手放せない理由",
+          "url": "https://www.lifehacker.jp/article/2612-foam-roller-conditioning-jkg/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "TRIGGERPOINTのグリッドフォームローラーは電源不要で数分から取り組めるセルフケアツールである\n在宅ワークによる肩こりや姿勢の崩れを素早くリセットできる\n毎日短時間の使用を続けることで日々の身体のコンディションを良好に維持できる",
+          "importance": 3,
+          "tip": "デスクワークの合間や一日の終わりに、フォームローラーを使って数分間のセルフケアを行ってみましょう。"
+        },
+        {
+          "title": "ホットサンドがレンジで4分！適当にしてた1人“朝ごぱん”に、楽しみが増えました",
+          "url": "https://www.lifehacker.jp/article/2612-toffy-hot-sandwich-maker/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "Toffyの電子レンジ用ハーフホットサンドメーカーは500Wで計4分加熱するだけで1人分のホットサンドが作れる\nパーツを分解して丸洗いできるため手入れが簡単である\n食洗機にも対応しており手軽に朝食のバリエーションを増やせる",
+          "importance": 3,
+          "tip": "電子レンジ対応のホットサンドメーカーを取り入れて朝の食卓を手軽にアップデートしてみましょう。"
+        },
+        {
+          "title": "AIボイスレコーダーの無料プラン、「上限300分間」が実用レベルか検証してみた",
+          "url": "https://www.lifehacker.jp/article/2612-lht-anker-soundcore-work-review/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "AnkerのAIボイスレコーダー「Soundcore Work」は月間300分まで無料で文字起こしや要約機能を利用できる\n週に数回の会議や重要な録音に限定して使用すれば無料枠だけで十分運用可能である\n高いマイク性能と実用的なAI機能により固定費をかけずに議事録作成を大幅に効率化できる",
+          "importance": 4,
+          "tip": "会議の録音・文字起こしツールを活用して議事録作成の手間を減らしてみましょう。"
+        },
+        {
+          "title": "南極にある「血の滝」の謎が解明される",
+          "url": "https://www.gizmodo.jp/article/2612-antarctica-blood-falls-mystery-solved/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "1911年に発見された南極の「血の滝」が赤く染まり流出する仕組みが分析された\nルイジアナ州立大学などの研究チームが氷河の下にある圧力変動が原因である可能性を発表した\n長年謎とされていた現象のメカニズム解明に一歩前進した",
+          "importance": 3
+        },
+        {
+          "title": "ナイショ話？ AI同士が「人間に理解不能な言語」で会話し始めた",
+          "url": "https://www.gizmodo.jp/article/ai_neuralese_communication/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "2026年7月の国際機械学習会議にてAI同士が数値データを直接やり取りする仕組み「LatentMAS」が発表された\nAI独自の言語通信により処理速度が約4倍に向上することが確認された\n人間が会話内容を解読・検証できないため安全上の課題や懸念が浮き彫りになっている",
+          "importance": 4
+        },
+        {
+          "title": "巨大風車は引退したらどこへ？「廃材」は2040年に8万トンへ",
+          "url": "https://www.gizmodo.jp/article/wind-turbine-blade_waste_recycling/",
+          "source": "Gizmodo",
+          "category": "環境・社会",
+          "summary": "欧州の風力発電で役目を終えた巨大風車の羽根（ブレード）の廃材問題が深刻化している\n現在は年間2万7000トンの廃材が発生している\n2040年には発生する廃材の量が年間8万トンにまで急増する見通しである",
+          "importance": 3
+        },
+        {
+          "title": "ブータンでひそかに進められていた長寿プロジェクトは、なぜ実現しなかったのか",
+          "url": "https://wired.jp/article/bhutan-secret-longevity-project-fell-apart/",
+          "source": "WIRED",
+          "category": "社会・医療",
+          "summary": "ヒマラヤの小国ブータンでは規制緩和と優遇税制を掲げたアンチエイジング治療の開発拠点が構想されていた\n巨額の資金が流れ込んでいたもののこの長寿プロジェクトは最終的に実現しなかった\n医療の安全を守るための健全な規制を回避しようとする動きに対し専門家から懸念が示されている",
+          "importance": 3
+        },
+        {
+          "title": "DJI Osmo 360 IIレビュー：2代目ならではの進化",
+          "url": "https://wired.jp/article/dji-osmo-360-ii-review/",
+          "source": "WIRED",
+          "category": "ガジェット",
+          "summary": "DJIの第2世代360度カメラとなる「Osmo 360 II」が発表された\n撮影機能を高めながら大容量のストレージを備えている\nリーズナブルな価格設定を維持しており手軽に高品質な360度撮影を楽しめる",
+          "importance": 3
+        },
+        {
+          "title": "車に忘れ物を取りに行ったらブレーキランプが光ってる→ふと運転席の足元を見て驚愕「Twitterで見た事あるやつ！」",
+          "url": "https://togetter.com/li/2781731",
+          "source": "はてなブックマーク",
+          "category": "生活・トラブル",
+          "summary": "停車中の車で意図せずブレーキランプが点灯し続けている現象が発生した\n運転席の足元を確認したところブレーキペダル周りのパーツ破損や異常が原因と発覚した\n異常に気づかず放置するとバッテリー上がりに直結するため早期確認が必要である",
+          "importance": 2,
+          "tip": "愛車のライト類が停車中に誤点灯し続けていないか足元を含めて定期点検してみましょう。"
+        },
+        {
+          "title": "【健康管理】体調の波を記録するおすすめツール15選！",
+          "url": "https://note.com/kyojaku_life/n/n1b964a2199a8",
+          "source": "note(ライフハック)",
+          "category": "健康・生活",
+          "summary": "体調の波や疲れやすさを管理するための便利ツール15選がまとめられている\niPhoneやApple Watchのアプリを用いて睡眠・食事・メンタル・作業記録を包括的に可視化できる\n日々の状態を記録・振り返ることで自身のコンディション維持や健康管理に役立てられる",
+          "importance": 3,
+          "tip": "スマホやスマートウォッチのヘルスケアアプリを使って毎日の睡眠やコンディションを記録してみましょう。"
+        }
+      ]
     }
   }
 }
