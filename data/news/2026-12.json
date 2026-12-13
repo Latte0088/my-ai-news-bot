@@ -2161,6 +2161,170 @@
           "tip": "画像編集やデザイン作業時にショートカットキーの代わりに左手用デバイスやダイヤル操作の導入を検討してみる"
         }
       ]
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "tech": [
+        {
+          "title": "グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81eGhEbG5SUnFVYmQ0N1ZKMGxJWXprU19SRm9NX3VZVTUyUW14RVpnd1lHclJWcExqMjZfRE5vc1Zld21vYll4MUVEdURQMGFhNFpnQ3FOYUFCaVN6Q2pCeGllTnpzOXE4Q3J4VVc5aHZnRkJVSkU4TVZORGM0WVU?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "AIニュース",
+          "summary": "Googleが企業価値3兆円を超えるAI学習データ供給元メルコアとの取引を停止した\n取引停止の背景にはメルコアが展開する中国事業の影響が指摘されている\n主要顧客であるGoogleの離脱によってメルコアの事業運用へ大きな打撃が及んでいる",
+          "importance": 4
+        },
+        {
+          "title": "「暗号資産の窃取・IT技術者を装った就職」…北朝鮮籍の24人、米FBIが公開手配",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XejVEaXp1MHFBWnNIQWxqd2xpTWh5UlUzZlVvZXFkQm9FV3BWOXh1dFp1Z2p6TDFjMHNkb2RQZGxFQnVTbGRkU1kyVmE2bDQ?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "サイバーセキュリティ",
+          "summary": "米FBIが暗号資産の窃取やIT技術者を装った就職に関与した北朝鮮籍の24人を公開手配した\n北朝鮮の工作員が身分を偽ってIT技術者として海外企業へ潜入就職する不正手法が横行している\n暗号資産の盗難などサイバー犯罪を通じた不法な資金獲得に対して警戒が強まっている",
+          "importance": 4
+        },
+        {
+          "title": "朝ポット 12月14日（月）Xの話題ニュース",
+          "url": "https://note.com/novel_beetle1422/n/n5d1e05ec3cba",
+          "source": "note(AI)",
+          "category": "AIニュース",
+          "summary": "Metaが人の脳活動から視覚体験を再構築するAI「ブレイン・パーセプション・デコーダー」を発表した\nMRI装置で記録した脳血流データをもとに映像や音声およびセリフの文章を最大30秒間生成する\n4人の協力者による検証で映画の場面の雰囲気や構図を捉えた再現に成功している",
+          "importance": 4
+        },
+        {
+          "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+          "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+          "source": "Zenn",
+          "category": "テスト自動化",
+          "summary": "カウシェのアプリアプリ開発においてClaude Codeを活用したリグレッションテストの自動化を実現した\n人間の作業はClaude Codeへの依頼文作成と実行指示のみで途中対話なしで結果を取得できる\n1回あたりの人間工数を30分以下（実質10分程度）に短縮しAIが3〜4時間で自動実行する",
+          "importance": 4
+        },
+        {
+          "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
+          "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+          "source": "Zenn",
+          "category": "形式検証・AI開発環境",
+          "summary": "Antigravityのスウォーム開発環境「/swarm」にLeanによる形式検証を導入した\n数十個のAIエージェントがチームとして長時間連続で開発を行うスウォーム環境の運用アプローチを解説している\n形式検証の未経験者に向けてagy-swarm-playbookを活用した仕様検証の実践方法を提示している",
+          "importance": 3
+        },
+        {
+          "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+          "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+          "source": "Zenn",
+          "category": "セキュリティ・クラウド開発",
+          "summary": "ログイン認証を行っていてもアクセス権限を確かめる「認可」が漏れると情報漏洩の原因になる\nURLのID変更で他人の登録データが閲覧可能になるIDORなどの脆弱性リスクを提示している\nAzureやAWSなどのクラウド機能を活用して認可の実装漏れを防げるか検証を行っている",
+          "importance": 4
+        },
+        {
+          "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
+          "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "AI開発・エンジニアリング文化",
+          "summary": "AIが生成する品質の低いアウトプット（AI slop）が開発現場で強く忌避されている\n文章やコードからAI特有の不自然さを排除するためのツールや仕組みが多数公開されている\nAI slopを取り除く動機が自身の不快感によるものか相手の利便性のためかを分析している",
+          "importance": 3
+        },
+        {
+          "title": "社内で同じAIツールを何度も作り直しているとき、足りないのは作る力ではなく『探して借りる場所』｜Claude Exploreで確かめること",
+          "url": "https://note.com/rich_beetle2354/n/n38b3a370d691",
+          "source": "note(テクノロジー)",
+          "category": "AI活用・社内開発",
+          "summary": "社内で類似したAIツールが重複して作られる課題に対して開発前の検索と共有の徹底を提言している\nClaudeで作成したツールを探して試せるベータ機能「Claude Explore」の活用事例を提示している\n他者の成果物を借りて活用する前に確認すべき5つの検証項目をまとめている",
+          "importance": 3
+        },
+        {
+          "title": "「やっほー」から声で頼んだら、この記事が生まれた。MetaのAI「Muse」音声会話1タップ体験記と使い分け3つの軸",
+          "url": "https://note.com/deyoyoyo/n/na2e860987f3b",
+          "source": "note(テクノロジー)",
+          "category": "AI実践・音声UI",
+          "summary": "MetaのAI「Muse」の音声会話機能を使いチャット画面の1タップで音声対話を開始した実践事例である\n口頭で指示を出して記事本文そのものを自動作成するアプローチを実施した\n候補プレビュー再生や言葉による声質指定の機能および音声AI運用の使い分け3軸を定義している",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "【心理テスト】こんなに頑張っているのに…あなたが評価されない本当の理由",
+          "url": "https://www.lifehacker.jp/article/2612_psychological_test_evaluation/",
+          "source": "Lifehacker",
+          "category": "心理・自己啓発",
+          "summary": "店先に飾る花束のアレンジ方法を選ぶことで自分が評価されない理由が分かります\n選んだ回答から自身の行動パターンや自己主張の不備が客観的に浮き彫りになります\n自分自身の内面を理解し仕事や日常での振る舞いを改善するきっかけが得られます",
+          "importance": 2,
+          "tip": "自分のアピール方法や行動パターンを見直すために周囲からどう見られているか客観的に振り返ってみましょう"
+        },
+        {
+          "title": "いろんな機能、なくてもいい。巻き取り式充電器で、荷物もフットワークも身軽になれた",
+          "url": "https://www.lifehacker.jp/article/2612-lht-anker-nano-charger/",
+          "source": "Lifehacker",
+          "category": "ガジェット・ライフハック",
+          "summary": "最大35Wの急速充電に対応し巻取り式USB-Cケーブルを本体に内蔵した充電器の実機レビューです\n充電ケーブルを別途持ち運ぶ必要がなくなりカバンの中を整理してフットワークを軽快に保てます\n多機能を廃してコンパクトさと持ち運びの利便性を徹底追及したデザインに仕上げられています",
+          "importance": 3,
+          "tip": "外出時の持ち物を減らすために巻取り式ケーブル一体型の急速充電器を導入してみましょう"
+        },
+        {
+          "title": "Googleの「Nano Banana 3」、私が画像生成のクオリティ以上に期待していること",
+          "url": "https://www.lifehacker.jp/article/2612-nano-banana-3/",
+          "source": "Lifehacker",
+          "category": "テクノロジー・AI",
+          "summary": "Googleが発表したAI画像編集モデルNano Banana 3は生成画像を複数のレイヤーに自動分割できます\nレイヤーごとに独立した部分編集が行えるため従来のPhotoshopに近い精密な画像加工が可能です\nAIによる一から生成する機能を超えて人間の意図に合わせた柔軟な画像修復や調整を実現します",
+          "importance": 4
+        },
+        {
+          "title": "360°カメラで1分撮ればすぐ3D地図に。ポケGO発の企業がマップAIモデルを発表",
+          "url": "https://www.gizmodo.jp/article/niantic-spatial-vega-3d-map-ai/",
+          "source": "Gizmodo",
+          "category": "テクノロジー・AI",
+          "summary": "Niantic Spatialが発表した空間AIモデルVegaは360度カメラの1分間の映像から3D地図を高速生成します\n撮影位置を特定する精度は平均誤差17cm以内という極めて高い水準を誇ります\n一般向けのサービス提供開始時期は2027年1月が予定されています",
+          "importance": 4
+        },
+        {
+          "title": "肺で呼吸する魚のあくび、世界で初めて確認",
+          "url": "https://www.gizmodo.jp/article/2612-lungfish-yawn-discovery/",
+          "source": "Gizmodo",
+          "category": "サイエンス・生物",
+          "summary": "三重大学などの研究グループが肺で呼吸する肺魚の水中でのあくび行動を世界で初めて確認しました\n呼吸方法の違いに関係なくあくびを行う現象が実証されました\nあくびの進化的起源や生理的役割の解明に向けた重要な知見となります",
+          "importance": 3
+        },
+        {
+          "title": "ハトは“視線”で仲間に危険を知らせている可能性：研究結果",
+          "url": "https://wired.jp/article/pigeons-warn-flockmates-of-predators-by-gaze-following/",
+          "source": "WIRED",
+          "category": "サイエンス・生物",
+          "summary": "ハトは危険を察知した仲間の視線を追うことで捕食者の存在を素早く察知している可能性が示されました\n頭部の精細な動きを精密なモーションキャプチャーで追跡する実験により明らかになりました\n視線による情報共有が群れ全体の生存率向上に役立っていることが示唆されます",
+          "importance": 3
+        },
+        {
+          "title": "天の川銀河の史上、最も詳細な3次元地図が公開された",
+          "url": "https://wired.jp/article/the-gaia-mission-keeps-unlocking-secrets-of-the-galaxy/",
+          "source": "WIRED",
+          "category": "サイエンス・宇宙",
+          "summary": "欧州宇宙機関が約1兆5000億回の観測データに基づいて天の川銀河の極めて詳細な3次元地図を公開しました\n地図の分析を通じて数千個の系外惑星候補や23個の休眠ブラックホールが新たに特定されました\n銀河の立体構造や歴史的な形成・進化プロセスの解明につながる成果です",
+          "importance": 4
+        },
+        {
+          "title": "まもなく見ごろ！ 「ふたご座流星群」の観測方法",
+          "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+          "source": "WIRED",
+          "category": "趣味・天体観測",
+          "summary": "三大流星群の一つであるふたご座流星群が12月14日夜から15日明け方にかけて見ごろのピークを迎えます\n出現ピークの時間帯や放射点の位置を確認しておくことで効率的な観察が可能です\n街灯が少なく見晴らしの良い場所を選び、防寒対策を整えて夜空全体を見渡すことが観測のコツです",
+          "importance": 3,
+          "tip": "今夜から明朝にかけてしっかり防寒対策をして、街灯の少ない開けた場所で空全体を眺めてみましょう"
+        },
+        {
+          "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるその豚まんを教えてくれ」→切実な訴えにおすすめの肉まん集まる",
+          "url": "https://togetter.com/li/2782594",
+          "source": "はてなブックマーク",
+          "category": "トレンド・食",
+          "summary": "定番とされる551蓬莱の豚まんを超える美味しさの肉まん情報を求める投稿が話題を集めています\nネット上で全国各地の美味しい肉まんやローカル名店の情報が多数寄せられました\nコンビニの豚まんから専門店の逸品まで様々な肉まんの魅力が共有されています",
+          "importance": 2,
+          "tip": "身近なコンビニや専門店でお気に入りの肉まんを探して食べ比べてみましょう"
+        },
+        {
+          "title": "Pixelにマナーモードはある？音量ボタンで「バイブ」と「ミュート」を切り替えるだけ。勝手に鳴らないときの確認も",
+          "url": "https://note.com/hide401007/n/nd5658bb3a7d7",
+          "source": "note(ガジェット)",
+          "category": "ガジェット・生活",
+          "summary": "Google PixelにはiPhoneのような物理的なマナーモード切り替えスイッチが搭載されていません\n本体側面の音量ボタンを押した際に画面上に現れるメニューからバイブやミュートを切り替えます\n通知音が鳴ってしまう場合の原因確認や正しいマナーモードの設定手順が把握できます",
+          "importance": 3,
+          "tip": "お使いのスマホの音量ボタンを押して、画面上のメニューからマナーモードやバイブ設定の切り替え手順を確認しておきましょう"
+        }
+      ]
     }
   }
 }
