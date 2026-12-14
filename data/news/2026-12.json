@@ -2325,6 +2325,84 @@
           "tip": "お使いのスマホの音量ボタンを押して、画面上のメニューからマナーモードやバイブ設定の切り替え手順を確認しておきましょう"
         }
       ]
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "tech": [
+        {
+          "title": "令和8年度後期 高度試験及び情報処理安全確保支援士試験における申込受付開始日の変更について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2bGgzLVdZZEMwNVVMREhMUTFQWkFuYlUyb1JIOUZrenBvOUlCTm43LUN0SjVNQjFKbXRFY1JBeUR5RkQxM01zTkd3YWJhQTlYUjVDR1NIelVsay1xdDVoanZJOFg?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "業界ニュース",
+          "summary": "IPAが令和8年度後期の高度情報処理技術者試験および情報処理安全確保支援士試験の申込受付開始日の変更を発表した\n受験者の申込み手続きや準備期間に影響を与える変更であり事前の確認と計画の見直しが必要となる\n変更後の詳細な日程や手続き手順はIPA公式ウェブサイトを通じて順次案内される",
+          "importance": 3
+        },
+        {
+          "title": "AIが、朝起きる前に1日の段取りを済ませる",
+          "url": "https://note.com/lucky_roses458/n/n58139e3b13a8",
+          "source": "note(テクノロジー)",
+          "category": "業界ニュース",
+          "summary": "Googleが一般の個人ユーザー向けに無料で利用可能な新しい個人向けGemini agentを発表した\n起床前にAIが1日のスケジューリングや優先用件の整理および急ぎのメールを自動で抽出・整理する\nアメリカや韓国などの4か国で先行提供され日本を含む他国への拡大は翌年初めを予定している",
+          "importance": 5
+        },
+        {
+          "title": "PCを声で動かす人へ：OpenAIのSkydiveは17倍速かった。ただし今はMacだけ、Windowsはこれからだった",
+          "url": "https://note.com/pc_agent_lab/n/n5d4fde1d4e96",
+          "source": "note(テクノロジー)",
+          "category": "業界ニュース",
+          "summary": "OpenAIがPCを音声や文字で自律操作できる新ツールSkydiveを正式発表し提供を開始した\n従来の操作用エージェントと比較して最大17倍の処理速度向上を実現し作業遅延を大幅に抑えている\nリリース当初はMac限定の対応となっておりWindows版は今後の提供が予定されている",
+          "importance": 5
+        },
+        {
+          "title": "KagglerのためのSRE入門",
+          "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "データ分析やAIモデル構築者と基盤運用を担うSRE・DevOpsエンジニア間の領域分断の実態が示された\nモデル開発のみならず本番環境で運用し続けるためのインフラ安定性や継続的運用の知識が不可欠である\n分析領域と基盤領域の架け橋となることでAIシステムの可用性とプロジェクト運用効率を高められる",
+          "importance": 4
+        },
+        {
+          "title": "【Claude Code Remote Control】通勤中に働く分身",
+          "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Claude Code 2.1.51より追加されたclaude remote-control機能により外出先からの操作が可能になった\nPC上で進行中のコード作成タスクをスマホなどの端末から指示・確認して継続実行できる\n外出や移動による作業中断を防ぎ開発のタイムロスを解消するリモート操作環境を実現している",
+          "importance": 4
+        },
+        {
+          "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+          "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Restore CredentialsとパスキーがWebAuthnプロトコル基盤を共有する仕組みの接続設計を提示している\n既存のID管理基盤（IdP）と連携させる際の2つのアーキテクチャパターンを整理して解説している\nサーバー側の登録・認証エンドポイントを統一しながら安全に鍵情報の復元とユーザー識別を連携できる",
+          "importance": 4
+        },
+        {
+          "title": "開発チームの朝会に「雑談する時間」を作ってみた ― 朝の10分間から始めるチームビルディング",
+          "url": "https://qiita.com/kb14s/items/e9e697aa15e107d51c59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "開発チームの毎朝の朝会冒頭に10分間の雑談タイムを設けるプラクティスを実践した\n進捗確認などの定型的な連絡業務に偏っていたコミュニケーションの質を変化させた\nメンバー同士の相互理解深耕と心理的安全性の向上が図られ日常的な相談や課題共有が円滑化した",
+          "importance": 3
+        },
+        {
+          "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+          "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "インフラ運用時に頻繁に行う各種状態チェックを簡便化する無料Webツール集確認さんを開発・公開した\n自身のIPアドレス確認やドメインのDNS伝播状況の検証および機器の保守切れ日のチェック機能を搭載している\nスマートフォン環境からも扱いやすい操作性で日常的な運用確認の作業負荷を削減している",
+          "importance": 3
+        },
+        {
+          "title": "急に「パスワードを入れて」と出た。原因はパスワードではなく、回線でした",
+          "url": "https://note.com/yasu_ai_note/n/nf009d844f0d6",
+          "source": "note(AI)",
+          "category": "実践事例",
+          "summary": "光回線の開通工事後に発生したネットワーク認証エラーのトラブル解決プロセスをまとめている\n原因は端末や各種アカウントのパスワード誤りではなく切り替え工事に伴う回線側の通信障害であった\nAIツールで事前に整理した手順と照らし合わせることで設定変更時の原因切り分けを速やかに行えた",
+          "importance": 2
+        }
+      ],
+      "interest": []
     }
   }
 }
