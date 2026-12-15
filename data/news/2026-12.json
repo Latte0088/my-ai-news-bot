@@ -2403,6 +2403,170 @@
         }
       ],
       "interest": []
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "tech": [
+        {
+          "title": "Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化 - CNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByT0JidE1uVmh1Rm95V2d3R0VFenpaaDNUbHRCRUtMZVN0c0lTTVNSc2U1aE5uSkZ0NGlXQ3MwakJFN3JTOFgtN2RDeDRUdjZvU1E?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース",
+          "summary": "GoogleがGmailなどの主要サービスに対するサードパーティ製AIのアクセス規制を発表した\n外部AIとのデータ連携において指定された特定の接続手順やセキュリティ認証の遵守が義務化された\n不適切な連携によるユーザーデータの漏洩防止とシステム全体の安全性確保を図る",
+          "importance": 4
+        },
+        {
+          "title": "「AIそのままはNG、制作過程での利用はOK」 18万作品が殺到するnote創作大賞の“境界線”と葛藤（東洋経済オンライン） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KZ0ZZN2t4bHp6WHE1UVg1MDFKV25UeHNKVnQweXBpQWVyODRDazBZN0YxdzZlRHF1c3oxYkJDMVRmTnU0a1EyYlFISjZja3hXa0VrSEhDTWM1VmVSOTYzUDdCemtwTFN4UWdpUGNUSmc5TmZNWmRDSXhzemg0ckU?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース",
+          "summary": "大規模作品が応募されるコンテストにおいてAI生成物をそのまま出力した作品の応募が禁止された\n企画構想や執筆補助といった制作プロセスにおけるツールとしてのAI活用は許容される方針が示された\n作品評価における人間性とテクノロジー利用の線引きについて現場の葛藤が浮き彫りになった",
+          "importance": 3
+        },
+        {
+          "title": "AIビジネスニュース 2026年12月16日号｜Sakana AI「Sakana Code」をOSS公開、ソフトバンクがAI事業の新ブランド、AnthropicがClaudeリセラーを日本で開始",
+          "url": "https://note.com/aixme_lab/n/n92c3b4e00383",
+          "source": "note(テクノロジー)",
+          "category": "ニュース",
+          "summary": "Sakana AIがコード生成に対応したモデルであるSakana Codeをオープンソースとして公開した\nソフトバンクがAI関連事業のさらなる推進に向けた新ブランドの立ち上げを発表した\nAnthropicが日本国内におけるClaudeの公式リセラーパートナーシップ展開を開始した",
+          "importance": 4
+        },
+        {
+          "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+          "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "ReactのuseEffectを直感や慣習で記述せず外部連携の分類別に使い分ける考え方を整理した\nブラウザAPIや外部ネットワークなど通信・同期対象の性質に応じて副作用の設計パターンを適用する\n役割を整理して実装することで意図しない再レンダリングや無限ループなどのバグを防ぐことができる",
+          "importance": 4
+        },
+        {
+          "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+          "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "QAおよびSDET領域のエンジニアがISTQB等のアジャイルテスター資格試験を通じて品質保証の観点を再確認した\n単純な機能テストにとどまらず信頼性やセキュリティおよびコード品質を含めた広義の品質管理が求められている\n自動化やAIツールが普及する環境下においても思考プロセスと開発プロセス全体への関与が不可欠である",
+          "importance": 3
+        },
+        {
+          "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
+          "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "新卒配属後に既存プロダクトのテスト設計・実行を経て新規事業のQAリードを担当した実践経緯が示された\n開発コードの記述から品質の担保までQAエンジニアが果たすべき具体的な役割についての理解が深まった\n初期の役割への不透明さを克服しプロダクト全体の品質推進を主導するための組織的視点を獲得した",
+          "importance": 3
+        },
+        {
+          "title": "AIを導入しても、チームはなぜ強くならないのか",
+          "url": "https://qiita.com/KYoshiyama/items/cb733806d0dcc7fa306b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "個人の業務時間が生成AIの導入によって短縮されても組織全体の成果改善に繋がらない構造的課題を分析した\n個別タスクの効率化のみに留まるとチーム内の連携や意思決定プロセスのボトルネックは解消されない\nAI活用を組織の成果に結びつけるには業務フローやナレッジ共有の仕組みを根本から再設計する必要がある",
+          "importance": 4
+        },
+        {
+          "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
+          "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "デスクトップ上に不審なPDF関連のポップアップ広告が表示される現象の原因追究を実施した\n調査の結果インストールした記憶のないVPNソフトウェアがバックグラウンドで動作していることを突き止めた\n不正な広告導入型ソフトや不要な拡張機能が紛れ込むリスクとその特定・対処の手順をまとめた",
+          "importance": 3
+        },
+        {
+          "title": "1年間YouTubeを続けてきた私が、AIに動画編集を任せて衝撃を受けた話。1〜2時間の作業が、わずか1分に。",
+          "url": "https://note.com/hongyogoe2027/n/ndc34cbe50faa",
+          "source": "note(AI)",
+          "category": "実践事例",
+          "summary": "長時間の残業後にCodexのAstraを用いてYouTube動画の自動編集作業を検証・実践した\nこれまで手作業で1時間から2時間要していた動画編集工程をわずか1分程度まで大幅に削減した\n個人でのコンテンツ制作業務においてAIツールを活用することで作業負荷を劇的に抑えられることを証明した",
+          "importance": 4
+        }
+      ],
+      "interest": [
+        {
+          "title": "身軽に出かけるために、荷物を減らす以外の方法を考えてみた",
+          "url": "https://www.lifehacker.jp/article/machi-ya-quickpack11s-start-996231/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "荷物を減らさずに整理整頓して持ち運べるミドルバッグQUICK PACKが登場した\nスマホ専用マグネットポケットや独立したドリンク収納を装備している\n11インチタブレット用と14インチPC用の2サイズ展開で荷物を綺麗に収納できる\n通勤や旅行で身軽に出かけたい場面に役立つ設計となっている",
+          "importance": 3,
+          "tip": "スマホや飲み物など頻繁に出し入れする小物の定位置を決めてバッグ内を整理する"
+        },
+        {
+          "title": "厚さわずか0.6mm。燕三条生まれの純チタンまな板は、食卓でも活躍しそう",
+          "url": "https://www.lifehacker.jp/article/machi-ya-nomati-start-974971/",
+          "source": "Lifehacker",
+          "category": "趣味・生活",
+          "summary": "燕三条で作られた純チタン製まな板NOMA Tiが登場した\n厚さ0.6mmで重さ約146gという薄型軽量設計を実現している\n食材を切る調理器具としてだけでなくそのまま食卓のお皿としても活用できる\n持ち運びやすさと耐久性を兼ね備えておりアウトドアでの使用にも適している",
+          "importance": 3,
+          "tip": "調理器具とお皿を兼用できる薄型プレートを活用して洗い物の手間を減らす"
+        },
+        {
+          "title": "パスワードは「全部は書かない」。ノートと記憶の合わせ技で自衛するコツ",
+          "url": "https://www.lifehacker.jp/article/2612-lht-password-management/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "パスワードの使い回しを防ぐためのノートと記憶を組み合わせた管理方法がある\nひみつの答えのパスワードノートやサイファーカードなどのアナログツールを活用する\n文字列をすべてノートに書かず一部を自身の記憶とセットで管理する\n万が一ノートを紛失しても即座に不正アクセスされるリスクを低減できる",
+          "importance": 4,
+          "tip": "紙にメモするパスワードの一部を自分の決めたルールで伏字にして記憶と併用する"
+        },
+        {
+          "title": "スマートグラスの盗撮防止アプリ、約1カ月で利用者5,000人到達",
+          "url": "https://www.gizmodo.jp/article/2612-smart-glasses-zuckoff-app/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "スマートグラスによる盗撮を防止するアプリZuckOffが開発された\n公開から約1ヶ月で利用者が5,000人を突破する広がりを見せている\n撮影機器の進化に対しプライバシーを守る自衛技術の需要が高まっている",
+          "importance": 3
+        },
+        {
+          "title": "予想以上の苦戦。OpenAI、売上目標を40％以上も下回る",
+          "url": "https://www.gizmodo.jp/article/2612-openai-revenue-target-miss/",
+          "source": "Gizmodo",
+          "category": "ビジネス",
+          "summary": "OpenAIの第4四半期における法人向け売上が低迷している\n内部資料により目標売上を42％下回っていたことが判明した\n法人向け製品だけでなく個人向けサービス全体で収益化の課題が浮き彫りになっている",
+          "importance": 4
+        },
+        {
+          "title": "スマウォ買うなら健康に投資せよ。1日27回以上も血圧を測れるHUAWEIの新作",
+          "url": "https://www.gizmodo.jp/article/2612-huawei-watch-d3-blood-pressure-smartwatch/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "正確な血圧測定機能を備えたスマートウォッチHUAWEI WATCH D3が登場した\n内蔵エアバッグで手首を圧迫し1日27回以上の精密な血圧測定を行える\nMakuakeでの先行販売予定価格は税込7万6,780円となっている\n毎日の血圧データを連続取得することで本格的な健康管理が可能になる",
+          "importance": 4,
+          "tip": "血圧や心拍数の自動測定機能を備えたデバイスを活用して日々の健康状態を記録する"
+        },
+        {
+          "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来",
+          "url": "https://wired.jp/article/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "グーグルが画像生成AIモデルNano Banana 3と新たな制作画面を発表した\n元アップルのデザイナーを起用しインターフェースの開発を推進している\nプロンプトの入力だけに依存しない感覚的かつ直感的な画像制作環境を目指している",
+          "importance": 3
+        },
+        {
+          "title": "AIにしか理解できない言語「ニューラル語」、その広がりがもたらすリスク",
+          "url": "https://wired.jp/article/great-the-robots-are-speaking-in-tongues-now/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "複数のAIエージェント間で独自言語ニューラル語が形成されつつある\n機械同士でのみ通信可能な言語であり人間には内容を解読できない\n会話内容を人間が把握できなくなることでAI制御上のリスクが高まる懸念がある",
+          "importance": 4
+        },
+        {
+          "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3COINS(スリーコインズ)のニュース | PAL CLOSET(パルクローゼット) - パルグループ公式ファッション通販サイト",
+          "url": "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "3COINSが2026年12月19日発売予定の新作ボードゲームシリーズの発売中止を発表した\n既存のボードゲーム作品との類似性に関する指摘を受けたための措置である\n発売直前での見送りとなり顧客および関係者へのお詫びが公表された",
+          "importance": 3
+        },
+        {
+          "title": "Sonyのノイキャンヘッドホン、結局どれがいい？ WH-1000XM6・XM5・ULT WEAR・WH-CH720Nを性能とレビューで比べました",
+          "url": "https://note.com/nebourocket/n/na451be07c856",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "Sonyのノイズキャンセリングヘッドホン主要4機種の比較検証が行われた\nフラッグシップのXM6・XM5や重低音重視のULT WEAR、軽量なWH-CH720Nを対象としている\n音質やノイズキャンセリング性能、価格の違いに応じた選び方が解説されている\n用途や予算に合わせた最適なモデル選びの基準が整理されている",
+          "importance": 3,
+          "tip": "ノイズキャンセリング製品を選ぶ際は音質性能と本体重量のバランスを考慮する"
+        }
+      ]
     }
   }
 }
