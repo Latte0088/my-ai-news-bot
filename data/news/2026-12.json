@@ -2567,6 +2567,179 @@
           "tip": "ノイズキャンセリング製品を選ぶ際は音質性能と本体重量のバランスを考慮する"
         }
       ]
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "tech": [
+        {
+          "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場 - PC Watch",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TSV9Ob2RrN1htdjMtYzZNUUdUZHpTMmZERGU3WnFGR2x2NUo3ZGhDRjlJc2NaQmMtQ3JJTHF3Mnl2bllpQ2VrN012c2szMWtOTHlXcnF6dlFNVUNXY0xta084UQ?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "最新ニュース",
+          "summary": "Googleが判定タスクに特化した新しいAIモデル「Gemini Decision 2」を公開した\n出力トークンにかかるコストが無料という価格構造を実現している\n大量の判定処理を高速に実行でき開発におけるAPI運用コストの大幅な削減が見込まれる",
+          "importance": 5
+        },
+        {
+          "title": "EU AIによる解雇禁止へ法案提案 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UUhCNTVDcWxXemZlMlc5a0xEdExfS0gxX1gzdnotMm1KTnJvdU1ESjBOdXZ1MnFsSlJ3QWFtckd4SkU0c19YanNodmF2YjhH?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "最新ニュース",
+          "summary": "欧州連合（EU）でAIの導入を理由とした労働者の解雇を禁止する新法案が提案された\nAI活用に伴う雇用への急速な悪影響を抑え労働者の権利を守ることが狙いとなっている\n職場におけるAI利用のルール化と人間主導の運用維持に向けた議論が進んでいる",
+          "importance": 4
+        },
+        {
+          "title": "米FBI、北朝鮮籍の少なくとも24人を公開手配…暗号資産窃取やIT技術者の偽装就労（KOREA WAVE） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZjM5ZTQxZHVta3JUVlA1c2pLdE93bWR0UnVTZEd1cWgxUUpyRVg5RXVZS0FNV3JMMWJPNllGUTNUb2VZNlpGZTZ4RndUNk9qQ2pTVWdIbXZ2TFk5MWV3cWFneTBOenZjUXpEeEhMYVlYUlhzdXZRZGROTFFEMWM?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "最新ニュース",
+          "summary": "米連邦捜査局（FBI）が暗号資産の盗難や偽装ITエンジニアとしての不正就労に関係した北朝鮮籍の24人を公開手配した\n身分を強奪・偽装して海外企業へIT業務で参画し資金調達を行う組織的犯罪が深刻化している\n企業のエンジニア採用プロセスにおける身元確認徹底とセキュリティ対策が求められている",
+          "importance": 4
+        },
+        {
+          "title": "令和8年度後期 高度試験及び情報処理安全確保支援士試験における申込受付開始日の変更について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2bGgzLVdZZEMwNVVMREhMUTFQWkFuYlUyb1JIOUZrenBvOUlCTm43LUN0SjVNQjFKbXRFY1JBeUR5RkQxM01zTkd3YWJhQTlYUjVDR1NIelVsay1xdDVoanZJOFg?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "最新ニュース",
+          "summary": "IPAが令和8年度後期の高度情報処理技術者試験および情報処理安全確保支援士試験の受付開始日変更を決定した\n従来予定されていた受験申込みの受付スケジュールが修正されるため受験希望者は確認が必要となる\n変更後の詳しい日程や申込み手続きの手順はIPAの公式Webサイト上で告知されている",
+          "importance": 3
+        },
+        {
+          "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+          "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Two-Towerモデルで抽出した特徴量をElasticsearchに組み込み検索パーソナライズ基盤を構築した\n検索ワードとコンテンツの関連性向上に加え個人の好みに合わせた表示順序の最適化を達成した\n従来の検索改善施策の中でも特に大きなパーソナライズ効果と成果が得られた",
+          "importance": 4
+        },
+        {
+          "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+          "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Pythonで実装されていた約4,000行のAPIサーバーを人間によるコードレビューなしで2週間でTypeScriptへ移植した\nBunやClaudeなどのツールを活用してコード変換と検証作業を自動化・効率化した\n既存システムの大半を占めるTypeScriptコードベースとの一貫性を短期間で安全に確保した",
+          "importance": 4
+        },
+        {
+          "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+          "url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "C#のobject変数にポインタのアラインメント間隙等を利用した不正参照を代入した際の.NET GCの動作を検証した\n値型と参照型の再解釈は未定義動作となるため独立した子プロセスを生成して各エラーケースをテストした\n64ビット環境でのポインタタグ付けなどの最適化手法が.NETランタイムで引き起こす障害パターンが整理された",
+          "importance": 3
+        },
+        {
+          "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+          "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "日本の低い労働生産性データを基点にAI技術に対する向き合い方や活用方針を再検討した\n単純な作業の置き換えや小幅な効率化を超えた本質的な価値創造と業務再設計の重要性を提示した\n成果の最大化に向けてエンジニアや組織が持つべき思考フレームシフトを整理した",
+          "importance": 3
+        },
+        {
+          "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
+          "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "実践事例",
+          "summary": "MetaのパーソナルAI「Muse」をセットアップしLinux VM環境を活かした個人の生活管理基盤を作った\n企業システム構築のような設定や厳密なプロンプト設計を個人環境に適用して日々のタスクを自動処理した\n日常運用にシステム設計の思想を反映させる実践的なAIエージェント構築ノウハウをまとめた",
+          "importance": 3
+        },
+        {
+          "title": "シャープの会話ロボットが、離れて暮らす家族に前日の様子をメール｜きょうのAI 12月17日",
+          "url": "https://note.com/kyounoai/n/n369c80ab5a96",
+          "source": "note(AI)",
+          "category": "実践事例",
+          "summary": "シャープの会話ロボット「ポケとも」を使い前日の対話量や外出有無などの生活様式を家族へメール通知する仕組みを導入した\n2027年1月下旬のサービス開始に向けて遠隔地に住む家族の見守り支援機能を具体化した\n日常の会話データを活用した高齢者見守りソリューションの実用事例となっている",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "【心理テスト】次のステージへ進みたいのに…あなたの活躍の「壁」となる思い込みとは",
+          "url": "https://www.lifehacker.jp/article/2612_psychological_test_assumptions/",
+          "source": "Lifehacker",
+          "category": "趣味・生活",
+          "summary": "老舗香水店で調香師が見せてくれた特別な香水瓶のガラス栓の形を直感で選ぶ心理テストである\n選んだ選択肢によって自身が現在無意識に抱えている手放すべき思い込みの傾向がわかる\n自分の内面や心理状態を客観的に見つめ直し次のステップへ踏み出すきっかけが得られる",
+          "importance": 2
+        },
+        {
+          "title": "マイナンバーカードにも、ちょっといいケースを。燕三条生まれの純チタン製カードケース",
+          "url": "https://www.lifehacker.jp/article/machi-ya-coretitan-start-1002139/",
+          "source": "Lifehacker",
+          "category": "ガジェット・生活",
+          "summary": "新潟県燕三条で作られた「CORE TITAN」は片側板厚0.8mmで重さ30gの純チタン製カードケースである\nマイナンバーカードなどの貴重なカードを衝撃や折れ曲がりからしっかり保護する耐久性を備える\nチタン素材特有の発色と質感を楽しめる耐久性と美しさを両立したデザインに仕上がっている",
+          "importance": 3,
+          "tip": "大切なカード類の割れや折れを防ぐために強度の高い専用保護ケースを取り入れてみる"
+        },
+        {
+          "title": "「折り畳める3面モニター」をPCにプラスしたら、重い作業にも前向きになれた",
+          "url": "https://www.lifehacker.jp/article/2612-thanko-4gamennidekiru-kakucho-monitor/",
+          "source": "Lifehacker",
+          "category": "ガジェット・仕事",
+          "summary": "サンコーの折り畳み式3面モニターはUSBケーブル1本でノートPCを4画面化できる拡張機器である\n自宅での作業で資料や複数のアプリを別画面に同時表示させることで画面切り替えの手間を大幅に削減した\n広範なマルチディスプレイ環境により作業の視認性が高まりマルチタスクの効率と集中力が向上する",
+          "importance": 3,
+          "tip": "サブモニターやウインドウ分割を活用して画面切替の手間を減らす作業環境を作ってみる"
+        },
+        {
+          "title": "Amazon Prime Videoの広告を追加課金なしでカットする方法",
+          "url": "https://www.gizmodo.jp/article/2612-amazon-prime-video-skip-ads-without-extra-fee/",
+          "source": "Gizmodo",
+          "category": "ライフハック",
+          "summary": "Amazonプライムビデオで配信中に表示される各種広告を追加の有料課金なしでスキップする手法が存在する\n特別な有料プランに加入しなくても視聴時のストレスを低減させる環境を構築できる\n動画視聴時の広告割り込みを減らすことでコンテンツ鑑賞時の没入感を保つことができる",
+          "importance": 3,
+          "tip": "プライムビデオの再生設定やブラウザ拡張機能を見直して余計な広告表示を抑えてみる"
+        },
+        {
+          "title": "ドリトスと銃を見間違い？ 男子高校生、セキュリティシステムのミスで警察に取り押さえられる",
+          "url": "https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/",
+          "source": "Gizmodo",
+          "category": "IT・トレンド",
+          "summary": "米メリーランド州の高校でAIセキュリティシステムがスナック菓子「ドリトス」の袋を銃と誤認検知した\n誤検知を受けて出動した警察により男子高校生が現場で身柄を取り押さえられる過剰対応が発生した\n事案発生から1年を経て学校や警察およびAIシステム開発企業を相手取り過失や権利侵害で訴訟が起こされた",
+          "importance": 4
+        },
+        {
+          "title": "Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料",
+          "url": "https://www.gizmodo.jp/article/2612-gemini-agent-news/",
+          "source": "Gizmodo",
+          "category": "IT・トレンド",
+          "summary": "Googleが航空券の比較検索から実際の決済手配まで自動で完了できる無料の「Gemini エージェント」を海外で提供開始した\n単なる情報検索にとどまらずユーザーに代わってWeb上の複雑なタスクを連続実行する機能を搭載している\n高度なAIエージェント機能が無料公開されたことで個人の作業自動化やツール活用法が一気に進展する",
+          "importance": 4,
+          "tip": "日常の予約手続きやリサーチ作業でAIに代行させられるタスクがないか書き出してみる"
+        },
+        {
+          "title": "世界最古、約260万年前の「ゾウ類解体」の現場が発見される",
+          "url": "https://wired.jp/article/oldest-known-elephant-butchery-site-found-in-ethiopia/",
+          "source": "WIRED",
+          "category": "サイエンス・歴史",
+          "summary": "エチオピアの遺跡で約260万年前のゾウの化石と現地で作られたとみられる大量の石器が同時に発掘された\n出土した石器の配置や傷の分析から人類最初期の道具作りが大型動物の解体作業と直接結びついていたことが判明した\n初期人類が目的を持って石器を製作し大型肉食獣のように肉を得ていたことを示す最古の考古学的証拠となる",
+          "importance": 3
+        },
+        {
+          "title": "AIツールを束ねる「ハーネス」の開発競争が加速している",
+          "url": "https://wired.jp/article/flora-ai-ivy-agent/",
+          "source": "WIRED",
+          "category": "IT・仕事",
+          "summary": "スタートアップのFloraが複数の制作ソフトウェアを横断して操作できる新しいAIエージェント「Ivy」を開発した\nデジタルホワイトボードを起点としてPhotoshopやFigmaといった専門ツールを連携制御できる機能を備える\n単一AIの枠を超えて複数のアプリを統括操作する制御基盤「ハーネス」技術の開発競争が活発化している",
+          "importance": 3,
+          "tip": "複数の制作ツールを使う作業において一括処理や自動化が導入できる連携ポイントを探してみる"
+        },
+        {
+          "title": "JR東日本が“自走するゴミ箱”の導入を真剣に考えている理由",
+          "url": "https://wired.jp/article/jr-east-autonomous-trash-can-robot-shinjuku-station/",
+          "source": "WIRED",
+          "category": "トレンド・社会",
+          "summary": "世界最大級の乗降客数を誇るJR新宿駅にて自律走行するロボットゴミ箱の実証実験が行われた\n混雑する駅構内の美化維持と清掃スタッフの負荷軽減を同時に達成するための課題解決策として検証されている\n人混みを回避しながら自動回収を行うロボット技術により将来の駅インフラ維持を目指している",
+          "importance": 3
+        },
+        {
+          "title": "札幌のアイスバーンは生死に関わる…冬靴は小樽のメーカー「ミツウマ」「第一ゴム」が信頼できる！コスパ、滑りにくさなどみなさんがオススメする理由「本当に転ばなくなった」",
+          "url": "https://togetter.com/li/2783490",
+          "source": "はてなブックマーク",
+          "category": "生活・ライフハック",
+          "summary": "冬の札幌におけるブラックアイスバーンは骨折事故などを引き起こす非常に危険な路面状態となる\n小樽の老舗ゴム靴メーカーである「第一ゴム」や「ミツウマ」の防滑ブーツが非常に高い制動力を発揮すると支持されている\n一般のアウトドアブランド製品と比べても氷上や凍結路面での滑りにくさと安定感に優れており転倒予防に効果的である",
+          "importance": 3,
+          "tip": "凍結した道を歩く予定がある場合は防滑性能に優れた専門ゴムメーカーの冬靴を選ぶ"
+        }
+      ]
     }
   }
 }
