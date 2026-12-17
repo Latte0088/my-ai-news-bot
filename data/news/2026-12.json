@@ -2740,6 +2740,172 @@
           "tip": "凍結した道を歩く予定がある場合は防滑性能に優れた専門ゴムメーカーの冬靴を選ぶ"
         }
       ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "tech": [
+        {
+          "title": "ChatGPTでPayPayクーポンが取れる 会話で探す3つの要点【無料】 #251",
+          "url": "https://note.com/right_crane6288/n/n8749d6afd324",
+          "source": "note(テクノロジー)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "PayPayがChatGPT上で会話に合わせてクーポンを提案しそのまま獲得できるプラグインを2026年12月17日に提供開始した\nユーザーは店舗探しから割引クーポンの取得までの手続きをChatGPTの1つの会話内で完結できる\n対話型AIのインターフェースを通じて日常的な購買行動や店舗選択を直接支援する連携が実現した",
+          "importance": 4
+        },
+        {
+          "title": "グーグル、学校で使う検索｢AIなし｣選択可能に 子どもの安全配慮（朝日新聞） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cU9yQTZKa2tLb05ESXlzeGZLanFCY2l2emNDY2xLWEhVN245YUlWQWxFNUVlMWg3cDRNV2FCMl9NY3lLVmVGYktsbVBHenFvWnlJRTEtbTFxcS1wemtRelFRbTVlLWEwVVVDRkVXVUowaXZGTWhUYkQyOUl1VGs?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "Googleが教育機関向けの検索機能においてAI回答を非表示にする設定オプションを導入した\n児童や生徒による自発的な調べる力を阻害しないよう子どもの安全と教育的効果に配慮された仕様である\n学校現場の運用方針に応じて管理者側で検索結果のAI表示をコントロールできる",
+          "importance": 3
+        },
+        {
+          "title": "社会基盤を支え変革する通信・IT技術—インフラ維持から先端領域の実装まで：ニュース - 中日BIZナビ",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZUUdXczZfWllHdWtKN0ViUDR6enBFVXFHd1BWTldwVFB4cXQ4RDNNcHRPNEFmVDJoRXJFaXN1RlVuME04ZVJZNmYzaFo3VkRJdkN1TmFGT195SWtNYkow?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "老朽化が進む社会インフラの点検や維持管理において通信およびIT技術の実装が進んでいる\nデータ収集とネットワーク連携の活用により従来の手作業による保全コストや人手不足の課題を解決する\n基礎インフラの維持から先端領域のデジタル化に至るまでIT技術が社会基盤変革の基盤となっている",
+          "importance": 3
+        },
+        {
+          "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+          "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Cloudflare Workers向けにOIDC Bindings機能（federated_credentials / oidc_tokens）が新たに提供された\nWorker自体のコード上に認証トークンを保持させない設計によりトークン漏洩リスクを構造的に遮断する\nAWSやGCP、OpenAIなどの外部APIとのセキュアな認証連携がWorkersの基盤レベルで安全に行える",
+          "importance": 4
+        },
+        {
+          "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+          "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Cloudflare公式MCPサーバーをClaude Desktopやclaude.aiに接続することでセキュリティ調査を効率化した\n自然言語でセキュリティイベントについて質問するだけでClaudeがログを集計・分析して回答を生成する\nダッシュボードの複数画面を往復していた従来の調査手順が対話1回で完了する運用を実現した",
+          "importance": 4
+        },
+        {
+          "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+          "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "クレジットカード決済のトークン化手法を応用し自社データベースに住所情報を保持しない配送設計を構築できる\n初回登録時に配送代行事業者等へ住所情報を送り代わりに決済トークンのような識別子を受け取って処理を行う\nシステムが保持する個人情報自体を最小化することで情報漏洩リスクを根本から軽減するセキュリティ構造が叶う",
+          "importance": 4
+        },
+        {
+          "title": "今すぐLeanを使ってください",
+          "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "定理証明支援系言語Leanは高度な専門数学知識を持たない開発者にとっても論理的厳密性を担保する有効なツールである\nLLMが生成したコードや論理式の妥当性を検証する補助手段として形式検証の仕組みが実用的に機能する\n導入のハードルを必要以上に上げず実務の論理チェックツールとしてLeanを活用することが推奨される",
+          "importance": 3
+        },
+        {
+          "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+          "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "ワークフロー自動化ツールn8nとAIを連携させ業界ニュースや法改正情報を自動収集するシステムを構築した\n非エンジニアの担当者でもローコードで外部APIとAIを結びつけ社内向けの情報配信ラインを自動化できた\n手動でのリサーチ作業コストが大幅に削られ業務推進や営業支援における意思決定が迅速化した",
+          "importance": 3
+        },
+        {
+          "title": "卒園アルバムに誰が何回写った？ AIが園児ごとに数える｜きょうのAI 12月18日",
+          "url": "https://note.com/kyounoai/n/n5ee0aea6f7e7",
+          "source": "note(AI)",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "アルバム制作サービス「えんアルバム」において写真内の園児をAIが個別認識し登場回数を自動計算する機能が追加された\n集計結果を園児ごとの棒グラフとして視覚化することで写真掲載数の偏りや漏れを即座に特定できる\n卒園アルバム作成時に教員が手作業で行っていた膨大な写真チェック作業の負担を大幅に削減した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "電源いらずでどこでも洗える。ポケットサイズの携帯洗濯バッグが便利でした",
+          "url": "https://www.lifehacker.jp/article/2609-scrubba-portable-wash-bag/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "重量約140グラムでポケットサイズに収まる携帯型の洗濯バッグである\n電気を使わずに手軽に衣類を洗濯でき旅行時の荷物を大幅に減らせる\n移動先や出張先で手軽に衣類を洗い上げたい場面で役立つ",
+          "importance": 3,
+          "tip": "旅行や出張の荷物を減らすために携帯洗濯バッグを活用してみる"
+        },
+        {
+          "title": "もう画面をポチポチ探さなくていい。「Geminiを使った音声操作」が運転の楽しさを取り戻す",
+          "url": "https://www.lifehacker.jp/article/2612-gemini-replace-touchscreens-in-the-car/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "Google built-inを介してGeminiを活用することで車内の各種操作を音声で行える\nハンドルを握った状態のまま声だけでエアコン設定やサンルーフの開閉が可能になる\n運転中のタッチパネル操作に伴う視線移動を減らし安全性を向上させる",
+          "importance": 4,
+          "tip": "車内でナビやエアコンを操作する際は音声アシスタントを積極的に試してみる"
+        },
+        {
+          "title": "洗濯機の「ドンドン音」は自力で消せる。取り付け5分で静かになった",
+          "url": "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
+          "source": "Gizmodo",
+          "category": "ライフハック",
+          "summary": "洗濯機の使用中に発生するドンドンという異音はウォーターハンマー現象が原因である\n専用の対策グッズを取り付けることでわずか5分ほどの作業で音を解消できる\n業者へ依頼せず自分で手軽に設置して生活騒音を抑えられる",
+          "importance": 3,
+          "tip": "洗濯機の給水時にドンドンと音が鳴るならウォーターハンマー防止グッズを取り付けてみる"
+        },
+        {
+          "title": "太陽の黒点同士をぶつけてみたら、とんでもない爆発が起きた",
+          "url": "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "スパコンを用いたシミュレーションにより太陽黒点の衝突現象を再現することに成功した\n異符号の黒点がすれ違い磁場がねじれることで最強クラスのXクラスを含む11回の太陽フレアが発生する\nコロナ質量放出などを再現したことで将来の通信障害や停電の事前予測への活用が期待される",
+          "importance": 4
+        },
+        {
+          "title": "南極大陸、たった1ヶ月で海氷が130万平方キロ減。海氷面積のワースト記録を更新",
+          "url": "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "2026年10月の南極における海氷面積が過去最低記録を更新した\nわずか4週間の期間で130万平方キロメートルにおよぶ海氷が消失した\n地球温暖化による嵐の増加に伴い海洋深層から熱が放出されていることが急減の原因とされる",
+          "importance": 4
+        },
+        {
+          "title": "OpenAIの報告書で判明、ヘビーユーザーが水と電力の平均消費量を押し上げている",
+          "url": "https://wired.jp/article/openai-power-users-water-and-energy-use/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "プログラミングなど高度なAI処理を行うと指示1件あたりの水と電力消費量が大幅に増加する\n簡単な質問に比べてヘビーユーザーの複雑な利用が平均的な環境負荷を押し上げている\nただし報告書では事業全体の総消費量については明かされていない",
+          "importance": 3,
+          "tip": "AIへ指示を出す際は複雑な作業をまとめて効率よく依頼するよう意識してみる"
+        },
+        {
+          "title": "生命のいない惑星にも「生命の兆候」が現れる？ 鍵を握る恒星の紫外線",
+          "url": "https://wired.jp/article/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "生命が存在しない惑星であっても大気中に生命の兆候とされるガスが検出されることがある\n恒星から放射される紫外線が大気中で化学反応を引き起こし見せかけのガスを発生させる\n生物活動が一切なくても生命が存在するように見える誤認現象が生じることが示された",
+          "importance": 3
+        },
+        {
+          "title": "【レシピあり】イギリス人「日本で暮らしていて特に苦労することの一つが、本格的なスコーンを手に入れることです…そこで、自分で作ることにしました」",
+          "url": "https://togetter.com/li/2785100",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "日本国内でイギリス本場の本格的なスコーンを手に入れるのは難しい\nイギリス出身の著者が幼少期から食べ親しんできた味を再現したレシピを考案した\n本場の味を忠実に再現したレシピにより自宅で伝統的なスコーンを自作できる",
+          "importance": 2,
+          "tip": "休日のおやつにイギリス伝統の本格スコーンを手作りしてみる"
+        },
+        {
+          "title": "【セレンディピティ】化石の発見は諦めたけれど、王将の「紙ナフキン」の本当の力に気づいてテンション高く撤収した話。vol.222｜わたしはささやかな日記をnoteにアップする実験をはじめた！",
+          "url": "https://note.com/regal_python3751/n/nf18d27df26bf",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "卓上に設置されている紙ナフキンはスマートフォンの画面を拭くのに非常に効果的である\nメガネ拭きなどが手元になくても紙ナフキンで拭くだけで皮脂や指紋の汚れを綺麗に落とせる\n身近な備品を活用することで手軽にスマホ画面を磨き上げることができる",
+          "importance": 2,
+          "tip": "スマホの画面汚れが気になったら卓上の紙ナフキンで拭いてみる"
+        },
+        {
+          "title": "在宅ワーク用プリンターの選び方｜印刷枚数で決まる「大容量タンク」と「カートリッジ式」の境界",
+          "url": "https://note.com/clever_daisy245/n/n801634d80551",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "プリンター選びの基準は本体価格ではなく月間の想定印刷枚数で決定される\n月に50枚以上印刷する場合はインク代を抑えられる大容量タンク式が適している\n月に20枚以下の印刷頻度であれば本体価格が安価なカートリッジ式を選ぶのが費用面で有利になる",
+          "importance": 3,
+          "tip": "プリンターを購入・買い替える際は月間の想定印刷枚数を集計してから機種を選ぶ"
+        }
+      ]
     }
   }
 }
