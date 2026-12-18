@@ -2906,6 +2906,171 @@
           "tip": "プリンターを購入・買い替える際は月間の想定印刷枚数を集計してから機種を選ぶ"
         }
       ]
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "tech": [
+        {
+          "title": "国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に（ITmedia NEWS） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PVGNBaUpCY2lNaGkzNTNtQWdTZldLZEtIcjZuQThna3hMT0NHMGp4Q2JvcUNXS0MydmpIcS1SNUlQaGFNLXdpM1FacWdLU0tVeVBSM280dEpGWDBheUZYNzVDTjk1OTJFTkkwZE9SNlBKazc0dXBrQ1RCa0RoLVE?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "国内AIスタートアップのNoetraが初となる大規模言語モデル（LLM）を開発・公開した\n前年に公開された米国および中国の主要なオープンモデルと同等以上の高い性能を達成している\nフィジカルAI領域への活用も見据えた国産基盤モデルとして日本のAI開発力を示している",
+          "importance": 5
+        },
+        {
+          "title": "HIS、店舗接客にAI導入で「成約率5ポイント上昇」 “検索迷子“の客を救った仕組みとは？（ITmedia ビジネスオンライン） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01VEVyTl85T3MzU2ZSeF92LXJLM2IzYk1IeGdWM25MaTJyc1c3ZUhrXzlneFRuR19uRWF6ZWh4enJ0QXpoT3lpU2ZkbnpGZ2kxN3NtejU5R0liUWVmU0ZDOWtMUzNtYkg5NHIxQUEwRUY1VkszeGZQLTI4aUxpR1U?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "旅行大手のHISが店舗の顧客対応・接客業務にAI支援ツールを本格導入した\nプラン選択で迷う顧客に対する最適な情報検索と提案をAIでサポートする仕組みを構築した\n実店舗における接客の成約率が5ポイント上昇するという明確な売上改善効果を実証した",
+          "importance": 3
+        },
+        {
+          "title": "AIが速く安くなる Gemini Helium 40%減の3つの進化【無料】 #261",
+          "url": "https://note.com/right_crane6288/n/ne7925502944c",
+          "source": "note(テクノロジー)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "Googleが最新のAIモデル「Gemini Helium」を2026年12月18日に正式発表した\n先行モデルであるGemini Hydrogenの後継として応答速度の向上と運用コストのカットを実現している\n高い推論精度や賢さをそのまま維持しながら計算リソースの消費量と待ち時間を削減している",
+          "importance": 5
+        },
+        {
+          "title": "Rustでホットリロードを実現する仕組みを追う",
+          "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Rustの設計構造に起因するコンパイル時間の長さが開発の試行錯誤を遅らせる課題を取り上げる\nhot_lib_reloaderを活用することで全体を再構築せずに変更コードを動的適用する仕組みを紐解く\ncargo-watchによる全自動再コンパイルとは異なり動的ライブラリ再読み込みにより開発ループを圧倒的に高速化する",
+          "importance": 4
+        },
+        {
+          "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+          "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Lean 4はプログラムの記述と仕様の正しさを機械的に検証できる定理証明支援言語である\nTypeScriptやRustの型システムを高度化しコードが仕様を満たしているかを厳密に確かめられる\nアクセス制御における拒否ルールの優先仕様などを例にロジックに矛盾がないことを数学的に証明できる",
+          "importance": 4
+        },
+        {
+          "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+          "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Claude CodeのProjects機能がTeamプランで利用可能になったことを受けて開発環境を刷新した\n従来のターミナルによるローカル実行からWeb上のクラウドセッションへ全面移行を完了した\n指示文やコンテキストメモリおよび対象ファイルをプロジェクト単位で集約し効率的なクラウド開発を完了できる",
+          "importance": 4
+        },
+        {
+          "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
+          "url": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Exastroに搭載されたAIアシスタント機能を使いインフラ構成に必要なパラメータシートを自動生成する\n単一値やリスト形式の構造化データを識別しAnsible Playbookの変数として自動代入・連携させる手順を解説する\n設計値の管理からAnsibleによる自動構築タスクの実行までをシームレスにつなげて構成管理の手間を抑える",
+          "importance": 3
+        },
+        {
+          "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
+          "url": "https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "自身の食物アレルギーでの外食体験を課題と捉えAIを活用したアレルギー検索支援サービスを開発した\n生成AIを組み込むことでアイデア段階から実用的なプロトタイプまでを個人開発で迅速に作り上げた\n誤情報が健康被害に直接繋がるという法的・倫理的リスクや運用負担の大きさを考慮し一般公開を見送る決断をした",
+          "importance": 3
+        },
+        {
+          "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+          "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "ライブ配信映像に映るシマウマの身体の縞模様を光学的バーコードリーダーで認識できるか実証を試みた\n実際の映像フレームを解析し光学スキャナーや画像認識処理が白黒の白線パターンを読み取れるか検証した\n自然界の生物パターンと工業規格であるバーコードスキャン条件との相違点や認識エラーの要因を突き止めた",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "カフェでリュック、どこに置く？厚さ6cmの天板にも使えるバッグハンガー",
+          "url": "https://www.lifehacker.jp/article/machi-ya-cubehook-start-1001364/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "手のひらサイズで持ち運びしやすいバッグハンガーCUBE HOOKが登場した\n推奨耐荷重は20kgで重いPC入りのリュックも安心して掛けられる\n厚さ6cmまでの天板に対応しカフェの分厚いデスクでも使用できる\n床に直置きせず荷物を清潔に保つことができる",
+          "importance": 3,
+          "tip": "カフェやオフィスで荷物の置き場所に困ったら分厚い天板にも対応するバッグハンガーを活用してみる"
+        },
+        {
+          "title": "よく履く靴、出しっぱなしで大丈夫。「しまい込まない収納」で、玄関のキレイを保てた",
+          "url": "https://www.lifehacker.jp/article/2612-yamajitsu-shoe-rack-tower/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "山崎実業の浮かせる伸縮シューズラックを下駄箱の天板に設置する\n週に数回履く靴の専用収納スペースを1段手軽に追加できる\n玄関たたきへの直置きを減らしてスッキリした見た目を維持できる\nたたきに靴が散らからないため毎日の床掃除や靴の出し入れがスムーズになる",
+          "importance": 3,
+          "tip": "下駄箱の天板に差し込むタイプのラックを取り付けて普段履く靴を浮かせた収納にする"
+        },
+        {
+          "title": "PhotoshopとLightroomに、生成AIキルスイッチが追加される",
+          "url": "https://www.gizmodo.jp/article/photoshop-lightroom-disable-generative-ai/",
+          "source": "Gizmodo",
+          "category": "テック",
+          "summary": "PhotoshopとLightroomのアップデートで生成AI機能だけをまとめて無効化できる設定が新設された\n被写体選択機能やマスク機能などAIを活用した実用的な編集ツールはそのまま継続利用できる\n生成AI機能を意図せず呼び出してしまう誤操作を防ぎ作業効率を高められる",
+          "importance": 4,
+          "tip": "生成AI機能を使わない作業時はソフトの設定からAI機能を一括オフにして誤作動を防ぐ"
+        },
+        {
+          "title": "米コロラド州で、88年ぶりに新種の哺乳類を発見。しかもめちゃくちゃ小さい",
+          "url": "https://www.gizmodo.jp/article/colorado_new_mammal_shrew_discovery/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "米コロラド大学ボルダー校の研究チームが同州山岳地帯で小型の新種トガリネズミを発見した\n発見された新種はSorex miipuvuchiと命名された\nアメリカ国内における陸生哺乳類の新種確認は1938年以来となり88年ぶりの出来事となった",
+          "importance": 3
+        },
+        {
+          "title": "「Commodore Callback 8020」レビュー：90年代の懐かしさと不便さが詰まった折り畳み式携帯電話",
+          "url": "https://wired.jp/review/commodore-callback-8020/",
+          "source": "WIRED",
+          "category": "ガジェット",
+          "summary": "かつてパソコンで人気を博したコモドールブランドからガラケー型の折りたたみスマホが発売された\nAndroidアプリの動作に対応している\n操作の煩わしさやバッテリー持ちの短さなど実用面で忍耐が求められる端末に仕上がっている",
+          "importance": 2
+        },
+        {
+          "title": "映画『デューン 砂の惑星PART3』レビュー｜思索から五感へと舵を切ることで形勢を逆転した",
+          "url": "https://wired.jp/article/dune-part-three-movie-review/",
+          "source": "WIRED",
+          "category": "エンタメ",
+          "summary": "ドゥニ・ヴィルヌーヴ監督によるSF巨編の映画化第3弾が公開された\n思索的な展開から五感を刺激する手に汗握るアクションへ舵を切っている\n原作の世界観を活かしたシリーズ最高峰の作品として評価されている",
+          "importance": 3
+        },
+        {
+          "title": "生きた神経細胞を組み込んだ脳インプラント、ニューラリンク共同創業者の企業が開発中",
+          "url": "https://wired.jp/article/science-corp-living-brain-implant/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "Science Corporationが生体神経細胞と電子部品を融合させたバイオハイブリッド型デバイスを開発している\n脳内のドーパミン放出を高精度に制御する技術の確立を目指している\nパーキンソン病をはじめとする神経疾患の新たな治療法として期待されている",
+          "importance": 4
+        },
+        {
+          "title": "器具・容器包装 | 消費者庁",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_safety/food_safety/food_safety_portal/article/index.html",
+          "source": "はてなブックマーク",
+          "category": "生活",
+          "summary": "家庭用冷蔵庫の部品において食品衛生法の規格不適合が発生するおそれが判明した\n家電メーカー6社から厚生労働省へ対象部品に関する自主回収の届出が行われた\n製品の安全性情報や対象機種の確認方法について情報提供されている",
+          "importance": 5,
+          "tip": "自宅の冷蔵庫が自主回収の対象機種に含まれていないかメーカーの告知ページ等で確認してみる"
+        },
+        {
+          "title": "にごり酒という名の「飲める米」に人生を狂わされたので、冷蔵庫に常備してる5本を晒す",
+          "url": "https://anond.hatelabo.jp/20261217172556",
+          "source": "はてなブックマーク",
+          "category": "グルメ",
+          "summary": "澄んだ日本酒から濃厚な味わいを持つにごり酒の魅力に傾倒した体験が綴られている\n米の旨味を感じられる白く濁った酒は冬の夜に自宅で楽しむ一杯として深い満足感を与える\n冷蔵庫のドアポケットを気に入ったにごり酒の瓶で満たす楽しみ方が提案されている",
+          "importance": 2,
+          "tip": "いつもと違う日本酒を楽しみたい時は米の旨味が濃縮されたにごり酒を選んでみる"
+        },
+        {
+          "title": "イナダさん、イナダさんは湯豆腐をどう言う立ち位置で考えていますか。 主人が良質な昆布を貰ってきて、湯豆腐が食べたいとのリクエストがあり、作ったのです。 が、色々なレシピを見て思ったのが、夕御飯のおかずにはならない・・・？と。 なので、豆腐、ネギ、ちくわ、鶏牛蒡のすり身を入れた湯豆腐にしました。 思えば実家の湯豆腐は何でもありで、魚のあらや、冷蔵庫に余っていた白菜やネギ、葉物野菜に豚こまなんかも入っていて、それをめんつゆか味ポンで食べていたので。 湯豆腐のアイデンティティは何処・・・？と思いながら食べており",
+          "url": "https://mond.how/topics/o4dwooxvlmmil5z/2txrcot9yhe9drb",
+          "source": "はてなブックマーク",
+          "category": "食・暮らし",
+          "summary": "シンプルな湯豆腐は夕食のおかずになりにくいという悩みが提示されている\n豆腐以外にちくわや鶏ごぼうのすり身などを加えることで満足度を高める工夫がなされている\n魚のあらや余り野菜を入れるなど自由なアレンジによって主菜として楽しめる",
+          "importance": 2,
+          "tip": "湯豆腐をおかずにする際は練り物や肉類などダシが出る具材を組み合わせてボリュームを出す"
+        }
+      ]
     }
   }
 }
