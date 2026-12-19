@@ -3071,6 +3071,172 @@
           "tip": "湯豆腐をおかずにする際は練り物や肉類などダシが出る具材を組み合わせてボリュームを出す"
         }
       ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "tech": [
+        {
+          "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFT2N6VEJrZUxOeVhDWkpfdXo5TFplVERUYVlTNWJGN043aG5JZjhSbFhEM01taVNOQktHZ2kzUHVaYXZ0WnVKUlozUGZ3b3dfTVdrRlBkV3haR0JlVkxYRVZFYW9NdTQ2V3JES3JOQlI4TnhVUlRILTJ3WUwwYjQ?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース",
+          "summary": "生成AIの導入が進む中で企業が負担するAI利用コストが著しく膨らんでいる\n1アカウント当たり月額90万円もの費用が発生するケースが出ている\nコスト急増を受けてAIの利用制限や予算管理の見直しに乗り出す企業が相次いでいる\nAI活用の拡大に伴う費用コントロールが企業経営における新たな重要課題となっている",
+          "importance": 4
+        },
+        {
+          "title": "ITスキルから始める量子コンピューティングセミナーのご案内 - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZT1Q5cGNSSnZmT0ZhbVpfQVNFTVZjMkg2RDlDVnAwOExCMnM0S2hWcGN3TUhLUTVTdVdtRDk0OXhlbTNUam9teU9peXZaM09MVWxEVVhsOW5yYUJha3IyVjNjWnhKRHB4YVhESi1oMjN6MkVVa19RbU9n?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース",
+          "summary": "IPAが既存のITスキルを活用して量子コンピューティングを学び始めるためのセミナー開催を発表した\n技術者がスムーズに量子コンピューティングの基礎知識や実装方法を習得できるよう構成されている\n次世代の計算基盤として期待される量子技術分野へのエンジニアの参入やスキルシフトを支援する",
+          "importance": 3
+        },
+        {
+          "title": "AI情報交換＆AI・IT・通信技術の基礎を学ぶ会＠二和公民館 - 選挙ドットコム",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xblJfeVhvVDBDYmpzejBsaEZ2Y0oxRnpZOE1wN3d4RFRvNFBIZDY0RU5sdVhNQzNrSWxuQnJKWkF1emVGVkp1OUdXRTJ2YXVvM3pTbFpSSVFiMnBkc1E?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース",
+          "summary": "地域コミュニティにおいてAIやITおよび通信技術の基礎知識を学ぶ取り組みが実施される\n地域住民や関係者が参画し最新のAI動向に関する情報交換や基礎的な技術学習を行う\n技術の急速な普及に対応するため地域レベルでのITリテラシー向上を目指す活動が行われている",
+          "importance": 2
+        },
+        {
+          "title": "Ceph から学ぶストレージ入門",
+          "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "AWSのEBSやEFSやS3などのクラウドストレージが隠しているデータ複製や復旧および容量管理の内部構造を解明する\n分散ストレージシステムの代表例であるCephを題材にクラスタ内でのデータ配置や自動復旧のメカニズムを検証する\nディスク障害時の動作や容量変更の裏側で動作する分散アーキテクチャの基本概念を体系的に整理する",
+          "importance": 4
+        },
+        {
+          "title": "人に見せるREADMEをもっとリッチにしよう",
+          "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "ハッカソンや個人開発プロダクトにおいて他者へアピールするための効果的なREADMEデザイン手法を確立した\nJPHACKS 2026で開発されたプロダクト「Re:Cooplay」の事例をもとに実用性と訴求力を兼ね備えたレイアウト構成を構築した\n単なるセットアップ手順にとどまらずプロダクトの魅力を直感的に伝える視覚的工夫や情報の整理手順を具現化した",
+          "importance": 3
+        },
+        {
+          "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+          "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "個人がAIを活用して業務を高速化してもチーム全体の生産性向上や円滑なコミュニケーションに直結しない課題が生じている\nAI生成による長文や不鮮明な指示が出力されることで本質的な意思決定や具体的な要求事項が見えにくくなるリスクがある\nAIの回答結果を鵜呑みにせず個人の思考や判断を明確に付加して共有するチーム運用が重要となる",
+          "importance": 4
+        },
+        {
+          "title": "その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」",
+          "url": "https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "経験豊富なエンジニアが自己判断で業務を完結させてしまうことにより組織内で暗黙知や属人化リスクが発生する\n軽微に見える問題や個人的な判断過程を組織全体へ透明に共有するための報連相の仕組み化を構築する\n属人化を未然に防ぐ情報共有プロセスを導入することでチーム全体の危機管理能力と業務の再現性を高める",
+          "importance": 3
+        },
+        {
+          "title": "Unityでニューラルシェーディングを実装してみた",
+          "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+          "source": "Zenn",
+          "category": "個人開発・実践",
+          "summary": "Unity 6.7で導入された Neural Texture Compression (NTC) に注目しニューラルシェーディングの自作実装を行った\nPythonで画像からUV座標をRGB色へ変換するネットワークを学習させパラメータをJSONフォーマットで保存した\n公式パッケージに頼らず独自のHLSLシェーダーを作成してJSONデータを読み込みグラフィックの復元をUnity上で実現した",
+          "importance": 4
+        },
+        {
+          "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+          "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践",
+          "summary": "サバンナのオアシスを映すYouTubeライブ映像に登場したシマウマの白黒模様に着目しバーコードとして認識できるか検証を試みた\nバーコードリーダーの読み取り原理と動物の皮膚模様の幾何学的特徴を照らし合わせて実験的な解析を行っている\n身の回りの日常現象や映像データに対して技術的・探求的なアプローチで検証した実践事例である",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "「髪を切るルンバ」に任せたら、1カ月メンテなしでも毛絡みゼロになった",
+          "url": "https://www.lifehacker.jp/article/2612-lht-roomba-max-monster-875/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "自動で髪の毛を切断するシングルアクションブラシを搭載した掃除機である\nロングヘアーの家族がいる環境で1カ月間使用してもブラシへの毛絡みが一切発生しなかった\n直販価格は24万9800円でメンテナンスの手間を減らしたい需要に対応している",
+          "importance": 3,
+          "tip": "ロングヘアーの家族がいる場合は髪の毛自動切断機能を備えた最新掃除機の導入を検討する"
+        },
+        {
+          "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携",
+          "url": "https://www.gizmodo.jp/article/2612-chatgpt-iphone-integration/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "12月18日の発表によりChatGPTからiPhoneのリマインダーやアラームなどの標準アプリが操作可能になった\n過去の会話履歴から自動で必要なタスクを抽出してリマインダーへ登録できる\n複数のアプリを横断した作業や設定変更を対話形式でスムーズに完了できる",
+          "importance": 4,
+          "tip": "ChatGPTに過去の会話からタスクを抽出させiPhoneのリマインダーに登録してみる"
+        },
+        {
+          "title": "Dotsとの会話ってAI学習に使われる？勝手にメール送ったりしない？",
+          "url": "https://www.gizmodo.jp/article/2612-dots-ai-learning-email-privacy/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "ChatGPTのAI秘書機能Dotsは初期設定のままだと会話データがAIの学習に利用される\n指示文が曖昧な場合に意図しないタイミングでメールが送信されるリスクがある\n強力な機能を利用する際は事前設定の見直しと正確な指示出しが不可欠である",
+          "importance": 4,
+          "tip": "Dotsを使用する前にプライバシー設定を開きAI学習へのデータ提供オフや送信権限を確認する"
+        },
+        {
+          "title": "天問2号　カモオアレワ",
+          "url": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "中国の探査機天問2号が12月5日に地球の準衛星カモオアレワで試料採取に成功した\n日本と米国に続く3カ国目の成果であり採取を行った天体としては過去最小である\n採取された試料の分析によりカモオアレワが月のかけらであるかの検証が進められる",
+          "importance": 3
+        },
+        {
+          "title": "日本の武士はなぜ、あんな奇妙な髪型だったのか? ー 月代の知られざる機能の発見と従来説の再考 ー",
+          "url": "https://zenodo.org/records/25396895",
+          "source": "はてなブックマーク",
+          "category": "教養・歴史",
+          "summary": "頭頂部を剃り上げる武士の髪型である月代は兜の蒸れ防止が通説とされてきた\n従来の蒸れ防止説とは異なる実用的な機能や歴史的背景が存在していたことが最新研究で示された\n単なる習慣ではなく合理的な機能や社会的背景に基づいたスタイルであることが明かされた",
+          "importance": 3
+        },
+        {
+          "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある",
+          "url": "https://togetter.com/li/2786110",
+          "source": "はてなブックマーク",
+          "category": "食・ライフスタイル",
+          "summary": "調味料なしの素パスタは失敗しやすいが黒胡椒と醤油を加えることで風味が整い美味しく作れる\n本場イタリアには調味料を極力絞ったシンプルなパスタ料理が複数存在する\n日本の調味料や身近な食材を合わせることでシンプルなパスタでも満足感を高められる",
+          "importance": 2,
+          "tip": "パスタの味が物足りないときは仕上げに黒胡椒と醤油を少し加えて和風の味わいにする"
+        },
+        {
+          "title": "モニターアームの総額はいくら？｜本体5,278円から27,478円、2画面まで足した3パターンと買う前の3つの測り方",
+          "url": "https://note.com/clever_daisy245/n/n581491b08a91",
+          "source": "note(ガジェット)",
+          "category": "ライフハック・ガジェット",
+          "summary": "モニターアームは単画面なら税込5278円から2画面専用機なら7258円で揃えられる\n2万7478円の10年保証付き高級機は年約2748円の安心費用として判断できる\n購入前にモニター重量・VESAネジ穴規格・デスク天板の厚さの3点を測定する必要がある",
+          "importance": 3,
+          "tip": "モニターアームを買う前に液晶背面のVESA穴の有無と机の天板の厚さを定規で測る"
+        },
+        {
+          "title": "REALFORCEのキー荷重、30gと45gはどう選ぶ？",
+          "url": "https://note.com/gadgetscope/n/n7ffac8333a60",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "REALFORCEのキー荷重には30gと45gと変荷重の3種類が用意されている\n15gの荷重差により指への負荷や打鍵時の押し心地に明確な違いが生まれる\nタイピングの強さや作業スタイルに合わせた荷重を選ぶことで指の疲労を抑えられる",
+          "importance": 3,
+          "tip": "キーボードを選ぶ際は店頭での試し打ちや普段のタイピング圧を考慮してキー荷重を決める"
+        },
+        {
+          "title": "福島のゴルフ場、いつのまにか6万3千枚のソーラーパネルになってた",
+          "url": "https://www.gizmodo.jp/article/2612-fukushima-golf-course-solar-panel-amazon/",
+          "source": "Gizmodo",
+          "category": "社会・環境",
+          "summary": "福島市にある約60ヘクタールのゴルフ場跡地に大規模太陽光発電所が設置された\n敷地内には6万3000枚のソーラーパネルが設置されて稼働している\n発電された電力は全量がAmazonによって買い取られ活用されている",
+          "importance": 3
+        },
+        {
+          "title": "メガネを外した姿もサマになる。北海道産エゾ鹿革で仕立てたアイウェアホルダー",
+          "url": "https://www.lifehacker.jp/article/machi-ya-eyeglassholder-start-998085/",
+          "source": "Lifehacker",
+          "category": "ライフスタイル・ファッション",
+          "summary": "北海道中標津産の天然エゾ鹿革を使用したアイウェアホルダーが登場した\n首掛けとバッグへの取り付けの両方に対応しメガネを安全に携帯できる\n天然革特有の質感と経年変化による風合いを楽しめる仕様になっている",
+          "importance": 2,
+          "tip": "外したメガネの置き場所に困る場合はバッグや首に装着できる革製ホルダーを活用する"
+        }
+      ]
     }
   }
 }
