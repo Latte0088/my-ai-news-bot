@@ -154,10 +154,12 @@ def _page_head(title: str) -> list[str]:
 
 
 def _render_past_archive(dates: list[str], latest_date: str) -> list[str]:
-    """過去ニュースの日別リンクを「年」見出し→「月」セクションの階層でまとめたHTML部品を返す。
+    """過去ニュースの日別リンクを「年」→「月」の details 階層でまとめたHTML部品を返す。
 
     datesは日付文字列（YYYY-MM-DD）の一覧（順不同可）。最新日はトップ自体なので除く。
-    月セクションは details で畳み、直近の月だけ開いた状態にする。
+    年セクションも月セクションも details で畳む。年は常に閉じた状態にし、
+    月は直近の月だけ開いた状態にする（年が閉じていれば中は見えない）。
+    最新日の翌年の階層も、記事がまだ無くても先に用意しておく。
     """
     past = sorted((d for d in dates if d != latest_date), reverse=True)
     if not past:
@@ -168,12 +170,20 @@ def _render_past_archive(dates: list[str], latest_date: str) -> list[str]:
     for d in past:
         years.setdefault(d[:4], {}).setdefault(d[:7], []).append(d)
 
+    # 翌年の階層を先に作っておく（記事が無くても年のセクションを表示する）
+    if latest_date[:4].isdigit():
+        years.setdefault(str(int(latest_date[:4]) + 1), {})
+
     parts = ['<section id="archive">', "<h2>🗂 過去のニュース</h2>"]
     first_month = True
     for year in sorted(years, reverse=True):
-        parts.append(f"<h3>{_esc(year)}年</h3>")
-        for month_key in sorted(years[year], reverse=True):
-            month_days = years[year][month_key]
+        parts.append("<details>")
+        parts.append(f"<summary>{_esc(year)}年</summary>")
+        months = years[year]
+        if not months:
+            parts.append('<p class="archive-days">まだ記事がありません</p>')
+        for month_key in sorted(months, reverse=True):
+            month_days = months[month_key]
             month_num = month_key[5:7].lstrip("0")
             open_attr = " open" if first_month else ""
             first_month = False
@@ -185,6 +195,7 @@ def _render_past_archive(dates: list[str], latest_date: str) -> list[str]:
             )
             parts.append(f'<p class="archive-days">{links}</p>')
             parts.append("</details>")
+        parts.append("</details>")
     parts.append("</section>")
     return parts
 
