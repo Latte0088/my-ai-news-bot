@@ -143,14 +143,15 @@ def test_render_index_weekly_nav():
 
 
 def test_past_archive_grouped_by_year_and_month():
-    # 年をまたぐデータ: 年見出し→月セクションの階層になり、年・月とも新しい順
+    # 年をまたぐデータ: 年セクション→月セクションの階層になり、年・月とも新しい順
     day = dict(_day(), date="2026-01-05")
     dates = ["2026-01-05", "2026-01-03", "2025-12-20", "2025-12-01", "2025-11-15"]
     html = render_index(day, dates)
     assert '<section id="archive">' in html
     assert "<h2>🗂 過去のニュース</h2>" in html
-    # 年見出しは新しい順
-    assert html.index("<h3>2026年</h3>") < html.index("<h3>2025年</h3>")
+    # 年セクションは新しい順（先に用意した翌年2027が先頭）
+    assert html.index("<summary>2027年</summary>") < html.index("<summary>2026年</summary>")
+    assert html.index("<summary>2026年</summary>") < html.index("<summary>2025年</summary>")
     # 月セクションのラベル（件数つき）。2025年内では12月→11月の順
     assert "1月（1日分）" in html
     assert "12月（2日分）" in html
@@ -173,17 +174,61 @@ def test_past_archive_month_days_descending():
 
 
 def test_past_archive_only_latest_month_open():
-    # detailsは直近の月だけ open で、それ以外は畳まれている
+    # detailsは直近の月だけ open で、年セクションも含めそれ以外は畳まれている
     day = dict(_day(), date="2026-01-05")
     html = render_index(day, ["2026-01-05", "2026-01-03", "2025-12-20"])
     start = html.index('<section id="archive">')
     end = html.index("</section>", start)
     archive = html[start:end]
     assert archive.count("<details open>") == 1
-    assert archive.count("<details>") == 1
+    # 閉じた details は年3つ（2027・2026・2025）と2025年12月の計4つ
+    assert archive.count("<details>") == 4
     # 開いているのは直近（2026年1月）のセクション
     assert archive.index("<details open>") < archive.index("1月（1日分）")
     assert archive.index("1月（1日分）") < archive.index("12月（1日分）")
+
+
+def test_past_archive_year_sections_closed_by_default():
+    # 年セクションは details で、常に閉じた状態（openなし）で描画される
+    day = dict(_day(), date="2026-01-05")
+    html = render_index(day, ["2026-01-05", "2026-01-03", "2025-12-20"])
+    start = html.index('<section id="archive">')
+    end = html.index("</section>", start)
+    archive = html[start:end]
+    for year in ("2027", "2026", "2025"):
+        assert f"<details>\n<summary>{year}年</summary>" in archive
+    assert "<details open>\n<summary>" not in archive
+
+
+def test_past_archive_next_year_placeholder():
+    # 最新日の翌年（2027年）の階層が、記事が無くても先に表示される
+    day = dict(_day(), date="2026-12-21")
+    html = render_index(day, ["2026-12-21", "2026-12-20"])
+    start = html.index('<section id="archive">')
+    end = html.index("</section>", start)
+    archive = html[start:end]
+    assert "<summary>2027年</summary>" in archive
+    assert "まだ記事がありません" in archive
+    # 翌年セクションは年リストの先頭（2026年より前）に来る
+    assert archive.index("<summary>2027年</summary>") < archive.index("<summary>2026年</summary>")
+    # 2027年側には月のリンクが無い
+    assert 'href="archive/2027-' not in archive
+
+
+def test_past_archive_next_year_with_articles():
+    # 翌年の記事が実際にある場合はプレースホルダではなく月セクションになる
+    day = dict(_day(), date="2027-01-10")
+    html = render_index(day, ["2027-01-10", "2027-01-03", "2026-12-20"])
+    start = html.index('<section id="archive">')
+    end = html.index("</section>", start)
+    archive = html[start:end]
+    assert "<summary>2027年</summary>" in archive
+    # プレースホルダはさらに翌年（2028年）分だけに出る
+    assert archive.count("まだ記事がありません") == 1
+    assert 'href="archive/2027-01-03.html"' in archive
+    # 直近の月（2027年1月）だけが open
+    assert archive.count("<details open>") == 1
+    assert archive.index("<details open>") < archive.index("1月（1日分）")
 
 
 def test_past_archive_absent_when_no_past_dates():
