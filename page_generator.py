@@ -200,6 +200,55 @@ def _render_past_archive(dates: list[str], latest_date: str) -> list[str]:
     return parts
 
 
+def _render_weekly_archive(weeks: list) -> list[str]:
+    """週まとめへのリンクを「年」→「月」の details 階層でまとめたHTML部品を返す。
+
+    weeksは (週キー, 短い期間ラベル) の新しい順リスト。週キーはISO週キー（YYYY-Www）で、
+    年はそのISO年、月はその週の月曜の月とする。年セクションも月セクションも details で畳み、
+    年は常に閉じた状態にし、月は直近の月だけ開いた状態にする
+    （過去ニュースのアーカイブと同じ方針。年が閉じていれば中は見えない）。
+    過去アーカイブと違い翌年の空セクションは用意しない
+    （週まとめは実績のある週だけが生成されるため、空の年の予告に意味がない）。
+    """
+    # 年 -> 月 -> (週キー, ラベル) リスト（年・月は新しい順、週は入力順＝新しい順）
+    years: dict[str, dict[int, list]] = {}
+    for key, label in weeks:
+        try:
+            iso_year, iso_week = key.split("-W")
+            monday = datetime.date.fromisocalendar(int(iso_year), int(iso_week), 1)
+            month_num = monday.month
+        except (ValueError, IndexError):
+            month_num = 0
+        years.setdefault(key[:4], {}).setdefault(month_num, []).append((key, label))
+
+    parts = ['<section id="weekly">', "<h2>🗓 週まとめ</h2>"]
+    first_month = True
+    for year in sorted(years, reverse=True):
+        parts.append("<details>")
+        parts.append(f"<summary>{_esc(year)}年</summary>")
+        months = years[year]
+        for month_num in sorted(months, reverse=True):
+            entries = months[month_num]
+            links = " ".join(
+                f'<a href="weekly/{_esc(key)}.html">{_esc(key)}（{_esc(label)}）</a>'
+                for key, label in entries
+            )
+            if month_num:
+                open_attr = " open" if first_month else ""
+                first_month = False
+                parts.append(
+                    f"<details{open_attr}><summary>{month_num}月（{len(entries)}週分）</summary>"
+                )
+                parts.append(f'<p class="archive-days">{links}</p>')
+                parts.append("</details>")
+            else:
+                # 月を特定できない週キーは年の直下にリンクを置く
+                parts.append(f'<p class="archive-days">{links}</p>')
+        parts.append("</details>")
+    parts.append("</section>")
+    return parts
+
+
 def render_index(latest_day: dict | None, dates: list[str], weeks: list | None = None) -> str:
     """トップページ（最新日のニュース）のHTMLを生成する。datesは新しい順の日付一覧、weeksは (週キー, 短い期間ラベル) の新しい順リスト"""
     parts = _page_head("AIニュース")
@@ -209,11 +258,7 @@ def render_index(latest_day: dict | None, dates: list[str], weeks: list | None =
     parts.extend(_render_past_archive(dates, latest_date))
 
     if weeks:
-        links = " ".join(
-            f'<a href="weekly/{_esc(key)}.html">{_esc(key)}（{_esc(label)}）</a>'
-            for key, label in weeks[:12]
-        )
-        parts.append(f"<nav>週まとめ: {links}</nav>")
+        parts.extend(_render_weekly_archive(weeks))
 
     if latest_day is None:
         parts.append("<p>まだニュースがありません。</p>")
