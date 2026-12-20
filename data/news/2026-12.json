@@ -3237,6 +3237,179 @@
           "tip": "外したメガネの置き場所に困る場合はバッグや首に装着できる革製ホルダーを活用する"
         }
       ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "tech": [
+        {
+          "title": "OpenAIのAIが100万ドルの数学難問「BSD予想」を証明、MITの数学者が機械チェックで正しさを確認",
+          "url": "https://note.com/ai_sec_note/n/n3cc89f8f9aa9",
+          "source": "note(AI)",
+          "category": "IT・AI最新ニュース",
+          "summary": "OpenAIの非公開AIモデルが未解決の数学懸賞問題であるバーチ・スウィンナートン＝ダイアー予想の証明を作成し論文と検証データを公開した\n従来の文章形式による論文に加えコンピューターで論理の妥当性を自動チェックできるデータを同時に提供した\nMITの数学者が独立した環境で検証を行いすべての機械チェックを正常に通過したことを公表した\n数式証明の正当性を機械的に検証可能な形で示した点が極めて高い技術的インパクトを与えている",
+          "importance": 5
+        },
+        {
+          "title": "中国主導で設立「世界AI協力機構」運営開始 | NHKニュース | ＡＩ・ネット・ＩＴ、中国、米中関係 - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XRFdtRklvRE1tWXlrTWRDUkZFa0kzOVlMSWhZTmZYbkEtbktCdTg5Vmkzb0pycngybXRWYUlLNDhtdkJfOUF4aHJvOGNyYU02TVVvZk1kWmV5U3Rqa0hN?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI最新ニュース",
+          "summary": "中国が主導して設立した世界AI協力機構が正式に運営を開始した\nAI技術の安全確保や国際的なルール形成に向けた取り組みを本格化させている\n米中関係を含む世界のAIガバナンスや主導権争いに影響を与える動向として注目される",
+          "importance": 4
+        },
+        {
+          "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース | 事件・事故、ＡＩ・ネット・ＩＴ、検察 - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI最新ニュース",
+          "summary": "検察庁が捜査を行う脱税事件において容疑者が生成AIで捏造した証拠書類を提出した疑いが浮上した\n生成AIの悪用による公的捜査の妨害や司法リスクが現実の犯罪手法として顕在化した\n偽造データの見極めや法制度における生成AI対策の必要性が急務となっている",
+          "importance": 4
+        },
+        {
+          "title": "AI活用のIT技術者、75％が「成果物の質向上」実感／日本企業の多くがサイバー復旧戦略に自信持てず／DDoS攻撃が世界中で急減、ほか (1/2) - ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxQ0pIdGxQN0NkeFRncWFCd1B2T1paMXpmS1FHQjdodVdzWnRmY1VEYUpJTzYxUjZNTmV6YzljNDdFalpKd1Z5WEh5ZzVrR2Q5cVZ4Ng?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI最新ニュース",
+          "summary": "AIを活用しているIT技術者の75パーセントが成果物のクオリティ向上を実感している調査結果が示された\n一方で日本企業の多くがサイバーインシデントからの復旧戦略に対して十分な自信を持てていない実態が明らかになった\n世界的に観測されるDDoS攻撃の発生件数が急激な減少傾向を見せている",
+          "importance": 3
+        },
+        {
+          "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+          "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "パブリッククライアントからのAPI呼び出しで多用されるBearerトークンは奪取時のなりすまし利用リスクという脆弱性を抱えている\nBearerトークンの課題を解決するセキュリティ標準としてDPoPの導入が推奨される\n送信元の鍵情報をトークンに紐付けることで奪取されたトークンの不正利用を効果的に防ぐ",
+          "importance": 4
+        },
+        {
+          "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+          "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "Anthropicが超高速なビルドを目指して開発した新言語Rattleが公開された\nAnTTを利用して数学的にプログラムのバグが存在しないことを証明する仕様を備えている\nソースコードをクローンして言語の基本構造や動作の仕組みの初期検証を行った",
+          "importance": 4
+        },
+        {
+          "title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
+          "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "GitHub Copilotの自動コードレビュー機能が一般提供を開始した\nAdaptiveおよびMaxプランの価格調整が行われ30パーセントの割引が適用されている\n1月14日に既定値の変更が予定されており重大度フィルターなどの運用制御機能が拡充された",
+          "importance": 4
+        },
+        {
+          "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+          "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "GitHubにおけるIssueのステータスとProject側ステータスの連携・同期方法の検証結果を整理した\nSync with issue status機能の有効化と非同期設定のメリット・デメリットを比較した\nリポジトリボード運用においてチームの運用特性に応じた最適な同期方針の判断基準を導き出した",
+          "importance": 3
+        },
+        {
+          "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+          "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+          "source": "Zenn",
+          "category": "個人開発・実践事例",
+          "summary": "VRAM 12GBの標準的な家庭用PC環境で大規模MoEモデルを駆動する個人開発アプリSync-Strataの実測検証を実施した\nQwen4モデルにおいて従来比4倍となる約100トークン毎秒の出力速度を計測した\n125B規模の大型モデルにおいても毎秒約40トークンという高速な推論処理を達成した\n独自のモデル形式および実行エンジンを採用しMITライセンスのオープンソースとして展開されている",
+          "importance": 4
+        },
+        {
+          "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+          "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "個人レベルでのAI活用による生産性向上がチーム全体のパフォーマンスに直接結びつかない課題を分析した\nAIの出力結果をそのまま共有するだけでは自身の意図や判断根拠が伝わらずコミュニケーションの質が低下する現象を特定した\n作業速度の向上だけでなく個人の考えを付加してチームの意思決定を助ける実践的なプロセスを提示している",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "手帳をもっと自分仕様に。目標達成や習慣化に役立つ3つのアイデア",
+          "url": "https://www.lifehacker.jp/article/2612-lht-diary-tools-matome/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "手帳は単なるスケジュール管理にとどまらず生活習慣の見直しや目標達成の道具として活用できる\n自作のリフィルを作成すれば自分の用途やライフスタイルに完璧にフィットした記録枠を作れる\n拡張メモふせんや100日ダイアリーを組み込むことで毎日の習慣化の進捗が見える化される",
+          "importance": 3,
+          "tip": "手帳に100日ダイアリーや付箋を追加して今日から達成したい習慣のログをつけ始める"
+        },
+        {
+          "title": "Windows 11をmacOS風にする「wacOS」を試してみたら想像以上に心地よかった",
+          "url": "https://www.lifehacker.jp/article/2612-i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "無料シェル「wacOS」を使用するとWindows 11のUIや操作感をmacOS風へ一括変更できる\nDockやLaunchpad、Spotlight、Dynamic Islandなどの代表的な機能がワンクリックで統合可能になる\n導入時にセキュリティソフトにブロックされる場合は除外設定などの適切な手順が必要となる\n実使用において動作は快適でありMacの優れた操作性をWindows上で再現できる",
+          "importance": 3,
+          "tip": "Windows 11の操作感を変えたい場合はwacOSを導入してMac風のインターフェースを試してみる"
+        },
+        {
+          "title": "もう化石燃料に頼らなくてすむかも。画期的な技術が開発中",
+          "url": "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "太陽エネルギー135個分に相当する強力な光を人工水晶へ集光させる実験に成功した\n集中させた太陽熱によってシリコンの円盤を1000℃以上の超高温まで熱することに成功した\n鉄やガラスの製造など巨大な熱エネルギーを要する産業分野で化石燃料を代替する技術として期待される",
+          "importance": 4
+        },
+        {
+          "title": "星が星を食べる瞬間が激写される。太陽の100万倍の輝きが…",
+          "url": "https://www.gizmodo.jp/article/astronomers-watch-a-giant-dying-star-devour-its-smaller-companion/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "アンドロメダ銀河の外縁部にて赤色巨星が伴星を呑み込む極めて稀な天文現象が観測された\n太陽の7倍の質量を持つ巨大な星が太陽の7割ほどの大きさの伴星を徐々に吸収した\n合体プロセスによって最終的に太陽の100万倍に及ぶ圧倒的な明るさに達した\nこの観測成果はNature誌に発表され恒星の最終進化段階の解明に大きく貢献した",
+          "importance": 3
+        },
+        {
+          "title": "北極では緑化が進み、火災が激しさを増し、海は酸性化している",
+          "url": "https://wired.jp/article/arctic-report-card-greening-wildfire-acidification/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "北極の環境変化を毎年まとめた「北極レポートカード2026」が公表された\n温暖化の影響により北極圏の陸上では急激な緑化と大規模な森林火災の増加が記録されている\n海洋領域においても急速な海水酸性化が進行し生態系全体への重大な懸念が高まっている\n陸と海の両面において北極圏の地球環境が極めて速いスピードで変貌を遂げている",
+          "importance": 4
+        },
+        {
+          "title": "サウナに入ると寿命は延びるのか？",
+          "url": "https://wired.jp/article/can-sitting-in-a-sauna-help-you-live-longer/",
+          "source": "WIRED",
+          "category": "ヘルスケア",
+          "summary": "フィンランドでの長期的研究によりサウナの頻繁な利用と死亡リスク低下の相関関係が報告されている\nサウナ利用時の心拍数上昇や血行促進が心血管系に良い影響を与える科学的裏付けが増えている\n一方でデトックスなどの宣伝文句のすべてに十分な科学的根拠が存在するわけではない\n健康効果を得るには過度な我慢を避け適切な温度と利用時間を守ることが欠かせない",
+          "importance": 3,
+          "tip": "サウナや入浴を行う際は無理のない時間と適切な水分補給を徹底する"
+        },
+        {
+          "title": "節約のため毎日、鯛めしとアラ汁を食べている",
+          "url": "https://anond.hatelabo.jp/20261220123432",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "スーパーで安価に販売されている鯛のアラ1パック（税込431円）を活用した食費節約術が実践されている\nアラの細切れ肉は米3合、めんつゆ、塩、酒とともに炊飯器に入れて手軽に本格的な鯛めしに調理する\n腹身と皮の部分は大根やネギ、味噌と合わせることで旨味の詰まったアラ汁に仕立てる\n安価な部位の特徴に合わせた調理法によって食費を低く抑えつつ満足度の高い食生活を実現している",
+          "importance": 2,
+          "tip": "スーパーの鮮魚コーナーで魚のアラを購入し炊き込みご飯や汁物に活用してみる"
+        },
+        {
+          "title": "「趣旨とズレるけど理想の一人部屋過ぎる」押入れに一人部屋を作るも2時間後に娘二人に乗っ取られた父親、7年間の画像付き時系列がほっこりする",
+          "url": "https://togetter.com/li/2786807",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "エンジニアの父親が自宅の押入れを自作改造して理想の秘密基地風の一人部屋を作り上げた\n完成からわずか2時間後に2人の娘たちに部屋を完全に占拠された\nその後2019年から2026年までの7年間を通じて娘たちに占拠され続ける様子が記録されている\n子供たちの成長とともに秘密基地空間が家族の温かい交流の場であり続けている",
+          "importance": 2
+        },
+        {
+          "title": "スマホの裏側、実はボタンになります。｜おじいさんの知恵袋・デジタル版㉛",
+          "url": "https://note.com/gnotawagoto/n/ncf0c5c4698fc",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "スマホのスクリーンショット撮影時に音量ボタンと電源ボタンの押し間違えが発生しやすい\nスマホのアクセシビリティ設定にある背面タップ機能を有効化すると背面がショートカットボタンになる\n背面タップにスクリーンショット等の機能を割り当てることで片手で素早い操作が可能になる",
+          "importance": 3,
+          "tip": "スマホの設定画面から「背面タップ」機能を有効にしてスクリーンショットを割り当てる"
+        },
+        {
+          "title": "ARグラス、XREAL 1Sを買ってみた",
+          "url": "https://note.com/nochis_blog/n/n927142d790c7",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "最新のARグラス「XREAL 1S」を購入し実際の使い勝手をレビューしている\nメガネのように装着するだけで目の前に仮想の大画面ディスプレイが拡張表示される\n持ち運ぶ機材は本体、専用ケーブル、ケースのみであり軽量かつミニマルに持ち出せる\nPCやスマホと接続するだけでどこでも場所を選ばずに大画面作業環境を構築できる",
+          "importance": 3,
+          "tip": "外出先での作業効率を上げるためポータブルモニター代わりにARグラスの導入を検討してみる"
+        }
+      ]
     }
   }
 }
