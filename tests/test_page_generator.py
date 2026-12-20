@@ -142,6 +142,65 @@ def test_render_index_weekly_nav():
     assert "週まとめ" in html
 
 
+def _weekly_section(html: str) -> str:
+    start = html.index('<section id="weekly">')
+    end = html.index("</section>", start)
+    return html[start:end]
+
+
+def test_weekly_archive_grouped_by_year_and_month():
+    # 週まとめも年→月の階層になり、年・月とも新しい順に並ぶ
+    weeks = [
+        ("2026-W51", "12/14〜12/20"),
+        ("2026-W50", "12/7〜12/13"),
+        ("2026-W46", "11/9〜11/15"),
+        ("2025-W52", "12/22〜12/28"),
+    ]
+    html = render_index(_day(), ["2026-12-20"], weeks=weeks)
+    section = _weekly_section(html)
+    assert "<h2>🗓 週まとめ</h2>" in section
+    # 年セクションは新しい順
+    assert section.index("<summary>2026年</summary>") < section.index("<summary>2025年</summary>")
+    # 月セクションのラベル（週数つき）。2026年内では12月→11月の順
+    assert "12月（2週分）" in section
+    assert "11月（1週分）" in section
+    assert "12月（1週分）" in section  # 2025年12月
+    assert section.index("12月（2週分）") < section.index("11月（1週分）")
+    # 全ての週リンクと期間ラベルが残っている
+    for key, label in weeks:
+        assert f'href="weekly/{key}.html"' in section
+        assert f"{key}（{label}）" in section
+    # 同じ月の中では週が新しい順に並ぶ
+    assert section.index('href="weekly/2026-W51.html"') < section.index('href="weekly/2026-W50.html"')
+
+
+def test_weekly_archive_closed_by_default():
+    # 年セクションは常に閉じ、開いているのは直近の月だけ（過去アーカイブと同じ方針）
+    weeks = [("2026-W51", "12/14〜12/20"), ("2026-W46", "11/9〜11/15"), ("2025-W52", "12/22〜12/28")]
+    html = render_index(_day(), ["2026-12-20"], weeks=weeks)
+    section = _weekly_section(html)
+    for year in ("2026", "2025"):
+        assert f"<details>\n<summary>{year}年</summary>" in section
+    assert "<details open>\n<summary>" not in section
+    assert section.count("<details open>") == 1
+    # 開いているのは直近（2026年12月）の月セクション
+    assert section.index("<details open>") < section.index("12月（1週分）")
+    assert section.index("12月（1週分）") < section.index("11月（1週分）")
+
+
+def test_weekly_archive_no_next_year_placeholder():
+    # 週まとめには翌年の空セクションを作らない（実績のある週だけの階層）
+    html = render_index(_day(), ["2026-12-20"], weeks=[("2026-W51", "12/14〜12/20")])
+    section = _weekly_section(html)
+    assert "<summary>2027年</summary>" not in section
+    assert "まだ記事がありません" not in section
+
+
+def test_weekly_archive_absent_without_weeks():
+    html = render_index(_day(), ["2026-11-15"])
+    assert '<section id="weekly">' not in html
+
+
 def test_past_archive_grouped_by_year_and_month():
     # 年をまたぐデータ: 年セクション→月セクションの階層になり、年・月とも新しい順
     day = dict(_day(), date="2026-01-05")
