@@ -3759,6 +3759,181 @@
           "tip": "大型家電を買う時は年間電気代の差額よりも本体価格の差額を優先して比較する"
         }
       ]
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "tech": [
+        {
+          "title": "プレス発表 情報処理技術者試験の新試験制度の内容について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NE4zUm5PTWwtWVhhWWV4ZlVOR1I1WmVrS05OM2tFQWFtSzU2QXVIQ1R1NDNPV0hKOVR6Z2ktbFd4S0VnNEhENExlVWxDd1BlTWZ0RGRqRUdrQ2p1S05nQnBWVUxDa1NxclE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "業界動向",
+          "summary": "情報処理技術者試験の試験区分体系を刷新し新たな試験制度へ移行する詳細がIPAより公表された\n現行の複数区分が見直し対象となっており今後のIT人材需要に即した形へ再編が進められる\n急速に変化するDXやAI時代の実務スキル要件に合わせて国家試験体系の抜本的な適応が図られる",
+          "importance": 5
+        },
+        {
+          "title": "400台の人型ロボットが食器洗いを練習、1台の失敗も全台で共有｜きょうのAI 12月24日",
+          "url": "https://note.com/kyounoai/n/n17d5542d895c",
+          "source": "note(AI)",
+          "category": "業界動向",
+          "summary": "ロボットメーカーのFigureが400台規模の人型ロボットを稼働させる大規模検証施設を公開した\n食器洗いなどの日常タスクにおいて1台が経験した失敗や成功のデータを全台のAIモデルへと即座に共有する体制が組まれている\n群制御とフリート学習の組み合わせにより物理タスクを獲得するロボットの学習スピードが飛躍的に引き上げられている",
+          "importance": 4
+        },
+        {
+          "title": "NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地（ITmedia ビジネスオンライン） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vSzFiN3Y3Q1lZMFRNSWRSZmRlZ3lydXlfNC1pR2JfRUFsUTB1UXpKSTlXODAyTFJ5U2tzUk45SVhfLUw2R2RqM09HOExvLW94M1V6MGNnT19LMGhvOTIwSWlDZGtkNVlPWWJiNUwwbUhBT1VDMGpnaDFXUERjM00?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "業界動向",
+          "summary": "NECが社内業務全般へのAI導入を進めた結果として従業員の業務プロセスや働き方に大きな変革が起きている\n単なる業務効率化にとどまらず人材の価値を最大化する人的資本経営の実践モデルとしてAI活用が進められている\n技術適用と組織制度の刷新を両輪で推進し従業員の自律的な生産性向上を支える環境構築が図られている",
+          "importance": 3
+        },
+        {
+          "title": "Meta、六本木でパーソナルAIエージェント「Muse」のポップアップイベント開催、12月27日まで - INTERNET Watch",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VcDN4YzRuMlY1ZWtQY3lzQk5ZeldlMzN1YW1oOWF0LWpndDRIbm9naWxnV1IycGFOQXdfdVRqdzBuekFwSVZ1MzhjSG9BMndmbDMyb3haV0duRTg0YUdWenpfcjNvc1dxX05B?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "業界動向",
+          "summary": "MetaがパーソナルAIエージェントであるMuseを一般向けに体験できるポップアップイベントを六本木にて開催している\n端末や日常アプリケーションと連携したAIエージェントの具体的な動作を直感的に体験できる設計となっている\n対面接点を通じたAIエージェント機能の認知拡大を図り実生活への組み込みを促進している",
+          "importance": 3
+        },
+        {
+          "title": "メタフレームワークと Hono",
+          "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "Honoは単体のWebアプリケーション用フレームワークにとどまらずメタフレームワークの基盤パーツとしての利用が主流になりつつある\nAstroをはじめとする最新のフレームワーク内部でルーティングやサーバー処理を支える基盤として採用が進んでいる\n軽量設計と標準Web APIへの徹底した準拠が次世代メタフレームワーク構築のための構成要素として評価されている",
+          "importance": 4
+        },
+        {
+          "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
+          "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "研究開発成果のアウトプットにおいて公式な手引きには記載されにくい論文執筆や学会発表のノウハウが体系化された\n査読者への説得力を高めるためのストーリー設計や論理構成の組み立て方が整理されている\n発表当日の質疑応答における適切な受け答えや現地での情報交換を成果につなげる実践的な立ち回り方が提示されている",
+          "importance": 3
+        },
+        {
+          "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
+          "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "生成AIによる開発の高速化が進む中でセキュリティや著作権などの技術者倫理を無視した成果物の公開が目立っている\n動作原理やコード内容を把握しないままプロダクトを一般公開することに伴う法的主張や安全性のリスクが指摘されている\nAIツールを活用した迅速な開発であっても開発者が果たすべき最低限の品質保証とモラルの担保が強く求められている",
+          "importance": 3
+        },
+        {
+          "title": "動物実験の代替法NAMsとは？AIと臓器チップの最新動向と限界",
+          "url": "https://note.com/pharmaconsulting/n/n14ac188c00ac",
+          "source": "note(テクノロジー)",
+          "category": "技術ノウハウ",
+          "summary": "動物実験で安全とされた新薬候補の9割以上がヒトの臨床試験で失敗する背景から代替アプローチであるNAMsの導入が進んでいる\n臓器チップとAIによるシミュレーションを融合しヒトの細胞レベルでの薬物反応を実験室環境で高精度に再現する手法が発展している\n全身の複雑な生体反応を完全に網羅するには至っておらず技術の到達点と現時点の限界を正確に見極める必要がある",
+          "importance": 3
+        },
+        {
+          "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+          "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+          "source": "Zenn",
+          "category": "個人開発",
+          "summary": "二人零和有限確定完全情報ゲームと定義される将棋において公式ルール上双方が敗北扱いになる例外局面が実証された\n日本将棋連盟の対局規則を厳密にモデル化し定理証明支援系Lean 4を用いて数理的に証明が記述されている\n直感的なゲーム前提の裏にあるルールの盲点を形式手法を用いて論理的に浮き彫りにした実践例となっている",
+          "importance": 4
+        },
+        {
+          "title": "PNG デコーダーを作って画像について考える",
+          "url": "https://zenn.dev/neet/articles/dcb479c6d0fd40",
+          "source": "Zenn",
+          "category": "個人開発",
+          "summary": "Rustを用いてPNGフォーマットの仕様書に準拠した独自のPNGデコーダーが個人開発で実装された\nWebAssemblyへコンパイルすることでブラウザ上のJavaScript環境から自作デコーダーを直接呼び出せる構成が実現されている\n低レイヤの画像デコード処理を紐解くことで画像データ構造の理解を深めるとともにWebトラフィック削減の重要性が考察されている",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "日本の月着陸機「SLIM」が発見、月のマントル由来とみられる“かけら”が意味すること",
+          "url": "https://wired.jp/article/japan-slim-lander-finds-possible-fragments-of-lunar-mantle/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "日本の小型月着陸実証機SLIMが月面で岩石を観測した\n観測された岩石には月のマントル由来とみられるかんらん石が含まれている\nマントルから直接来たと判明している月の試料の観測例はこれまで存在しない\nこの発見によって月の形成過程や進化に関する研究の進展が期待できる",
+          "importance": 4
+        },
+        {
+          "title": "AIの勝負は、賢さから接続先に移った",
+          "url": "https://note.com/lucky_roses458/n/nab0d67f44cb8",
+          "source": "note(ライフハック)",
+          "category": "テクノロジー",
+          "summary": "Metaが個人向けAIエージェントMuseの新たな連携機能を発表した\n確定申告や旅行予約などアプリごとに画面を開く手間を減らす取り組みが進む\nMuseは国内の7つの主要サービスと新しく連携を開始した\nAIの競争軸がモデル自身の賢さから各サービスへの接続性へ変化している",
+          "importance": 4,
+          "tip": "普段使う複数サービスをAIと連携させて作業が省略できないか試してみる"
+        },
+        {
+          "title": "使いこなせなくていい。Apple Watchを3カ月使ってわかった「健康意識を変える」心地よい距離感",
+          "url": "https://www.lifehacker.jp/article/2612-lht-apple-watch-health-conscious-distance/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "最新のApple Watch Series 12を3カ月間試用して評価した\nすべての機能を使いこなさなくても健康管理のツールとして価値を発揮する\n充電頻度やタッチ決済を日常に取り入れつつ健康管理のパートナーとして機能する\n無理に使いこなそうとせず適切な距離感で装着することで健康意識が向上する",
+          "importance": 3,
+          "tip": "スマートウォッチの通知設定を整理して健康計測中心のシンプルな運用を試してみる"
+        },
+        {
+          "title": "【ライフハックシリーズ】午後の仕事が眠くて進まないあなたへ。気合で耐えるより、コーヒー1杯と15分の仮眠を試してほしい理由",
+          "url": "https://note.com/reterasi/n/nc604057e6b0d",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "昼食後の14時から15時付近は強い眠気が生じやすく集中力が落ちる\n気合で眠気に耐えるよりも適切な休息を取る方が業務効率が上がる\nコーヒーを1杯飲んだ直後に15分間の短時間仮眠を取る手法が有効である",
+          "importance": 3,
+          "tip": "午後の眠気を感じたらコーヒーを1杯飲んで15分間のタイマーをかけて仮眠してみる"
+        },
+        {
+          "title": "煮ない、という選択肢もあっていい。豚バラカリカリ、にんにく香る「焼き肉じゃが バターのせ」10分で完成 - メシ通 | ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/mesitsu/entry/y-ricopin/2026-01378",
+          "source": "はてなブックマーク",
+          "category": "グルメ",
+          "summary": "煮込みに時間がかかる料理を炒め物アレンジにして短時間で仕上げる\n薄切りにした食材を使用することで調理時間を約10分に短縮できる\n豚バラをカリカリに炒めてにんにくとバターを加えることで濃厚な味わいになる",
+          "importance": 3,
+          "tip": "煮物料理の材料を薄切りにして炒め物として短時間で調理してみる"
+        },
+        {
+          "title": "吹き飛ばしたホコリはそのまま吸引。年末の大掃除に便利な1台を見つけた",
+          "url": "https://www.lifehacker.jp/article/2612-sanwa-direct-air-duster-vacuum/",
+          "source": "Lifehacker",
+          "category": "生活家電",
+          "summary": "サンワダイレクトからエアダスターと掃除機の機能を兼ね備えたコードレスハンディクリーナーが登場した\n吹き飛ばしたホコリをその場で直接吸い取ることができる\n1台2役で動作するためデスク周りや車内などの狭い場所の掃除効率が大きく向上する",
+          "importance": 3,
+          "tip": "デスク周りの掃除をする際にエアダスターと小型ハンディ掃除機を組み合わせて使ってみる"
+        },
+        {
+          "title": "今夜、サンタクロースの現在地がスマホでわかります。｜おじいさんの知恵袋・デジタル版㉞",
+          "url": "https://note.com/gnotawagoto/n/n583bbb15d5cd",
+          "source": "note(ライフハック)",
+          "category": "暮らし",
+          "summary": "クリスマスイブに子どもからサンタの居場所を質問された際の解決策がある\nスマートフォンからサンタクロースの現在地をリアルタイムで確認できる\n家族と一緒に追跡画面を見ることでイベントの雰囲気をさらに楽しめる",
+          "importance": 3,
+          "tip": "スマホでサンタ追跡サービスを開いて現在どこを通っているか家族と一緒に確認してみる"
+        },
+        {
+          "title": "上皇陛下のご近況について（お誕生日に際し）（令和8年） - 宮内庁",
+          "url": "https://www.kunaicho.go.jp/joko/press/r081223.html",
+          "source": "はてなブックマーク",
+          "category": "ニュース",
+          "summary": "上皇陛下は令和8年12月23日に93歳のお誕生日をお迎えになられた\n三尖弁閉鎖不全による右心不全の診断後も経過観察が行われている\n血液検査のBNP値がやや高く少量ながら胸水の貯留が認められる状態が続いている\n自覚症状はないものの運動負荷がかかることによる冠動脈への影響について観察されている",
+          "importance": 4
+        },
+        {
+          "title": "リサイクルショップで売ってた15ドルのレゴ、実は267万円のお宝",
+          "url": "https://www.gizmodo.jp/article/2612-rare-14k-gold-lego-auction/",
+          "source": "Gizmodo",
+          "category": "トレンド",
+          "summary": "リサイクルショップにて15ドルで購入されたレゴのマスクパーツが存在する\nオークションに出品したところ約267万円で落札された\n一般的な中古品の中に非常に貴重な価値を持つ品が紛れ込んでいた事例である",
+          "importance": 2,
+          "tip": "リサイクルショップを訪れた際は掘り出し物がないか珍しいコレクション品を探してみる"
+        },
+        {
+          "title": "スープに浮いた油を合体しよう！子供心が刺激される『雑炊待機シミュレーター』のクオリティが高すぎる「小さい頃からの夢が一つ叶いました」",
+          "url": "https://togetter.com/li/2788302",
+          "source": "はてなブックマーク",
+          "category": "趣味",
+          "summary": "鍋の雑炊ができるのを待つ間に汁に浮いた油を繋げる体験を再現したWEBツールが公開された\n実際に鍋を食べていない場面でも画面上で油つなぎを楽しむことができる\nスマートフォンでの操作に対応しており2本指で拡大表示しながらプレイできる",
+          "importance": 2,
+          "tip": "雑炊待機シミュレーターのウェブサイトを開いてスマホの画面上で油を繋げて遊んでみる"
+        }
+      ]
     }
   }
 }
