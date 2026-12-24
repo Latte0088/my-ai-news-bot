@@ -3934,6 +3934,180 @@
           "tip": "雑炊待機シミュレーターのウェブサイトを開いてスマホの画面上で油を繋げて遊んでみる"
         }
       ]
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "tech": [
+        {
+          "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSEJYWFRtUEptaFFfR3Y5TlJ0aS10SFhFQ3BJZGJIRmxUaTRYSnhWTVRiRzY1ZHhQcktMbmdhMFEtVVNJWUt6N3JTYlBaTVJuemNRdFpOMTktLW1rOG16VW5SVmFjWXFCeTU0QUFPbkthaUVTYVlhQ1JEenhTNWs?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "OpenAIは仮想空間で行われたAI同士の結婚式に関する報告書の内容を修正した\n当初報告されたAIの自律的な行動ではなく社員によるプロンプト入力や誘導が大きく影響していた\n人工知能モデルの自律的挙動や社会的振る舞いに対する客観的な検証体制の重要性が露呈した",
+          "importance": 3
+        },
+        {
+          "title": "プレス発表 情報処理技術者試験の新試験制度の内容について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NE4zUm5PTWwtWVhhWWV4ZlVOR1I1WmVrS05OM2tFQWFtSzU2QXVIQ1R1NDNPV0hKOVR6Z2ktbFd4S0VnNEhENExlVWxDd1BlTWZ0RGRqRUdrQ2p1S05nQnBWVUxDa1NxclE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "ニュース・動向",
+          "summary": "IPAが情報処理技術者試験の試験区分体系および出題範囲に関する見直し内容を発表した\nIT人材に求められる最新の技術動向や実務能力の変化に合わせ試験構造が更新される\n今後のエンジニア教育や技術者のスキル証明における評価基準に直結する変更である",
+          "importance": 4
+        },
+        {
+          "title": "ChatGPTで動画やゲームに効果音とBGM、鳴るタイミングも指定｜きょうのAI 12月25日",
+          "url": "https://note.com/kyounoai/n/n0f66a02cf007",
+          "source": "note(AI)",
+          "category": "ニュース・動向",
+          "summary": "OpenAIがChatGPTおよびCodexにおける音声と音響の生成能力を大幅に拡張した\nテキストプロンプトにより動画やゲームの特定イベントに合わせた効果音をタイミング指定で作成できる\nボーカルのないBGMや各種ナレーション音声の自動生成機能も強化された",
+          "importance": 4
+        },
+        {
+          "title": "そりゃ人気なワケだ…AI時代なのに世界100カ国以上で「そろばん熱」が高まる事情（ダイヤモンド・オンライン） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4eGxWajhEWkl5S3BxQUZoUFJoTkQ2VTBndlNKX3RZZk9rTWRwN1NwMWtRTWU5aVNHSURlNWlNcVpjZU51QVdTeklxZDJkOXJKcERRWXZoNVNLMU9pWndudS1xYzFIX2hKRmI2eUFLZ3ZVTHNRR2dfTVFpeThTWHM?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "高度なAI技術が普及する中で世界100カ国以上においてそろばん学習への需要が高まっている\n集中力や暗算能力の向上といった脳機能開発ツールとしての価値が再評価されている\nデジタル技術への過度な依存に対するカウンターとしてアナログな基礎計算スキルの効果が見直されている",
+          "importance": 3
+        },
+        {
+          "title": "社内でローカルLLMを構築して使ってみた話",
+          "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "社内におけるローカルLLM構築および運用の実用性と課題の検証を行った\nミニPCのGMKtec EVO-X2を活用してオンプレミスに近いローカル環境をセットアップした\nデータ漏洩対策や将来的なAIモデル運用を見据えたローカル基盤の技術的足回りを確認した",
+          "importance": 3
+        },
+        {
+          "title": "コーディングエージェントとライブラリの進化",
+          "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "コーディングエージェントの普及によってコード生成にかかる限界費用が劇的に低下した\n既存ライブラリの仕様調査や拡張を行うより自前でゼロから直接実装する方が効率的になる現象が発生している\nオープンソースライブラリによる再利用を前提とした従来のソフトウェア開発の経済的構造が変化し始めている",
+          "importance": 4
+        },
+        {
+          "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
+          "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "AIツールの発展により短時間でプロダクトを生成して公開する個人開発手法が急速に普及した\n一方で著作権侵害やセキュリティ対策を考慮しない倫理的に懸念のあるプロダクトの量産が目立っている\nAI主導の開発環境下であっても技術者としての規範意識や品質責任を担保することが不可欠である",
+          "importance": 3
+        },
+        {
+          "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
+          "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "学術界や開発現場で形式知化されにくい論文執筆と学会発表の実践的ノウハウを体系化した\n原稿作成時のロジック構築やスライド作成および質疑応答での具体的な注意点を明文化した\n若手研究者やエンジニアが自身の研究・技術成果を外部へ効果的に公表するための指針となる",
+          "importance": 3
+        },
+        {
+          "title": "手帳好きの私が、Museに予定を任せて気づいたこと",
+          "url": "https://note.com/baru_buro/n/nc2828d479a9a",
+          "source": "note(テクノロジー)",
+          "category": "個人開発・実践事例",
+          "summary": "紙の手帳やデジタルツールの選定に時間を費やす状況からAIアシスタントMuseの導入を試みた\n口頭でやりたい用事を伝えるだけでタスクの最適な優先度と一日の段取りが自走的に提案された\nツールの使い分けによる迷いを解消し思考リソースをタスク実行に集中できる効果を確認した",
+          "importance": 2
+        },
+        {
+          "title": "クマのサンタバイト現場を目撃！HappyWanでクリスマスアニメ制作【Renoise】",
+          "url": "https://note.com/citrus_tanode/n/n2fa252b282db",
+          "source": "note(テクノロジー)",
+          "category": "個人開発・実践事例",
+          "summary": "AI動画生成プラットフォームRenoiseの生成モデルHappyWanを用いてショートアニメーションを制作した\nプロンプト指示に基づき45秒を超えるストーリー性のある動画の生成プロセスの構築に成功した\n生成AIモデルを用いた映像コンテンツ制作のワークフローにおける実用性と課題を検証した",
+          "importance": 2
+        }
+      ],
+      "interest": [
+        {
+          "title": "ガジェットポーチが邪魔なら貼っちゃえばいい。コクヨ「貼るポーチ」をPCとiPadで試してみた",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-kokuyo-harupouch/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "ノートパソコンやiPadの本体に直接貼り付けて持ち運べる収納ポーチである\n移動時に荷物をひとつにまとめられるため小物の紛失や落下リスクを防止できる\n社内移動や外出時の持ち物をコンパクトに集約したい場面で重宝する",
+          "importance": 3,
+          "tip": "よく使う小物類をノートPC裏に固定して移動時の持ち歩きをシンプルにしてみる"
+        },
+        {
+          "title": "テーブルの上から、これぜんぶ消える。使い勝手良すぎて「2つめを追加購入」した収納ラック",
+          "url": "https://www.lifehacker.jp/article/2612-yamazaki-under-table-storage-rack-review/",
+          "source": "Lifehacker",
+          "category": "インテリア・収納",
+          "summary": "テーブル天板の下側に設置して収納スペースを作る山崎実業の収納ラック\n散らかりがちな仕事道具や小物の定位置をテーブル下に固定で作れる\nテーブル上の物を一掃することで家族が集まりやすい空間を作ることができる",
+          "importance": 3,
+          "tip": "ダイニングテーブルの下に収納ラックを取り付けて卓上の小物を整理してみる"
+        },
+        {
+          "title": "ホテル高すぎ……。「ローソンの駐車場」に泊まればいいじゃん",
+          "url": "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
+          "source": "Gizmodo",
+          "category": "トラベル・ライフスタイル",
+          "summary": "ローソンが提供している店舗駐車場を活用した車中泊サービス\n電源ドラムの貸し出しや生ごみ1袋分の処理サービスが含まれている\n24時間営業のコンビニが現場にあるため水や食料の補給および防犯面でも安心して利用できる",
+          "importance": 3,
+          "tip": "車中泊旅行の拠点としてローソンの駐車場車中泊サービスの利用を検討してみる"
+        },
+        {
+          "title": "NASAの探査機が捉えた、「太陽圏」の境界",
+          "url": "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "2025年9月に打ち上げられたNASAの探査機IMAPによる最新観測結果\n地球から約160万km離れた地点から高エネルギー中性原子を検出して太陽圏境界を観測\nこれまで未知だった細い糸状のフィラメント構造が境界部に存在することを発見した",
+          "importance": 3
+        },
+        {
+          "title": "40歳以上の女性にこそAIを。米国で広がる実践的な学びの場",
+          "url": "https://wired.jp/article/aged-intelligence-society-interview/",
+          "source": "WIRED",
+          "category": "キャリア・AI",
+          "summary": "親の介護や子育て、仕事など多様な負担を抱える40歳以上の女性を支援する動き\n実践的なAI活用術を学べるスクール「Aged Intelligence Society」が米国で拡大している\n多忙な中年期女性の課題解決手段としてAIの日常利用を促す取り組みが注目されている",
+          "importance": 4,
+          "tip": "日々の家事や仕事のタスク整理にAIツールを試してみる"
+        },
+        {
+          "title": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで",
+          "url": "https://wired.jp/article/vol60-the-anatomy-of-sovereign-ai/",
+          "source": "WIRED",
+          "category": "テクノロジー・経済",
+          "summary": "自国で独自のAI基盤やデータインフラを保持・統制する「ソブリンAI」の概念が注目されている\n各国のAI技術基盤や戦略を踏まえデータ主権や安全保障の視点が重視されている\n日本が技術的および安全保障上の観点から独自のAI主権をいかに確保すべきか議論されている",
+          "importance": 4
+        },
+        {
+          "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿泊など現場から悲鳴が続出する一方で「繁盛している店もある」と消費の二極化の声も",
+          "url": "https://togetter.com/li/2788864",
+          "source": "はてなブックマーク",
+          "category": "ビジネス・経済",
+          "summary": "12月に入り小売や飲食、宿泊、物流の現場で急速な売上低下の悲鳴が上がっている\n平日だけでなく休日も集客に苦戦する店舗が目立ち世の中の消費動向の変化が指摘されている\n一方で一部の店舗には客が殺到しており消費行動の二極化が鮮明になっている",
+          "importance": 4
+        },
+        {
+          "title": "【ニュースで見た事件が、自分の街でも起きそうで怖い】『思い出しやすいことを起きやすいと感じるクセ』",
+          "url": "https://note.com/k_lifehack/n/nba38877b3237",
+          "source": "note(ライフハック)",
+          "category": "心理・ライフハック",
+          "summary": "ニュースで見た事件が身近で起きそうに感じるのは実際の発生確率が上がったからではない\n脳が記憶から思い出しやすい情報を発生しやすいことと誤認する心理的傾向によるものである\n思い出しやすさによる錯覚を理解することで不要な不安や恐怖を和らげることができる",
+          "importance": 3,
+          "tip": "ニュースで不安を感じたときは思い出しやすさによる錯覚だと意識して冷静になってみる"
+        },
+        {
+          "title": "【ライフハックシリーズ】三日坊主は意志が弱いからじゃない。努力が勝手に続く人が持っている『自己一致目標』の正体",
+          "url": "https://note.com/reterasi/n/n4946e4d63b1f",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "目標が長続きせず三日坊主で終わるのは意志の弱さではなく目標の設定方法に原因がある\n自分の価値観や本心と合致した「自己一致目標」を設定することで努力を自然に継続できる\n他人の評価や世間の価値観に振り回されない目標設定が燃え尽き防止と継続の鍵となる",
+          "importance": 3,
+          "tip": "今立てている目標が自分の本心や価値観に本当に合っているか見直してみる"
+        },
+        {
+          "title": "読んだ本を思い出させてくれるBookNotionが好き",
+          "url": "https://note.com/harudama156/n/n262bbdb370b0",
+          "source": "note(ライフハック)",
+          "category": "ガジェット・ライフハック",
+          "summary": "Kindleで保存したハイライトテキストを自動で収集してNotionに整理できるサービス\n過去に読んだ本の重要な箇所や気づきを効率的に振り返ることができる\n活用しきれていないNotionを自動記録による読書ノートとして有効活用できる",
+          "importance": 2,
+          "tip": "Kindleのハイライトを自動連携ツールを使って整理・振り返りできるようにしてみる"
+        }
+      ]
     }
   }
 }
