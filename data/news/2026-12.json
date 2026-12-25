@@ -4108,6 +4108,171 @@
           "tip": "Kindleのハイライトを自動連携ツールを使って整理・振り返りできるようにしてみる"
         }
       ]
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "tech": [
+        {
+          "title": "プレス発表 情報処理技術者試験の新試験制度の内容について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NE4zUm5PTWwtWVhhWWV4ZlVOR1I1WmVrS05OM2tFQWFtSzU2QXVIQ1R1NDNPV0hKOVR6Z2ktbFd4S0VnNEhENExlVWxDd1BlTWZ0RGRqRUdrQ2p1S05nQnBWVUxDa1NxclE?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "IPAが情報処理技術者試験の新試験制度に関する再編内容と実施概要を公表した\nIT技術の変化や現場で求められる最新スキルの変化に対応するため試験区分と出題範囲が見直される\n実務に則したスキル評価体系へと刷新しエンジニア人材の育成指針を更新する",
+          "importance": 4
+        },
+        {
+          "title": "「技術が人間性の光を隠すことは許されない」英国王XmasメッセージでAI念頭に - テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rUlhON3JNcFNWTzBsTDR4NEdKSDBsZjg1dF94bVcyN2l5NFpldk5HclJVRTlsR05BUEFldHFGREdqcllMMWVZODREd3dRc0tDUUZhVzlNYnZGS3hudlZna1VXeGJTTUEtVnNCQlZIRFlndjRyN2xzWXlB?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "英国王が恒例のクリスマスメッセージの中で急速に進展するAI技術への関心と言及を行った\nテクノロジーの急速な発展に伴い人間性や倫理的配慮が軽視されてはならないと警鐘を鳴らした\n技術革新を推進する上でも人間の尊重と道徳的責任を最優先にすべきだというメッセージを広めた",
+          "importance": 3
+        },
+        {
+          "title": "【オンライン】公認会計士と考える：AIを駆使して根拠ある経営情報を提供する経理 - ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11TDdHOEtibmJ4RHQ5bE9Pd1RlRFJkbHJfeVhLM3YxY1BaZGtZd2lKLUFTeGFjb3lIeXcwN3dPZkRfT21TWXlneW5wR1hrU3FVUDQxRERKTQ?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "経理業務においてAIを活用し客観的根拠に基づく経営情報を提供するアプローチが提示された\n公認会計士の視点を取り入れ単なるデータ集計にとどまらない経営支援への貢献方法を整理した\nAI導入により財務データの分析能力を高め迅速な意思決定を後押しする実務の可能性を示した",
+          "importance": 3
+        },
+        {
+          "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+          "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Claude Code Projectsを活用してPRベースの開発プロセスを自動化した\nボトルネックとなっていたCI/CDパイプラインを段階的に見直し改善を重ねた\nパイプラインの全体実行時間を従来比で50パーセント削減することに成功した\n年間874件のPull Requestをマージする高い開発速度を阻害せずに作業ストレスを減らした",
+          "importance": 4
+        },
+        {
+          "title": "モンスト DB の Aurora 移行奮闘記",
+          "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "オンプレミスで稼働していたMariaDBをAWS Auroraへと4回に分けて段階移転させた\nAWS DMSのFullLoad、CDC、Validation機能を活用しデータの整合性と切り戻し準備を整えた\nDMS障害発生時のリスク対策としてpercona toolkitを用いたデータ修正・検証手順を整備した\nオンプレ側のタイムアウト設定とDMS推奨値の不一致による接続断トラブルへの対処法を確立した",
+          "importance": 4
+        },
+        {
+          "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
+          "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "かつて手作業で計算を行っていた人間が電子計算機の登場で役割を変えた計算機の歴史を考察した\n生成AIがコード生成を自動化する環境下でエンジニアに必要な本質的価値を分析した\n自動化された実装作業から解放された人間は問題定義やアーキテクチャ設計へ注力すべきである\n時代が変化しても必要とされ続けるエンジニアとしての長期的キャリア形成の考え方を提示した",
+          "importance": 3
+        },
+        {
+          "title": "【アドカレ完走】アウトプット苦手な新卒1年目が、28本書いて週間1位になった発信を続けるコツ",
+          "url": "https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "アウトプットに苦手意識のあった新卒1年目が短期間で計29本の技術記事を投稿しアドベントカレンダーを完走した\n継続的な記事投稿によってQiitaの週間1位を獲得する成果を達成した\n日常の開発業務から技術ネタを発掘し書き切るための習慣化の手法とモチベーション維持策を体系化した",
+          "importance": 3
+        },
+        {
+          "title": "Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）",
+          "url": "https://qiita.com/akimasanishida/items/939e53a56625661ce052?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "まとまった時間の確保が難しい環境においてClaudeとBlenderを組み合わせて3Dイラストを制作した\n生成AIとの連携によりモデリングや作業工程の工数を大幅に短縮した\n作成したスキルや設定ファイルを公開・配布し他ユーザーが同様の手法で再現可能な状態を作った",
+          "importance": 3
+        },
+        {
+          "title": "LINEスタンプから生まれた動物たち、生成AIでテレビアニメに｜きょうのAI 12月26日",
+          "url": "https://note.com/kyounoai/n/nfac2d6e7aa10",
+          "source": "note(AI)",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "LINEスタンプから派生したキャラクターの短編アニメ「にこにこず」の映像制作に生成AIを採用した\n生成AIを出力に組み込むことでキャラクターに予測できないユニークな動きや表現が加わった\n少人数かつ限られたリソースでもテレビ放送品質のアニメーション映像を制作できる事例を示した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "冬の防寒対策は厚さより素材で選ぶ。宇宙服素材を採用した極暖ベスト",
+          "url": "https://www.lifehacker.jp/article/machi-ya-aerogelbest-start-994817/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "宇宙服にも使われるエアロゲル中綿を採用した立ち襟ベストが登場した\n微細な球状構造の中綿が空気を抱え込むことで軽量さと優れた保温性を両立している\n表地には4〜5級の撥水性と防風加工が施されており通勤から冬山散策まで幅広く活用できる",
+          "importance": 3,
+          "tip": "冬の防寒着を選ぶ際は厚みだけでなくエアロゲルなど保温性の高い中綿素材に着目してみる"
+        },
+        {
+          "title": "お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい",
+          "url": "https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/",
+          "source": "Lifehacker",
+          "category": "生活・趣味",
+          "summary": "厚さ約0.6mmかつ重さ約146gと極薄・軽量な純チタン製まな板「NOMA Ti」が展開されている\n包丁の刃当たりの良さに配慮された設計でお手入れが容易に行える\n調理用のまな板としてだけでなくそのままお皿感覚で食卓に出せる使い勝手の良さを備えている",
+          "importance": 3,
+          "tip": "少量のお肉や野菜を切る「ちょい切り」用に薄型軽量なチタン製まな板を活用してみる"
+        },
+        {
+          "title": "作り置きや余りものを小分けで保存。お弁当作りが続きそうな山崎実業の便利アイテム",
+          "url": "https://www.lifehacker.jp/article/2612-yamazaki-tower-freezer-container/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "山崎実業のtowerシリーズから作り置きや余ったおかずを小分け保存できる冷凍おかず容器が登場した\n余った料理を小分けにして冷凍しておくことで毎朝のお弁当作りの手間や負担を軽減できる\n小分け保存を活用することで無理なくお弁当作りを継続する習慣づけに役立つ",
+          "importance": 3,
+          "tip": "夕飯で残ったおかずを小分けの冷凍容器にストックしておき朝のお弁当作りに活用してみる"
+        },
+        {
+          "title": "データセンター、お金を払わず水を1億1000万リットル使用",
+          "url": "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "米ジョージア州のQTSデータセンターが水道局へ無断で約1億1300万リットルもの大量の水を使用していたことが判明した\nデータセンターによる莫大な水消費が地域住民の生活環境や水資源に対して深刻な負担を与えていることが浮き彫りになった\n急速に拡大するITインフラ設備と地域インフラ資源の保全や管理に関する課題を提示している",
+          "importance": 4
+        },
+        {
+          "title": "令和の「2000年問題」。103歳の男性、コンピューターに3歳児と間違えられる",
+          "url": "https://www.gizmodo.jp/article/103-year-old-man-keeps-getting-mistaken-for-a-toddler-by-computers/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "103歳の男性がアメリカ行きの飛行機に搭乗しようとした際コンピューターシステム上で3歳児として認識される事象が発生した\nシステムが西暦を下2桁で処理していたことが誤認の原因であり生年月日の年表示が適切に区別されなかった\n古い仕様のシステムが超高齢社会や西暦表記に対応しきれていない現実を示している",
+          "importance": 3
+        },
+        {
+          "title": "信号のない横断歩道、長野県は9割以上が停止。11年連続トップの鍵は子ども⁉︎",
+          "url": "https://www.gizmodo.jp/article/nagano_traffic-manner/",
+          "source": "Gizmodo",
+          "category": "生活・趣味",
+          "summary": "JAFによる2026年の横断歩道一時停止率調査で長野県が93.2%を記録し11年連続全国1位を獲得した\n歩道横断時に子どもがドライバーへお辞儀をする習慣が定着しておりドライバー側の意識向上につながっている\n歩行者とドライバーの思いやりの行動が交通マナーの向上と高い一時停止率という好循環を生み出している",
+          "importance": 4,
+          "tip": "信号のない横断歩道を渡る際はドライバーにお礼の会釈をしてお互いに心地よい交通マナーを心がける"
+        },
+        {
+          "title": "90年代の懐かしいスクリーンセーバーを、最新のMacで楽しむ方法",
+          "url": "https://wired.jp/article/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+          "source": "WIRED",
+          "category": "ガジェット",
+          "summary": "最新のMac上で1990年代の懐かしいスクリーンセーバーを再現できる無料アプリ「Afterglow」が配信されている\n往年の名作スクリーンセーバーを当時の表示や挙動のまま楽しむことができるエミュレーターとなっている\n最新PC環境でレトロなデスクトップ演出を手軽に再現して楽しむことができる",
+          "importance": 2,
+          "tip": "Macを使っているなら無料アプリAfterglowをインストールして90年代のスクリーンセーバーを設定してみる"
+        },
+        {
+          "title": "【特集】「ソブリンAI／AI主権」国家とテクノロジーの未来",
+          "url": "https://wired.jp/article/featuring-sovereign-ai/",
+          "source": "WIRED",
+          "category": "テクノロジー",
+          "summary": "AIが国家基盤を左右する重要インフラとなり各国のAI主権（ソブリンAI）確保に向けた開発競争が激化している\n日本の技術リーダーによるAI開発戦略やパランティア社の取り組みなど国家規模でのテクノロジー活用が進んでいる\nAIとドローンを組み合わせた新しい防衛技術や地経学的な観点から技術覇権争いの未来が議論されている",
+          "importance": 4
+        },
+        {
+          "title": "セカンド冷凍庫は本体価格で決めない｜電気代まで入れた10年総額は85,100円から139,682円、決めるのは年3,937円の電気代差が10年で積み上がる39,370円",
+          "url": "https://note.com/clever_daisy245/n/nbce686fe9ac0",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "セカンド冷凍庫の選定は本体価格だけでなく10年間の電気代を含めた総額で比較する必要がある\n直冷式のハイアールは年間電気代5,983円に対しファン式のAQUAは9,920円で10年間で39,370円の電気代差が発生する\n直冷式は電気代が安いが手動の霜取りが必要でファン式は電気代が高い代わりに自動霜取り機能を備える\n本体代と電気代を合わせた10年総額は85,100円から139,682円まで開くため霜取りの手間とコストのバランスで選択すべきである",
+          "importance": 4,
+          "tip": "セカンド冷凍庫を選ぶ際は本体価格だけでなく10年分の電気代と霜取りの手間を踏まえて比較してみる"
+        },
+        {
+          "title": "富士フイルム X-T6（FUJIFILM X-T6 ボディ）の特徴・スペック・口コミまとめ｜8.0段補正と新センサーのX-T最新機",
+          "url": "https://note.com/keen_canna9319/n/nbde912df832f",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "富士フイルムのAPS-Cミラーレスカメラ「X-Tシリーズ」の最新モデルX-T6が2026年12月23日に発売された\n最大8.0段の手ブレ補正機能と新開発のセンサーを搭載しダイヤル操作の楽しさを継承している\nボディ単体価格は365,166円（税込）にて販売が開始されている",
+          "importance": 3
+        }
+      ]
     }
   }
 }
