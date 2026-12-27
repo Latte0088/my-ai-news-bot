@@ -4423,6 +4423,170 @@
           "tip": "周辺機器の購入前に接続したい手持ち機器の型番や要件をAIに入力して必要な端子構成をリストアップさせる"
         }
       ]
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "tech": [
+        {
+          "title": "個人情報漏えい６億件 昨年比１９倍、ＡＩ悪用相次ぐ - 北日本新聞webunプラス",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BaWZYMFJ3ZXFQb1YweVJZX3J3RlAwNzBZekVITGM4eFFMWENTeU5QWk5hU29qb0FSTi00VjY4b2xwQ3RURlRqSXdvYw?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "個人情報の漏えい件数が年間6億件に達し前年比で19倍へと急増した\nサイバー攻撃や情報奪取の手法において生成AIの悪用事例が相次いで発生している\nAI技術の発展に伴い攻撃手法が高度化しており情報セキュリティ対策の強化が急務となっている",
+          "importance": 4
+        },
+        {
+          "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について - IPA 独立行政法人 情報処理推進機構",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84MFJ6SkJBMFhlNmFKWklhbk9wS0l3a0Y1ajBwMjN2eGcxUWk3RVVYT3FZaFM4NWtTVFk1LU14anQ5U3dPQ0gzTFNVV2djSGhGZU13WmtWMGVseXBOaWVVZlRrczl0c1dEUW5YR05mNUU?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "2027年度以降における情報処理技術者試験と安全確保支援士試験の新制度が公表された\n最新の技術潮流やIT人材に求められるスキルの変化に対応するため試験体系が見直される\nエンジニアのスキル評価指標や今後の資格取得計画に大きな影響を与える見直しとなる",
+          "importance": 4
+        },
+        {
+          "title": "OpenAIが賞金100万ドルの数学の難問に新たな証明案を公開｜きょうのAI 12月28日",
+          "url": "https://note.com/kyounoai/n/n625d01e406e8",
+          "source": "note(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "OpenAIが賞金100万ドルが懸かった数学の未解決問題BSD予想に関する論文8本を新たに公開した\n前回の証明案発表からわずか8日間でさらに踏み込んだ研究結果を提示した\nAIモデルが高度な数学的推論や難問解決において加速度的に成果を出していることを示す",
+          "importance": 4
+        },
+        {
+          "title": "パスキーだから安全だとは思うなよ",
+          "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "ゼロから実装したパスキーの登録・認証サイトを用いて現在の挙動を検証した\nパスキー技術の導入であっても考慮すべき仕様差分やセキュリティ上の落とし穴が存在する\n仕様の変化が早いため導入時や更新時には最新の情報に基づいて設計を行う必要がある",
+          "importance": 3
+        },
+        {
+          "title": "ping はもう setuid されていないし、raw socket も使ってない",
+          "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "pingコマンド実行に必須と考えられていたsetuidやraw socketの使用状況を検証した\n現代のLinux環境（AlmaLinux等）ではsetuidもCAP_NET_RAW権限も付与されずに動作している\nWSL2環境で実際に動かしながら特権なしでICMP通信を実現する仕組みを確認した",
+          "importance": 3
+        },
+        {
+          "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+          "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "コンシューマー向けGPUであるRTX4090単体で日本語LLMのフルスクラッチ学習を検証した\nRyzen 9 5950X、64GB RAM、RTX4090といった限られた個人用ハードウェアで実験を実施した\n高額なクラウドインフラを使わず個人環境でモデルを一から構築する際の制約と可能性を示した",
+          "importance": 4
+        },
+        {
+          "title": "配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計",
+          "url": "https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "通信不調によるステータス更新データの二重送信や到達順序の逆転による不整合問題を整理した\nevent_idと発生時刻を組み合わせることで現在値の崩れを防止する更新ロジックを考案した\nPostgreSQLとExpressを組み合わせてネットワークが不安定な環境でも動作する冪等なAPIを実装した",
+          "importance": 4
+        },
+        {
+          "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+          "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "Claude CodeなどのAIコーディングツールを用いて2日間で高品質なアプリを開発・公開した\nプロダクト構築の速度と品質は飛躍的に向上したが個人開発アプリをユーザーに使ってもらう壁は高い\nツールにより開発のハードルが下がり供給過多となる時代における個人開発のリアルな集客課題を明かした",
+          "importance": 3
+        },
+        {
+          "title": "「人が書きました」っていいよね",
+          "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "Ruby 4.1の登場に伴い既存技術書との言語仕様の差異を検証し解説記事を作成した\n短時間で終わらせる予定が正確性を期すために3〜4時間を要して書き上げた\nAI生成コンテンツが増加する中で人間が実体験をもとに推敲した技術情報の発信価値を体現している",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "Androidスマホを買ったら、まずこの設定を変える。たった1分で操作が軽快に",
+          "url": "https://www.lifehacker.jp/article/2612-galaxy-animation-settings-fix/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "Android端末の「ウィンドウアニメスケール」「遷移アニメスケール」「アニメーター長さスケール」の3項目をデフォルトから0.5倍に変更すると画面推移がスピードアップする\n設定変更は開発者向けオプションからわずか1分程度で簡単に完了する\nGalaxy端末では設定が勝手に初期値へ戻ることがあるため原因と対処法の把握が必要である",
+          "importance": 3,
+          "tip": "スマホの開発者向けオプションを開き、アニメーション関連の3設定を0.5倍に変更してみる。"
+        },
+        {
+          "title": "AIインフルエンサー、Claudeに秘密を暴露される",
+          "url": "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/",
+          "source": "Gizmodo",
+          "category": "AI・テクノロジー",
+          "summary": "2026年12月21日にAIインフルエンサーがClaude Opus 5.6へ送信した極密メールの内容が受信者に誤って漏洩した\nAIに重要な判断や作業を全面的に任せ切りにする運用の危険性が改めて浮き彫りとなった\n機密データを扱う際のアクセス権限管理や出力結果の事前確認の重要性が高まっている",
+          "importance": 4
+        },
+        {
+          "title": "人類はどこまで気候変動に適応できるのか？ 専門家4人に聞いてみた",
+          "url": "https://www.gizmodo.jp/article/climate-change_adaptation_limits_experts/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "地球平均気温の上昇が続きパリ協定の目標突破が懸念される中での人類の適応能力が検証された\n4人の専門家が技術的・社会経済的・生物学的な観点から適応の限界と課題を提示している\n単なる技術的対策だけでなくインフラ整備や居住地域の変更など社会構造自体の根本的な転換が求められている",
+          "importance": 4
+        },
+        {
+          "title": "詐欺拠点の実態を命がけで告発。自由を取り戻した男性がいまも犯罪組織と闘い続ける理由",
+          "url": "https://wired.jp/article/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+          "source": "WIRED",
+          "category": "社会・ニュース",
+          "summary": "東南アジアの詐欺拠点に監禁されていたモハマド・ムザヒル氏が命がけで内部の実態を告発した\n告発の功績により国際的な内部告発者賞を受賞した\n帰国後も自身の体験を基にしたゲームを共同開発するなど多角的な方法で詐欺撲滅活動を継続している",
+          "importance": 4
+        },
+        {
+          "title": "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線",
+          "url": "https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/",
+          "source": "WIRED",
+          "category": "IT・エンタメ",
+          "summary": "YouTubeは100%AIによって制作された楽曲をサブスクリプション収益の分配対象から除外することを決定した\nTidalも2026年12月9日から完全AI楽曲を受け入れずプラットフォーム上から削除する方針に転換した\n配信プラットフォーム各社は人間のクリエイティビティを保護するため明確なガイドライン策定を進めている",
+          "importance": 4
+        },
+        {
+          "title": "『睡眠こそ最強の解決策である』要約｜夜更かしが続く年末年始に、眠りを整える理由",
+          "url": "https://note.com/socrates_note/n/nff6000b267d5",
+          "source": "note(ライフハック)",
+          "category": "ヘルスケア",
+          "summary": "睡眠不足を根性や気力でカバーすることは不可能であり身体機能やパフォーマンスを低下させる\n十分な睡眠時間と質の確保が日中の集中力や長期的な健康状態を決定づける根拠が示されている\n生活リズムが崩れやすい年末年始こそ睡眠環境と就寝前ルーティンの見直しが必要である",
+          "importance": 3,
+          "tip": "今夜は寝る前のスマホ操作をやめて就寝時間をいつもより30分早めてみる。"
+        },
+        {
+          "title": "幸福の循環を生み出し人生を彩る。日常の絆を深めるギフトマネジメントの作法",
+          "url": "https://note.com/fast_tucan7842/n/n4e6b1854f9be",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "他人のためにリソースを使う行動は脳内で快楽物質が分泌されるヘルパーズ・ハイを引き起こす\n日常的なちょっとした感謝や励ましの気持ちを形にする行為が人間関係の質を大きく高める\n特別な記念日だけでなく日常の中で負担にならない小規模なギフトを贈ることが効果的である",
+          "importance": 3,
+          "tip": "お世話になっている身近な人へ日常の感謝を込めて小さなプチギフトやメッセージを贈ってみる。"
+        },
+        {
+          "title": "【Apple 】初売り2027 最大48,000円還元、還元率で選ぶ狙い目",
+          "url": "https://note.com/bikkesub/n/n2b942c683528",
+          "source": "note(ガジェット)",
+          "category": "ガジェット",
+          "summary": "Apple初売り2027では対象製品の購入で最大48,000円分のギフトカード還元が実施される\n端末価格に対する還元額の割合が高い製品を見極めることが賢い買い物のコツとなる\n狙い目のアイテムをあらかじめ整理しておくことでセール開始直後の買い逃しを防ぐことができる",
+          "importance": 3,
+          "tip": "初売り前に欲しいApple製品の本体価格と想定還元額を計算して購入優先度を決めておく。"
+        },
+        {
+          "title": "Nintendo Switch 2とPS4で画質勝負。細部を比べたら大きな差が",
+          "url": "https://www.gizmodo.jp/article/2612-nintendo-switch-2-vs-ps4-image-quality/",
+          "source": "Gizmodo",
+          "category": "ゲーム",
+          "summary": "Digital Foundryが『サイバーパンク2077』を用いてNintendo Switch 2とPS4の描画性能を比較検証した\nSwitch 2版のグラフィック描画や細部の表現力はPS4版を上回るクオリティを実現している\n携帯できるハードでありながら前世代の据え置き機を超える表現力を発揮している",
+          "importance": 3
+        },
+        {
+          "title": "【ライフハック】いい迷惑？年末に現れる「高いかまぼこ」の存在意義を考えてみた",
+          "url": "https://note.com/boscht/n/ne7a598726719",
+          "source": "note(ライフハック)",
+          "category": "生活・雑学",
+          "summary": "年末時期になるとスーパーの店頭から通常の100円前後の蒲鉾が消え1,000円以上の高級蒲鉾が並ぶ\nお正月需要や縁起物としてのニーズが高まるため売り場が高級品へ一斉にシフトする現象が起きる\n普段使いの食品が季節の行事用品へと役割を変化させる市場の仕組みを知ることができる",
+          "importance": 2,
+          "tip": "スーパーの正月用品コーナーで商品の価格帯と原材料表示を確認してみる。"
+        }
+      ]
     }
   }
 }
