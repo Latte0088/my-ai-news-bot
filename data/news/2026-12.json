@@ -4587,6 +4587,175 @@
           "tip": "スーパーの正月用品コーナーで商品の価格帯と原材料表示を確認してみる。"
         }
       ]
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "tech": [
+        {
+          "title": "2027年のハイテク株投資（AIはクローズドシステムかオープンソースか。エヌビディアのAI開発に注目。米国のMATCH法の影響は？） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVWdocFp2c3Q2QzdGcGdNZGVTckx3eVNPbmJsWFNDQ1Z6VVlZYl94T2ZJZmJsSzFIVl9wLU9qMTczQlFPUXpaUzRndk1BYmI5SUw0VC1oN01LQQ?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "2027年に向けたハイテク株投資においてAIがクローズドシステムかオープンソースかが重要な論点となる\nエヌビディアによるAI開発の進展と動向が市場全体に大きな影響を与える\n米国のMATCH法が今後のIT業界および投資環境に及ぼす変化と影響に注目が集まっている",
+          "importance": 3
+        },
+        {
+          "title": "Kaggle世界7位のNTT東日本社員、AI技術を業務改善にどう生かすのか - マイナビニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFN0U0WlRxbzZYdFpZSVlZc2Y5X0dNLTVmakJsN0tGOG1RVmNyRl84SmFyZzJCRWtKenJhR3NKMGRkRUxxMzhGN2hTRmNJUjJja3hwNHFXRTN4YTNfUTFnbFluNS0xZGIz?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "Kaggleで世界7位の実績を持つデータサイエンティストがAI技術の実務適用アプローチを提示している\n競技プログラミングやAIコンペで培った技術力を社内の業務改善へ直結させている\n高度な分析ノウハウを活用して企業の具体的な実務課題を解決する取り組みを推進している",
+          "importance": 4
+        },
+        {
+          "title": "AIにブレーキを付けるのは誰か――アンソロピックが止めようとしているもの",
+          "url": "https://note.com/prime_donkey3295/n/nc0c12e2f18b4",
+          "source": "note(テクノロジー)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "AI技術の急速な進展に伴い安全性や制御（ブレーキ）の設置が重要な局面を迎えている\nアンソロピックが自社モデルの開発において何を抑制しリスクを回避しようとしているかが焦点となる\n先進的なAI企業による安全規制の取り組みが業界全体のガバナンスに大きな影響を与えている",
+          "importance": 4
+        },
+        {
+          "title": "Angular で Native Federation をやってみる",
+          "url": "https://zenn.dev/sayoi341/articles/angular-native-federation",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "フロントエンドを機能ごとに分割して独立開発・リリースを行うMicro Frontends構成を検証した\nAngular v22とNative Federation v4およびpnpm workspaceを用いてHostとRemote（mfe1）の環境を構築した\nHostアプリとRemoteアプリの間でカウンターのステート共有を実行し正常な動作を確認した",
+          "importance": 4
+        },
+        {
+          "title": "WindowsでAIに作業させて踏んだ文字コードとシェルの罠を、CP932で8つ再現した",
+          "url": "https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Windows環境でClaudeなどのAIエージェントにBash、PowerShell、Pythonを実行させると文字コード問題が発生する\nCP932やpython -Iでの文字化けなど、再現可能な8個のシェルスクリプト実行トラブルを特定した\n各トラブルについて具体的な症状、原因、正しい設定やコマンド記述による回避策をまとめた",
+          "importance": 4
+        },
+        {
+          "title": "MuseにGISも渡してみた",
+          "url": "https://zenn.dev/ryonakamae/articles/muse-gis-mcp",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Metaの生成AI「Muse」から地理情報システム（GIS）を連携操作させるMCP（Model Context Protocol）を構築した\n二俣川駅と希望ヶ丘駅の徒歩圏内の広さ比較および地図表示をAIに指示した\nAIがGISツールを実行し、希望ヶ丘駅の方が広いという回答とともに2駅の移動可能範囲を塗り分けた地図画像を出力させた",
+          "importance": 4
+        },
+        {
+          "title": "「人が書きました」っていいよね",
+          "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "Ruby 4.1のアップデートに伴い「プロを目指す人のためのRuby入門 改訂2版」の記述との動作差分が発生した\nバージョンアップによる技術仕様の変更点と書籍の内容の差異を詳細に整理・解説した\n生成AIに頼らず著者が手作業で時間をかけて推敲し、正確な技術情報を執筆・発信する価値を実証した",
+          "importance": 3
+        },
+        {
+          "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+          "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "Claude Codeなどのコーディングエージェントを活用し、通常数ヶ月かかるアプリ開発を週末の2日間で完了させた\nAIによりUIやテストコードまで整った高品質なプロダクトが短期間で量産可能になった\n開発ハードルが劇的に下がった結果プロダクトの供給過多が起こり、誰にも使われない個人開発アプリが溢れる現象に直面している",
+          "importance": 4
+        },
+        {
+          "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+          "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "日本の町を3Dで走れるオープンワールドゲームのひな型ソースコードを活用した\nClaude Codeと対話しながらコードの変更や機能拡張を進める開発プロセスを実践した\nAIコーディング支援を利用することで、実在の町を散策できるブラウザゲームのカスタマイズを短期間で完成させた",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "色はお任せ、使い勝手は自分好み。デッドストック革から生まれた軽量本革トート",
+          "url": "https://www.lifehacker.jp/article/machi-ya-zatto-start-1001384/",
+          "source": "Lifehacker",
+          "category": "ライフスタイル・ファッション",
+          "summary": "兵庫県たつの市のデッドストック革を再利用して製作された本革トートバッグが登場した\n約440〜490gという本革製としては圧倒的な軽さとA4書類が収まる高い収納力を両立している\n手元に届くまで革の色が分からない楽しさがあり持ち方に応じた柔軟なカスタマイズも可能である",
+          "importance": 3,
+          "tip": "手持ちの通勤用バッグの重量を一度測り、日常の荷物の重さを見直してみましょう。"
+        },
+        {
+          "title": "「一生モノの習慣」を身につけるための2つのコツ",
+          "url": "https://www.lifehacker.jp/article/2701-think-of-new-habits-as-skills/",
+          "source": "Lifehacker",
+          "category": "ライフハック・自己啓発",
+          "summary": "三日坊主を脱却して持続的な習慣を身につけるには行動変容のプロセスを正しく理解することが鍵となる\n取り組む行動そのものを義務感ではなく楽しみに変える視点の切り替えが継続を後押しする\n習慣化そのものを繰り返し練習して習得する一つのスキルとして捉えることが重要である",
+          "importance": 3,
+          "tip": "新しく始めたい習慣がある場合、それを達成した時の楽しさや報酬を具体的に書き出してみましょう。"
+        },
+        {
+          "title": "｢TSMCが来た町｣で壮絶な光景を見た",
+          "url": "https://www.gizmodo.jp/article/2612-tsmc-kumamoto-kikuyo-fab-report/",
+          "source": "Gizmodo",
+          "category": "テクノロジー・社会",
+          "summary": "世界的な半導体メーカーTSMCの日本初工場が建設された熊本県菊陽町の現地レポートである\nのどかな農地が広がる地域の中に突如として巨大な最先端工場が現れる独特な景観が生まれている\n世界企業の大規模な進出によって地域の交通網や生活環境に急速かつ大きな変化が起きている",
+          "importance": 4,
+          "tip": "自分の住んでいる地域の産業誘致や再開発の動向について地域のニュースを調べてみましょう。"
+        },
+        {
+          "title": "操作に「手触り」がほしいときは8BitDoのマイクロ・コントローラーを使います",
+          "url": "https://www.gizmodo.jp/article/2612-8bitdo-micro-controller/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "わずか25グラムの超軽量設計を実現した超小型コントローラー「8BitDo Micro」の利活用法である\nボタンを押した際にカチッとした明確な物理的フィードバックが得られる手触りの良さが特徴である\nPCやスマホと組み合わせてショートカット操作を行うキーボードの代用機器として重宝する",
+          "importance": 3,
+          "tip": "PC作業でよく使うショートカットキーを整理し、片手操作で効率化できるか検討してみましょう。"
+        },
+        {
+          "title": "デザインに惚れて買ったソニー「MDR-3R」。期待していた何倍も音が良かった",
+          "url": "https://www.gizmodo.jp/article/2612-sony-mdr-3r-review/",
+          "source": "Gizmodo",
+          "category": "ガジェット・オーディオ",
+          "summary": "1979年の初代ウォークマン付属機MDR-3を復刻デザインした耳載せ型有線ヘッドホンが登場した\n細いヘッドバンドとオレンジ色のイヤーパッドが映えるレトロなデザインでソニーストア価格は7,700円（税込）である\n接続にはUSB Type-Cを採用しておりレトロな外観の印象を超える優れた音質を備えている",
+          "importance": 3,
+          "tip": "手持ちのスマートフォンにUSB Type-Cで直接接続できるレトロ調ヘッドホンをチェックしてみましょう。"
+        },
+        {
+          "title": "世界の終末に備える富裕層たち、進化するシェルターの実態",
+          "url": "https://wired.jp/article/the-billionaires-guide-to-surviving-the-end-of-the-world/",
+          "source": "WIRED",
+          "category": "サイエンス・社会",
+          "summary": "世界的な情勢不安を背景に富裕層の間で高度なシェルターへの需要が拡大している\nドローンを用いた攻撃やAI技術で開発される生物兵器など最新の脅威に対応した構造が設計されている\n外部からの襲撃だけでなく非常時における近隣住民との摩擦や防衛まで見据えた備えが進んでいる",
+          "importance": 4,
+          "tip": "自宅近くの避難場所や自治体のハザードマップを改めて確認しておきましょう。"
+        },
+        {
+          "title": "世界で9億人超が水に困っている：国連大学の報告が意味すること",
+          "url": "https://wired.jp/article/nearly-one-billion-people-struggle-to-get-the-water-they-need/",
+          "source": "WIRED",
+          "category": "サイエンス・環境",
+          "summary": "国連大学の調査により15歳以上の世界人口の14.7%にあたる約9億900万人が水問題に直面した経験を持つと判明した\nインフラ整備率や水供給量といった従来の統計ではなく生活者個人の実際の体験に基づく集計である\n数値上のデータだけでは把握しきれなかった現場における切実な水不足の実態が明らかになった",
+          "importance": 4,
+          "tip": "節水シャワーヘッドの導入や節水を意識した手洗いを本日の生活から意識してみましょう。"
+        },
+        {
+          "title": "以前話題になった「3日で無になった」豚汁、作ってみた人の感想がこちら→「訳わからんくらい美味い。」",
+          "url": "https://togetter.com/li/2790992",
+          "source": "はてなブックマーク",
+          "category": "趣味・料理",
+          "summary": "クックパッドでレシピへの投稿（つくれぽ）が9,400件を超えている大人気の豚汁レシピが話題を集めている\n調理の工程で2つの決定的なポイントを抑える工夫がなされている\nほんの少しの手間をかけることで普段の豚汁とは段違いの深い味わい仕上がる",
+          "importance": 3,
+          "tip": "本日の夕食に豚汁を作る際は具材をあらかじめじっくり炒めてから煮込んでみましょう。"
+        },
+        {
+          "title": "【デキる名言】動かないことが疑いと恐れを生み出す",
+          "url": "https://note.com/decoy_llc/n/nb771c29787fc",
+          "source": "note(ライフハック)",
+          "category": "ライフハック・メンタル",
+          "summary": "デール・カーネギーの名言によれば立ち止まって悩み続けるほど頭の中の疑念や恐怖は肥大化する\n不安を解消してから動くのではなくどんなに小さな一歩であっても自ら行動を起こすことが大切である\n行動を起こすことで曖昧な恐れが検証可能な具体的課題へと変わり手応えと確固たる自信につながる",
+          "importance": 3,
+          "tip": "漠然と不安を感じて後回しにしているタスクがあれば、まずその最初の手順だけを今すぐ実行してみましょう。"
+        },
+        {
+          "title": "「Android Developer Verifier」って何？知らないアプリで不安になって調べた話",
+          "url": "https://note.com/hide401007/n/n9f661132f115",
+          "source": "note(ガジェット)",
+          "category": "ガジェット・セキュリティ",
+          "summary": "Android端末に見慣れないAndroid Developer Verifierというアプリが導入されている現象が発生している\nこのアプリはGoogleが提供する正規のシステムサービスであり開発者情報が確認済みか検証する役割を持つ\nウイルス等の不正プログラムではなくOS側で自動的にシステム組み込みされるためユーザーの手動操作は不要である",
+          "importance": 4,
+          "tip": "自身のAndroid端末の「設定」アプリ一覧を開き、どのようなシステムサービスが稼働しているか一度確認してみましょう。"
+        }
+      ]
     }
   }
 }
