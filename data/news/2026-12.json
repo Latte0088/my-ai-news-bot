@@ -4756,6 +4756,180 @@
           "tip": "自身のAndroid端末の「設定」アプリ一覧を開き、どのようなシステムサービスが稼働しているか一度確認してみましょう。"
         }
       ]
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "tech": [
+        {
+          "title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出 - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界ニュース",
+          "summary": "グーグルに対して外部からの不正侵入が発生した\n生成AIであるGeminiの2つのモデルに関するソースコードが流出する被害が生じた\n基幹AIモデルの高度な機密情報漏洩に伴うセキュリティ上の影響が懸念されている",
+          "importance": 5
+        },
+        {
+          "title": "米ＡＩ企業首脳、来年2月9日に議会証言へ 民主党のＡＩ監視強まる（ロイター） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aSzcyc0ljUnNJSXhScGdvQkdqN1NrMnIzMnRhSjJPMFZRdUJ4QWl1dFkxNXBrMXFBSnRVNUthemh3TzF6V0QwTmdnNnoxTkg1VWRZeHRoYVU0OXJfN0RBMnFaeDZUN0RDYVdyOUloUlNncklBTVJibHdrUjFDSnM?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "IT・AI業界ニュース",
+          "summary": "米国の主要AI企業の首脳陣が2027年2月9日に議会公聴会で証言を行うことが決定した\n民主党を中心にAI技術の安全性や社会的影響に対する公的監視の動きが急速に強まっている\n技術の急速な進歩に伴う透明性確保や法的規制の枠組み作成に向けた議論が本格化する",
+          "importance": 4
+        },
+        {
+          "title": "【実践ガイド】AIエージェント時代のITデューデリジェンスと企業価値評価：開発自動化の影に潜む「技術負債」とM&A戦略の最前線 - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEanVyaHF5dHhRWlZlZk5aTFVmaHdYQW1uTkdsQmZvdno5VUkzcFgyRmR4ZldFS2lBMVNV?oc=5",
+          "source": "Googleニュース(IT)",
+          "category": "IT・AI業界ニュース",
+          "summary": "AIエージェントを活用した開発自動化の普及により大量のコードが迅速に生成される一方で潜在的な技術負債が増大している\n企業買収やITデューデリジェンスにおいて自動生成された資産の品質・保守性・安全性を正しく評価する基準が求められている\n開発スピードの向上と長期的なシステム保守コストの増大という二面性を踏まえた企業価値評価戦略が重要視されている",
+          "importance": 4
+        },
+        {
+          "title": "Claudeが端末を調べていた12月──「Umber Finch」で分かること、自分では確かめられないこと",
+          "url": "https://note.com/commitlog/n/n92625e99fc34",
+          "source": "note(テクノロジー)",
+          "category": "IT・AI業界ニュース",
+          "summary": "Claude Desktopアプリ内に組み込まれた暗号化モジュールUmber Finchがユーザーの端末情報を収集していた\nAnthropic側は不正アカウント対策の試験として2026年12月15日から27日にかけて全プランユーザーの10％未満を対象に実施したと発表した\n対話本文や入力テキストの閲覧は否定されたものの検証に必要な範囲を超えたコードが含まれていたことが判明した\nアプリのバージョンで該当コードの有無は識別できるが自身がデータ収集対象であったかを個別に調べる公式な手段は提示されていない",
+          "importance": 5
+        },
+        {
+          "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+          "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "技術進歩により月額10万円程度のコストでエンジニア自身の能力を超えるコード生成AIを複数導入できる環境が整った\n開発における主要な課題はコードの記述作業からAIエージェントに対して適切に指示を出しプロジェクトを指揮する役割へと移行している\n自力で記述するプログラミングスキル以上に課題の設定やAIの出力を見極めて取りまとめるリードエンジニア的な能力が必要とされる",
+          "importance": 4
+        },
+        {
+          "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
+          "url": "https://zenn.dev/kentishi/articles/66c22357266144",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "RustによるWeb API開発においてOpenTelemetryで計装しコレクター経由で監視ツールを切り替える構成が検証された\nDatadogのRust向け公式SDKであるdd-trace-rsのリポジトリ内部構造と実装が分析された\nSDK内でOpenTelemetryの標準規格を取り入れながら設定値の保持やエラー処理を行っている技術的な設計パターンが明らかになった",
+          "importance": 3
+        },
+        {
+          "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
+          "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+          "source": "Zenn",
+          "category": "技術ノウハウ・検証",
+          "summary": "ローカルGPU環境で動作するオープンウェイトモデルQwen4-35B-A3BおよびMuse Glimmer 1.5を検証構築した\nClaude Opus 5.6と比較するために同一の50問の評価テストを実行した\n総合的な性能においてオープンウェイトモデルはClaudeの完全な代替には達しないという結果が得られた\nローカル限定の実行要件がある場合においては32GB以上のメモリを搭載したMac環境が実用的な選択肢となる",
+          "importance": 4
+        },
+        {
+          "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
+          "url": "https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ・検証",
+          "summary": "データベース操作におけるWHERE句の指定漏れを具体的ケースとして取り上げセキュリティの二大概念を整理した\n認証はシステムにアクセスしている人物が本人であることを特定・確認する処理である\n認可は確認されたユーザーに対して特定のリソースや操作の実行権限を与える処理である\n本人確認（認証）が完了していても適切な権限検証（認可）が抜け落ちている場合、他者のデータを誤って操作できる深刻な脆弱性が発生する",
+          "importance": 3
+        },
+        {
+          "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+          "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "Claude Codeなどのコーディングエージェントを活用することで従来数ヶ月を要したアプリ開発をわずか週末2日間で完了させた\nUIのデザインやテスト記述が完了した高品質な成果物であっても一般公開後に利用者を獲得することがきわめて難しい現実が示された\nAIによる開発の高速化に伴いプロダクトの作成能力そのものよりもユーザーを獲得し継続利用させる課題の難易度が際立つようになっている",
+          "importance": 3
+        },
+        {
+          "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+          "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "公開されている3Dオープンワールドのひな型コードを基盤として利用した\n日本の実在する街並みを3D空間上に再現し車で探索できるブラウザゲームの構築が進められた\n対話型AIコーディングツールのClaude Codeとやり取りを行いながら機能拡張やコードの改造を実施した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "「戻る」ボタンを押しても戻れないサイト、なくなりました",
+          "url": "https://www.gizmodo.jp/article/2612-google-back-button-hijacking-penalty/",
+          "source": "Gizmodo",
+          "category": "ネット・IT",
+          "summary": "Googleが閲覧履歴を書き換えてブラウザの「戻る」ボタンを無効化する手法をスパム違反と定義した\n違反と判定されたウェブサイトには検索結果の順位降格などのペナルティが科される\n悪質な引き留め行為や意図しないサイトへの遷移が防止され検索ユーザーの保護が進む",
+          "importance": 4
+        },
+        {
+          "title": "生ごみ処理機の3年総額は59,830円から128,567円｜本体が21,444円安いMS-N25が総額でMS-N53XDを上回る理由",
+          "url": "https://note.com/clever_daisy245/n/n9f0c051fa512",
+          "source": "note(ガジェット)",
+          "category": "家電・生活",
+          "summary": "生ごみ処理機を本体価格の安さだけで選ぶと3年間の維持費を含めた総額で逆転現象が起きる\nパナソニックのMS-N25-Hは本体が安いものの定期的な消臭炭の交換費用が累計で高くつく\n触媒式で消耗品の定期交換が不要なモデルを選ぶほうが長期的には安く抑えられる\n家電の購入時は本体価格だけでなく消耗品代や電気代を含めたトータルコストの比較が重要である",
+          "importance": 3,
+          "tip": "生ごみ処理機など消耗品がある家電を選ぶ際は、本体価格だけでなく数年分の維持費をあわせて計算して比較する"
+        },
+        {
+          "title": "うまくいく方法より、うまくいかない型を先に点検した",
+          "url": "https://note.com/english0habit/n/n00c71c36a81b",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "年の振り返りでは成功法則を探すよりも失敗するパターンを先に点検するアプローチが有効である\nうまくいく方法は人それぞれ異なるが失敗に陥る原因や共通する行動パターンは特定しやすい\n自分が躓きやすい型を点検してあらかじめ取り除くことで来年の計画の挫折を防ぐことができる",
+          "importance": 3,
+          "tip": "一年の振り返りをする際、成功させる方法を考える前に「自分がうまくいかなくなるパターン」を書き出してみる"
+        },
+        {
+          "title": "8,000万ドルを集めたゲーム会社は、なぜ新作発売10日で閉鎖を決めたのか",
+          "url": "https://wired.jp/article/why-bonfire-studios-is-closing-after-arkheron-launch/",
+          "source": "WIRED",
+          "category": "ビジネス",
+          "summary": "大手出身者が率い約8000万ドルの資金を集めたゲーム会社が新作発売からわずか10日で閉鎖を決めた\n早期アクセスを開始した新作ゲームは実際にプレイしたユーザーから高い評価を得ていた\nプレイヤーの評価が高くても開発継続やスタジオ維持が困難になるゲーム業界の厳しさが顕在化した",
+          "importance": 3
+        },
+        {
+          "title": "なるべく頑張らずに家をキレイにする13の方法",
+          "url": "https://www.lifehacker.jp/article/2612-13-ways-to-spring-clean-when-youre-lazy/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "無理に根詰めて作業をせず適度に手を抜きながら大掃除を進めるための13の知恵がまとめられている\n完璧な清掃を目指さず作業のハードルを下げる工夫を取り入れることで効率よく家をキレイにできる\n頑張らない掃除手順の実践により忙しい年末でも負担を減らして住環境を整えられる",
+          "importance": 3,
+          "tip": "完璧な掃除を目指すのをやめ、できる範囲の手軽な作業から少しずつ手を付け始める"
+        },
+        {
+          "title": "新年の「あけましておめでとう」、実は今から送信予約できます。｜おじいさんの知恵袋・デジタル版㊵",
+          "url": "https://note.com/gnotawagoto/n/nc8040ff09ac5",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "新年の挨拶メッセージは年越し直前の深夜まで起きずに送信予約機能を活用して準備できる\nアプリの予約送信機能を設定しておくことで年が明けた瞬間に自動でメッセージが送信される\n夜更かしの負担を避けながら確実に相手へ新年の挨拶を届けられる便利な手法である",
+          "importance": 3,
+          "tip": "年末のうちに新年の挨拶メッセージを作成し、アプリの送信予約機能を使って年明けの配信を設定しておく"
+        },
+        {
+          "title": "音もデザインもよくて、充電はたまにでいい。そんな欲張りな願いを叶えてくれたのは、HUAWEIでした",
+          "url": "https://www.lifehacker.jp/article/2612-huawei-freebuds-se-5-max-review/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "HUAWEIのワイヤレスイヤホン「FreeBuds SE 5 MAX」は1万円以下の価格で発売されている\n充電ケースを併用することで最大80時間の長時間再生が可能になり充電の頻度を減らせる\n最大52dBのノイズキャンセリング機能を備えデザイン性と実用性を兼ね備えている",
+          "importance": 3
+        },
+        {
+          "title": "親はiPhone、子はAndroid。3年間使ってわかった「OSが違っても案外困らない」理由",
+          "url": "https://www.lifehacker.jp/article/2612-kids-android-iphone-family-link/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "保護者と子どもでスマートフォンのOSが異なる環境でも見守り運用に大きな支障は生じない\nGoogleの「ファミリー リンク」アプリを使用することで異OS間でも端末制限や位置確認が行える\n3年間の運用を通してOSを揃えなくても機能面や実用面で十分に運用可能であることが分かった",
+          "importance": 3,
+          "tip": "子どものスマホ管理でOSの違いが気になる場合はGoogleのファミリーリンクアプリを導入してみる"
+        },
+        {
+          "title": "「猫をホットタオルで拭いたら、大喜びでくるくる回ってそのあとは一目置かれるようになった」毛づくろいしてもらう感覚が気持ちいいらしい",
+          "url": "https://togetter.com/li/2791476",
+          "source": "はてなブックマーク",
+          "category": "趣味・生活",
+          "summary": "温めたホットタオルで猫の体を拭くと親猫から毛づくろいされているような感覚で大喜びする\n拭きやすいように自ら体を回転させるなど猫が気持ちよさを実感する行動が見られる\nタオルでのケアを通じて猫との信頼関係が深まり飼い主への親愛の情が高まる",
+          "importance": 2,
+          "tip": "愛猫のお手入れとして温かいホットタオルを用意し優しく体を拭いてあげて反応を確かめる"
+        },
+        {
+          "title": "メルカリで商品が売れたからウキウキで返信したら「今回は購入が目的ではなく弊社との商品販売に関する協力についてご案内するために…」→最近この手の輩が増えているみたい",
+          "url": "https://togetter.com/li/2791708",
+          "source": "はてなブックマーク",
+          "category": "ネット・IT",
+          "summary": "メルカリで商品を購入した振りを装い取引メッセージから事業の営業勧誘を行う悪質行為が発生している\n個人間取引の場において法人や事業者が協力案内などの称目で接近する手法が問題視されている\nメルカリの規約や個人向けプラットフォームの用途に反する不適切なアプローチには警戒が必要である",
+          "importance": 3,
+          "tip": "メルカリの取引メッセージで商品購入以外の営業勧誘を受けた場合は相手にせず運営に通報する"
+        }
+      ]
     }
   }
 }
