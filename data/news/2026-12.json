@@ -4930,6 +4930,164 @@
           "tip": "メルカリの取引メッセージで商品購入以外の営業勧誘を受けた場合は相手にせず運営に通報する"
         }
       ]
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "tech": [
+        {
+          "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で（ロイター） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eHVTa0x1ZGxFdXQ3OVk4VjUxZEc0TVFiT015TlJaYkg1ZV9hbGVfZXFlUkJERUhVLTRIMUNUMWhLR0ZjTGUyYTJiYlN0Q0RMNTl2akdhNk8wM05DV0FjR1hNU2lYTDU5dVpaY2gtNTZrWWhBNF82UzBTekdwOGM?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "グーグルの主力生成AIモデルであるジェミニのソースコードが外部への不正侵入によって流出した\n基幹モデルのセキュリティを脅かす深刻なインシデントであり今後の開発方針や安全性管理への影響が懸念される\n流出したコードの範囲や不正侵入経路の特定に向けた調査が進められている",
+          "importance": 5
+        },
+        {
+          "title": "Google、PixelのAI撮影支援「カメラコーチ」を1月31日に終了 利用少なく - CNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FSDZ6NWo4NzVtZ0xNeVc1TndJZ3hqSEc2VUQ4NUZibkE0eGNvZU81aXF5cmJOZlhWSC1GV19uTW51VmRTSG5INjg0Uno4ODkxN3c?oc=5",
+          "source": "Googleニュース(AI)",
+          "category": "ニュース・動向",
+          "summary": "GoogleはPixelスマートフォン向けに展開していたAI撮影支援機能機能カメラコーチの提供を1月31日に終了する\n実際のユーザーによる利用頻度が少なく想定された活用が行われなかったことが終了の主な要因である\n低利用率なAIサービスを整理し開発リソースを主力AI機能へ集中させる方針が伺える",
+          "importance": 3
+        },
+        {
+          "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
+          "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "検証用インフラ環境の削除にあたり人間がコマンド実行を担いClaudeがログ解析と指示生成を行う役割分担を実施した\nrefresh無効時のplan出力では削除対象が94件と表示されたがエラー埋もれにより実際は201件存在していた\nAI連携時でもPlan行の数値のみを鵜呑みにせずエラー発生の有無や別スタックへの依存関係を人間が注意深く確認する必要がある",
+          "importance": 4
+        },
+        {
+          "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
+          "url": "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "2023年から2026年にかけて単なる一問一答型AIから自律的に業務を完遂するAIエージェントへの移行が加速した\nプロンプト応答からタスク自動遂行までソフトウェア開発や業務自動化のあり方が大きく変化した\n4年間の主要な技術進歩と開発現場におけるAIツールの実践的活用プロセスの進展が体系化されている",
+          "importance": 4
+        },
+        {
+          "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+          "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+          "source": "Zenn",
+          "category": "技術ノウハウ",
+          "summary": "チームでのバックエンドAPI開発においてデータ品質統一を目的としたPostgreSQL設計ガイドラインを作成した\n複数メンバーによる基本設計で発生しがちな型選定の不一致や定義の表記揺れを防ぐルールを構築した\n実務で得られたデータベース設計の標準化とノウハウを将来のプロジェクトに活用できるよう整理している",
+          "importance": 3
+        },
+        {
+          "title": "私の AGENTS.md を紹介します",
+          "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "技術ノウハウ",
+          "summary": "リポジトリ共通の設定だけでなく開発者個人の開発スタイルに合わせた個人用AGENTS.mdを構築・運用している\n自分好みの挙動ルールをファイル化して読み込ませることでAIエージェントの作業効率と出力精度を大幅に向上させた\nエージェントへの適切なコンテキスト設定と個人レベルでのプロンプト環境定義の有用性を整理している",
+          "importance": 3
+        },
+        {
+          "title": "自宅PCに自作キャラを召喚した ― ローカルLLMを脳に、耳・口・目・記憶・Web UIまで作った話",
+          "url": "https://zenn.dev/kerobot/articles/a0df658316cbf0",
+          "source": "Zenn",
+          "category": "個人開発・実践事例",
+          "summary": "外部クラウドAPIを使わずローカルPCのGPU・CPUのみで完全完結するインタラクティブAIキャラアプリを構築した\n音声認識・ローカルLLM・音声合成・カメラ入力・記憶保持・Web UIの各モジュールを組み合わせて統合した\n自作キャラクターとリアルタイムに音声とテキストで日常会話ができるオフライン対話環境を実現している",
+          "importance": 3
+        },
+        {
+          "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+          "url": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・実践事例",
+          "summary": "Claude Codeとの対話的コーディングを活用して実在の日本都市内を電車で走行できるブラウザゲームを開発した\nオープンワールド型のベースコードを改造し鉄道運行に必要なロジックやカメラ視点の切り替え処理を実装した\nAIアシスタントとの対話を通じて複雑な機能追加やバグ修正を素早く進める実践的アプローチを示した",
+          "importance": 3
+        }
+      ],
+      "interest": [
+        {
+          "title": "毎日使うイヤホン、意外と汚れてるかもよ。私は専用の「お掃除ペン」で大掃除しました",
+          "url": "https://www.lifehacker.jp/article/2612-amazon-ugreen-earphonecleaningkit/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "日常的に使用するイヤホンや充電ケースには見えない細かな汚れが溜まりやすい\n108×12mmのコンパクトなペン型ツール「UGREEN 3in1クリーニングキット」を使用することで細部まで手軽に掃除できる\nイヤホン本体の細かい隙間からケース奥の汚れまで効果的に除去して清潔を保てる",
+          "importance": 3,
+          "tip": "専用の細いペン型ツールを使って、毎日使うイヤホンや充電ケースの隙間汚れを掃除してみる。"
+        },
+        {
+          "title": "「ケーブルをつないで1時間放置」でほぼ終わる。iPhoneからAndroidへの乗り換えFAQ",
+          "url": "https://www.lifehacker.jp/article/2612-how-to-switch-to-android/",
+          "source": "Lifehacker",
+          "category": "ガジェット",
+          "summary": "iPhone 17 Pro Maxからmotorola edge 60への移行例ではデータ移行が非常に簡単になっている\n両端末をケーブルで接続して約1時間放置するだけで主要なデータ移行が概ね完了する\n2026年12月時点の最新環境においてSIM設定やデータ移行の手間は大きく軽減されている",
+          "importance": 3,
+          "tip": "スマホ乗り換え時は端末間を直接ケーブルで接続し、自動データ移行機能を活用して放置する。"
+        },
+        {
+          "title": "アプリも、アカウント登録も不要。URLを開いてヒューマノイドをつつき放題です",
+          "url": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "東大発ベンチャーHighlandersが開発する国産ヒューマノイド「N」の動作デモが公開された\nアプリのインストールや会員登録をせずにURLを開くだけでブラウザ上で動作を体験できる\n2027年夏の量産開始と月産1000台規模を目指し三菱自動車の京都工場での量産化協議が進んでいる",
+          "importance": 4,
+          "tip": "アプリ不要のブラウザデモ用URLを開いて、最新の国産ヒューマノイドの動作を手軽に体験してみる。"
+        },
+        {
+          "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
+          "url": "https://wired.jp/article/is-your-ai-employee-struggling-try-saying-i-love-you/",
+          "source": "WIRED",
+          "category": "AI・ビジネス",
+          "summary": "AIエージェントに対して褒め言葉や励ましのメッセージを送ることで仕事の精度や質が向上するケースがある\n職場へのAI導入が進む中で単なる命令・指示にとどまらない新たなプロンプト手法が模索されている\n人間に向けたマネジメント手法をAIに応用することでAIの潜在能力を最大限に引き出す試みが広がっている",
+          "importance": 3,
+          "tip": "AIツールへのプロンプト入力時に単なる指示だけでなく感謝や褒め言葉を添えてアウトプットの変化を確かめる。"
+        },
+        {
+          "title": "人参の千切りにカラムーチョ混ぜたやつを食卓に出すと、子どもたちがすごい勢いでベジファーストする「野菜にカリカリの炭水化物足すとメチャ美味しくなるのなんだろ」",
+          "url": "https://togetter.com/li/2792033",
+          "source": "はてなブックマーク",
+          "category": "レシピ・生活",
+          "summary": "市販の人参ミックスサラダを活用することで包丁を使わずに「人参カラムーチョ」が短時間で作れる\n千切り人参にマヨネーズとカラムーチョをあえてざっくりと混ぜ合わせるだけで完成する\n仕上げにレモン汁と黒胡椒を加えることでサクサクとシャキシャキの食感が混ざり合い食が進む一品になる",
+          "importance": 3,
+          "tip": "カット人参サラダにマヨネーズとカラムーチョ、レモン汁、黒胡椒を混ぜて簡単な副菜を作ってみる。"
+        },
+        {
+          "title": "NASAの科学者が発見し、蝶の羽にもあった魔法の形「ジャイロイド構造」の驚くべき科学",
+          "url": "https://note.com/dizy_updates/n/nfd4eb4ca8594",
+          "source": "note(ライフハック)",
+          "category": "サイエンス",
+          "summary": "3Dプリンターで印刷する際の中身の充填率は100%にする必要がなくデフォルトで15〜20%に設定されている\n内部を完全な密閉にせず網目状の立体構造に仕上げることで材料を節約しながら強度を保てる\nNASAの科学者が発見したジャイロイド構造は蝶の羽など自然界にも存在し工業デザインに応用されている",
+          "importance": 3
+        },
+        {
+          "title": "「朝イチ、何から手をつけよう…」をゼロにする。文豪ヘミングウェイも実践した5秒の退勤ルール",
+          "url": "https://note.com/dizy_updates/n/nd9e52f7735cb",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "仕事を終わらせる際に切りが良いところまで無理に完結させると翌朝作業を再開する心理的障壁が高くなる\n文豪ヘミングウェイのようにあえて作業の途中や切りが悪い段階で残して退勤するのが有効である\n翌朝PCを開いた瞬間に取り組むべきタスクが明確になっており迷わずスムーズに作業を開始できる",
+          "importance": 4,
+          "tip": "退勤時にあえて作業を完璧に終わらせず、キリの悪いところで中断して翌朝迷わず着手できるようにする。"
+        },
+        {
+          "title": "大晦日のサブスク断捨離。ChatGPT Plusを解約してGoogle AI Pro一本に絞った話",
+          "url": "https://note.com/like_shark4929/n/n3a0b6b3bcdf9",
+          "source": "note(ガジェット)",
+          "category": "ライフハック",
+          "summary": "年末の大掃除や片付けの一環として利用中の有料サブスクリプションの断捨離を行うのが効果的である\n機能が重複しやすい有料AIサービスを見直しChatGPT Plusを解約してGoogle AI Pro一本に集約した\n契約している固定費を定期的に見直して整理することでデジタル生活の支出と環境をすっきり整えられる",
+          "importance": 3,
+          "tip": "現在契約しているサブスクリプションを一覧で確認し、重複しているサービスを解約整理する。"
+        },
+        {
+          "title": "高さ300メートル。非常識にもほどがあるジェットコースターが計画中",
+          "url": "https://www.gizmodo.jp/article/2612-megalodon-roller-coaster-305m/",
+          "source": "Gizmodo",
+          "category": "テクノロジー",
+          "summary": "高さ約305メートルに達する規格外の超大型ジェットコースター建設が構想されている\n10年前に持ち上がった計画だが近年のAI技術の進化によって設計や安全性の再現性が高まった\nかつては技術的に実現困難とされていた構造設計がAIの発展により実現可能になりつつある",
+          "importance": 2
+        },
+        {
+          "title": "どうした、Nothing…シースルーでなく光らないPhone (4c)",
+          "url": "https://www.gizmodo.jp/article/nothing-phone-4c/",
+          "source": "Gizmodo",
+          "category": "ガジェット",
+          "summary": "Nothingが2027年1月8日にインドで新モデル「Phone (4c)」を発売する予定である\n従来のブランド象徴だった透明なシースルーデザインや背面Glyphライトは非搭載となっている\n6.7インチディスプレイやDimensity 6300を搭載した廉価版でありTCL製スマホのリブランド品と見られている",
+          "importance": 3
+        }
+      ]
     }
   }
 }
