@@ -166,6 +166,178 @@
           "tip": "年の初めに自分の直感を信じて心理テストに答え、今年のお金との付き合い方を振り返る"
         }
       ]
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "tech": [
+        {
+          "title": "2027 年は Applied AI と Anything Factory の元年になる",
+          "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "2026年時点でソフトウェアエンジニアリングを支援するSoftware Factoryが実務で十分実用可能なレベルへ到達した\nEKS上に構築したSoftware Factoryを活用し SlackやOutlook、Issue、Sentry、CloudWatchなどと連携させてクラウド上のAIエージェントに自律的に業務を任せている\n今後は無人化や自動化が進み Applied AI や Anything Factory が本格化する局面に入っている",
+          "importance": 4
+        },
+        {
+          "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+          "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+          "source": "Zenn",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "ドキュメントの形骸化を防ぎコードベース自体を唯一の信頼できる情報源とする手法として関数型ドメインモデリングが有効である\n関数型ドメインモデリングはコード自体に業務仕様を明確に表現させる設計手法でありAIによるコード生成や理解との親和性が高い\n開発エージェントツールであるCLINEとの組み合わせによりAI駆動開発における仕様把握と保守の効率が飛躍的に向上する",
+          "importance": 4
+        },
+        {
+          "title": "今年の生成AIのテーマは「局所と大域」である",
+          "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+          "source": "Zenn",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "2026年のAIエージェントは並列処理や長時間の自律実行を獲得し単一コンテキスト内の局所的な課題解決能力を大きく向上させた\n局所的な最適化を重ねるだけでは全体として望ましい結果が得られないため全体像を表す世界モデルの把握と相互作用が不可欠となる\n2027年のAI活用は局所的な試行錯誤と大域的な世界モデルの更新を往復しながら進めていく段階へ移行する",
+          "importance": 4
+        },
+        {
+          "title": "「AIくささ」の指摘まとめ 2026年版",
+          "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "低品質なAI生成テキストを指す「slop」が話題となってから1年が経ち日常や仕事の文書でAI特有の違和感が意識される場面が増えている\n内容自体に興味深さがあっても文章表現の不自然さや後半における文脈の崩壊、主張の強引さなどが散見される\nAIを活用した文章作成においてはAI特有のくせや違和感を排し人間にとって読みやすく一貫した文脈を保つ推敲が重要となる",
+          "importance": 3
+        },
+        {
+          "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+          "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "DotsはOpenAIが発表したパーソナルエージェントでありChatGPTアプリ経由で調査や予定登録などのタスクを代行する\nコーディングや文章校正に強みを持つClaude Codeと日常的なタスクを補助するDotsを使い分けることで作業効率が高まる\n用途や強みに応じて適切なAIエージェントを選択し相互に連携させることが実践的なAI活用の鍵となる",
+          "importance": 3
+        },
+        {
+          "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
+          "url": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "11か月間という期間の中でQiitaに合計100本の技術記事を投稿し継続的なアウトプットを完遂した\n記事執筆を習慣化することにより技術的な知識の整理やアウトプットへのハードルが下がる変化を実感した\n継続的な発信活動は個人のスキルアップのみならずキャリアや外部からの評価にもプラスの影響を与える",
+          "importance": 3
+        },
+        {
+          "title": "「廊下の巾木にキズが1か所」。現場のひとことが、補修指示に変わる時代。",
+          "url": "https://note.com/alive_mink8029/n/n599b5b90643f",
+          "source": "note(テクノロジー)",
+          "category": "個人開発・作ってみた・実践事例",
+          "summary": "住宅引き渡し前の点検作業において現場の音声を直接認識し補修データへと変換するシステムが活用されている\n「廊下の巾木にキズが1か所」といった現場での発話をAIが解析し具体的な補修指示としてデータ化・共有する\n現場作業者の発言がそのまま即座に業務フローへ組み込まれることで伝達漏れの防止と業務の効率化が実現する",
+          "importance": 3
+        },
+        {
+          "title": "AIは賢いのに、なぜ次の言葉を予測しているだけなのか？",
+          "url": "https://note.com/clear_tucan3080/n/nb516ff637648",
+          "source": "note(テクノロジー)",
+          "category": "開発現場の技術ノウハウ・検証記事",
+          "summary": "生成AIは統計的な確率に基づいて次に続く最適な単語を予測・選択して出力する仕組みで動作している\n高度で賢い対話や思考を行っているように見えても根底にあるメカニズムは大規模データの言語予測モデルである\n単語予測という単純な原理から人間のような思考や知識表現が生み出されるプロセスについてAIの仕組みと人間の認知の違いの視点から考察されている",
+          "importance": 3
+        },
+        {
+          "title": "【社会の囁き】AIが人類を滅ぼすと煽る主張とそうはならないとの主張 ～前編～",
+          "url": "https://note.com/hir04joke/n/n47d92ad9fadb",
+          "source": "note(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "メディアや一部の専門家の間でAIによる人類滅亡や過度なリスクを煽る極端な危機論が出回っている\nAIリスクに対する過度な恐怖論と現実的な発展可能性の論理についてそれぞれの主張の背景が整理されている\n極論に惑わされず技術の実態と社会的なインパクトを客観的かつ論理的に評価する姿勢が求められる",
+          "importance": 3
+        },
+        {
+          "title": "Anthropic、Claudeの会話の題名を誤送信｜1月2日のAIニュース5選",
+          "url": "https://note.com/fukky_v/n/n3ffadf244cf2",
+          "source": "note(AI)",
+          "category": "IT・AI業界の最新ニュース・動向",
+          "summary": "Anthropic社が運営するAIサービスClaudeにおいて会話の題名が第三者へ誤送信される事象が発生した\nクラウドやAIサービスに預けたデータや対話履歴のセキュリティおよび取り扱いについての懸念が高まっている\nAIツールを業務で利用するにあたっては運用元のデータ管理方針や潜在リスクを常に把握することが重要となる",
+          "importance": 5
+        }
+      ],
+      "interest": [
+        {
+          "title": "振り返りがいつも「反省」で終わる人へ。1年の経験を「一生モノの資産」に変える4つのプロセス",
+          "url": "https://www.lifehacker.jp/article/2701_work_efficiency_column_01/",
+          "source": "Lifehacker",
+          "category": "ライフハック",
+          "summary": "1年の振り返りを後悔やダメ出しで終わらせず未来への投資に変える手法がある\n経験学習モデルに基づき失敗や成功のすべてを成長のための資産へ変換する4つのプロセスを実践する\n過去の出来事を責めるのではなく次に活かす知恵として整理することで迷いなく前進できる",
+          "importance": 4,
+          "tip": "今年の出来事を振り返る際は反省点だけでなく「次にどう活かすか」の視点でノートに書き出す"
+        },
+        {
+          "title": "「人が学ぶ意味ってあるの？」中国語の検定に合格した直後、スマートグラスがAI翻訳してくれた",
+          "url": "https://www.lifehacker.jp/article/2701-why-we-still-need-to-learn-in-the-ai-era/",
+          "source": "Lifehacker",
+          "category": "テクノロジー・教育",
+          "summary": "AIが自動で高精度な翻訳を行う時代における人間自身の学習価値が問われている\nスタンフォード大学の調査データや有識者の見解からAI時代に必要な判断力の養い方を分析している\n技術に頼るだけでなく人間自らが思考力や知識を保持することの重要性が示されている",
+          "importance": 3
+        },
+        {
+          "title": "吾輩は「未踏の島」である。名前はまだ無い",
+          "url": "https://www.gizmodo.jp/article/2612-new-uncharted-island-discovered-in-antarctica/",
+          "source": "Gizmodo",
+          "category": "サイエンス",
+          "summary": "南極のウェッデル海にて広さ約6200平方メートルに及ぶこれまで知られていなかった未踏の島が発見された\n探検隊が航行中に激しい嵐を避けるため避難した際偶然見つけた\nまだ名称が付けられていない未知の陸地として今後の調査展開が期待されている",
+          "importance": 3
+        },
+        {
+          "title": "「中国が技術を盗んでる！」と言ってたアメリカ、その逆もやってました",
+          "url": "https://www.gizmodo.jp/article/us-intelligence-sharing-ai-secrets-china/",
+          "source": "Gizmodo",
+          "category": "IT・社会",
+          "summary": "CIAなどの米国情報機関が中国から取得した機密情報を国内のAI大手企業と共有している\n本来は大統領署名によって企業への営業秘密提供は禁止されている\nAI開発における圧倒的な優位性を維持する目的で実質的な情報提供が行われている",
+          "importance": 4
+        },
+        {
+          "title": "記者たちの逆スパイ作戦。ハッカーに偽の機密資料を渡してGPSで追跡",
+          "url": "https://www.gizmodo.jp/article/journalist-reverse-spy-operation-hacker-gps/",
+          "source": "Gizmodo",
+          "category": "セキュリティ",
+          "summary": "内部告発窓口の乗っ取りを受けアイスランドの記者グループがGPS付きHDDを使った逆スパイ作戦を展開した\n偽の機密情報として重い4K動画データを渡し相手に回収させた\nアクセスの詳細な解析によって中国政府系ハッカーが関与している事実を突き止めた",
+          "importance": 4
+        },
+        {
+          "title": "月の裏側から2026年を照らした、アルテミスIIの旅",
+          "url": "https://wired.jp/article/wired-yearbook-2026-artemis-crew/",
+          "source": "WIRED",
+          "category": "サイエンス",
+          "summary": "2026年4月に実施されたNASAの有人月探査ミッションが世界中から強い関心を集めた\n4人の宇宙飛行士は飛行中に発生したメンバー同士の摩擦やトイレ故障といった困難に対処した\n数々の試練を乗り越える過程で飛行士たちの間に揺るぎない絆が構築された",
+          "importance": 3
+        },
+        {
+          "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
+          "url": "https://wired.jp/article/is-your-ai-employee-struggling-try-saying-i-love-you/",
+          "source": "WIRED",
+          "category": "AI・マネジメント",
+          "summary": "AIエージェントに対して肯定的な言葉や褒め言葉を与えることで出力品質が向上する場合がある\n職場へのAI導入が進む中でAIの能力を最大限引き出すための新たな運用手法が模索されている\n単なるツールではなく協力者として声かけを行うマネジメント手法が注目されている",
+          "importance": 3,
+          "tip": "普段使っているAIに指示を出す際、労いや肯定的な言葉を添えて出力結果の変化を確認してみる"
+        },
+        {
+          "title": "2027年はマンション買わない方がいい（一次取得者向け）｜そらまめ",
+          "url": "https://note.com/soramame_kusa/n/n757f4709d951",
+          "source": "はてなブックマーク",
+          "category": "不動産・マネー",
+          "summary": "初めて住宅を購入する層は2027年からの1から2年間はマンションの購入を控えるべきとの見解がある\n市況の価格調整局面を見極めてから購入判断を行っても遅くはないとされる\n焦って購入せず市場の動向をじっくり観察することが失敗を防ぐ選択となる",
+          "importance": 3,
+          "tip": "今年マンション購入を検討している場合はすぐに契約せず少なくとも1年は市場動向を観察する"
+        },
+        {
+          "title": "AI活用、旅行の持ち物チェックが10分で終わる手順｜忘れ物を条件から洗い出します",
+          "url": "https://note.com/fresh_okapi3816/n/nbf2d13b90312",
+          "source": "note(ライフハック)",
+          "category": "ライフハック",
+          "summary": "旅行の準備では自分の記憶に頼るのではなく前提条件をAIに提示して自動抽出させる方法が効果的である\n行き先や滞在日数や同行者や予定の4要素を与えることで約10分で専用の持ち物リストが完成する\n一般的なリストと違い自分に必要な項目だけに絞られるため確認の手間と忘れ物を減らせる",
+          "importance": 3,
+          "tip": "旅行準備の際に「目的地・日数・同行者・予定」の4つの情報をAIに入力して自分専用のリストを作らせる"
+        },
+        {
+          "title": "【心理テスト3選】自分のいいところ、気づいてる？2027年も大切にしたい「あなたらしさ」",
+          "url": "https://www.lifehacker.jp/article/2701_psychological_test_uniqueness_matome/",
+          "source": "Lifehacker",
+          "category": "心理・メンタル",
+          "summary": "深層心理を探る3つの心理テストを通して自身が持つ独自の魅力を再確認できる\n客観的に自分自身を見つめ直すことで日々の生活をより豊かにするヒントが得られる\n新年のスタートにあたり自分らしさを意識して前向きに過ごすきっかけを与えてくれる",
+          "importance": 2,
+          "tip": "心理テストに挑戦して自分では気づいていない自身の長所や価値観を言語化してみる"
+        }
+      ]
     }
   }
 }
